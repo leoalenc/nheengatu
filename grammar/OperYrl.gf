@@ -233,7 +233,7 @@ C2 => SecondClassPron ! num ! pers ! nc
 }};
 
 
-StageLevelCopula : {s: Number => Person => Str} = mkRegVerbYrl "iku";
+StageLevelCopula : {s: Number => Person => Str} = mkRegVerbYrl "ikú";
 
 mkRegVerbYrl : Str -> {s: Number => Person => Str} =
         \x -> {s=
@@ -244,7 +244,7 @@ mkRegVerbYrl : Str -> {s: Number => Person => Str} =
 		   P3 => "u" + x
 		   } ; 
 	  	 Pl => table {
-		    P1 => "ia" + x; 
+		    P1 => "ya" + x; 
 		    P2 => "pe" + x; 
 		    P3 => "u" + x
 		    }
