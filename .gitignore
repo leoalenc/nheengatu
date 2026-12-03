@@ -1,0 +1,6 @@
+# Generated GF binaries and graphics
+*.gfo
+*.png
+*.pdf
+*.dot
+*.bak
