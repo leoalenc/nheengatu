@@ -7,17 +7,21 @@ resource OperKbc = open Oper, Prelude in {
   -- person and number in the interlanguage. Their 3SG and 3PL prefixes are
   -- syncretic (li-/l-), so Kadiwéu maps both values to the same noun forms.
   param KBC_PFORM = KbcP1Sg | KbcP2Sg | KbcP3Sg | KbcP1Pl | KbcP2Pl | KbcP3Pl ;
+  param KBC_GENDER = KbcMasc | KbcFem | KbcGenderUnknown ;
 
   oper
     KBC_KIND : Type = {
       s : Number => Str ;
-      poss : Number => KBC_PFORM => Str
+      poss : Number => KBC_PFORM => Str ;
+      g : KBC_GENDER
     } ;
     KBC_NONDEITIC : Type = {
       s : Str ; n : Number ; det : Str ;
-      poss : Number => KBC_PFORM => Str
+      poss : Number => KBC_PFORM => Str ;
+      g : KBC_GENDER
     } ;
-    KBC_POSSKIND : Type = {s : Number => Str} ;
+    KBC_POSSKIND : Type = {s : Number => Str ; g : KBC_GENDER} ;
+    KBC_POSSESSIVE_FORMS : Type = {poss : Number => KBC_PFORM => Str} ;
     KBC_ITEM : Type = {s : Str ; n : Number ; p : Person} ;
     KBC_PSOR : Type = {s : Str ; n : Number} ;
     KBC_POSSPRO : Type = {s : Str ; n : Number ; p : Person ; pf : KBC_PFORM} ;
@@ -26,8 +30,55 @@ resource OperKbc = open Oper, Prelude in {
     KBC_LOCATION : Type = {s : Str} ;
     KBC_NUM : Type = {s : Str ; n : Number} ;
 
-    -- All forms are supplied as whole strings. In particular, no runtime
-    -- prefix + stem concatenation is used for inflected noun forms.
+    -- Griffiths & Griffiths (1976:337), Quadro 1. The singular and plural
+    -- possessed stems are both explicit arguments; this operation does not
+    -- predict plural formation.
+    kbcPossessiveC : Str -> Str -> KBC_POSSESSIVE_FORMS =
+      \sgBase,plBase -> {
+        poss = table {
+          Sg => table {
+            KbcP1Sg => "i" + sgBase ;
+            KbcP2Sg => "Ga" + sgBase ; KbcP2Pl => "Ga" + sgBase ;
+            KbcP3Sg => "li" + sgBase ; KbcP3Pl => "li" + sgBase ;
+            KbcP1Pl => "Go" + sgBase
+          } ;
+          Pl => table {
+            KbcP1Sg => "i" + plBase ;
+            KbcP2Sg => "Ga" + plBase ; KbcP2Pl => "Ga" + plBase ;
+            KbcP3Sg => "li" + plBase ; KbcP3Pl => "li" + plBase ;
+            KbcP1Pl => "Go" + plBase
+          }
+        }
+      } ;
+
+    kbcPossessiveV : Str -> Str -> KBC_POSSESSIVE_FORMS =
+      \sgBase,plBase -> {
+        poss = table {
+          Sg => table {
+            KbcP1Sg => "y" + sgBase ;
+            KbcP2Sg => "Gad" + sgBase ; KbcP2Pl => "Gad" + sgBase ;
+            KbcP3Sg => "l" + sgBase ; KbcP3Pl => "l" + sgBase ;
+            KbcP1Pl => "God" + sgBase
+          } ;
+          Pl => table {
+            KbcP1Sg => "y" + plBase ;
+            KbcP2Sg => "Gad" + plBase ; KbcP2Pl => "Gad" + plBase ;
+            KbcP3Sg => "l" + plBase ; KbcP3Pl => "l" + plBase ;
+            KbcP1Pl => "God" + plBase
+          }
+        }
+      } ;
+
+    kbcNounSmart : Str -> Str -> KBC_POSSESSIVE_FORMS -> KBC_GENDER -> KBC_KIND =
+      \sg,pl,forms,gender -> {
+        s = table {Sg => sg ; Pl => pl} ;
+        poss = forms.poss ;
+        g = gender
+      } ;
+
+    -- Legacy constructor for nouns whose possessive forms are entered
+    -- individually. New entries with a regular prefix paradigm should use
+    -- kbcNounSmart with kbcPossessiveC or kbcPossessiveV above.
     kbcNoun : Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
       \sg,pl,p1sg,p3sg,p1pl,p3pl -> {
         s = table {Sg => sg ; Pl => pl} ;
@@ -40,7 +91,8 @@ resource OperKbc = open Oper, Prelude in {
             KbcP1Sg => p1pl ; KbcP2Sg => "TODO_P2_PL" ; KbcP3Sg => p3pl ;
             KbcP1Pl => "TODO_OUR_PL_NOUN" ; KbcP2Pl => "TODO_YOUR_PL_PL_NOUN" ; KbcP3Pl => p3pl
           }
-        }
+        } ;
+        g = KbcGenderUnknown
       } ;
 
     kbcPossForm : Number -> Person -> KBC_PFORM = \n,p -> case n of {
@@ -59,7 +111,7 @@ resource OperKbc = open Oper, Prelude in {
 
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
       \n,d,k -> {
-        s = d ++ k.s ! n ; n = n ; det = d ; poss = k.poss
+        s = d ++ k.s ! n ; n = n ; det = d ; poss = k.poss ; g = k.g
       } ;
 
     kbcPossessum : KBC_NONDEITIC -> Number -> Person -> Str =
@@ -71,6 +123,7 @@ resource OperKbc = open Oper, Prelude in {
     kbcAsKind : KBC_POSSKIND -> KBC_KIND =
       \pk -> {
         s = pk.s ;
+        g = pk.g ;
         poss = table {
           Sg => table {
             KbcP1Sg => "TODO_REPOSSESSED_SG" ; KbcP2Sg => "TODO_REPOSSESSED_SG" ;

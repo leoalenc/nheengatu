@@ -26,7 +26,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     IndLevelState qual = {s = qual.s ; l = Ind} ;
     Mod qual kind = {
       s = table {Sg => qual.s ! Sg ! P3 ++ kind.s ! Sg ; Pl => qual.s ! Pl ! P3 ++ kind.s ! Pl} ;
-      poss = kind.poss
+      poss = kind.poss ; g = kind.g
     } ;
     Very adj = {s = table {Sg => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Sg ! P3} ; Pl => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Pl ! P3}}} ;
 
@@ -39,7 +39,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- intentionally composed here so PGF preserves the possessor analysis;
     -- pf selects the noun's whole-word possessive form.
     Poss_ pro noun = {
-      s = table {Sg => pro.s ++ noun.poss ! Sg ! pro.pf ; Pl => pro.s ++ noun.poss ! Pl ! pro.pf}
+      s = table {Sg => pro.s ++ noun.poss ! Sg ! pro.pf ; Pl => pro.s ++ noun.poss ! Pl ! pro.pf} ;
+      g = noun.g
     } ;
     mkPsor num sk = {s = num.s ++ sk.s ! num.n ; n = num.n} ;
     mkPsor_ num pk = {s = num.s ++ pk.s ! num.n ; n = num.n} ;
@@ -105,6 +106,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths (2002), s.v. dibixoǥo: sg dibixoǥo, pl dibixodi.
     Ant = kbcNoun "dibixoGo" "dibixodi" "TODO_ANT_P1" "TODO_ANT_P3" "TODO_ANT_P1_PL" "TODO_ANT_P3_PL" ;
     Antonio = properNameKbc "Antônio" ;
+    John = properNameKbc "João" ;
+    Peter = properNameKbc "Pedilo" ;
     Beak = kbcMissingNoun ;
     Bird = kbcMissingNoun ;
     Blood = kbcMissingNoun ;
@@ -112,8 +115,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Branch = kbcMissingNoun ;
     -- Griffiths (2002), s.v. nioxoa: plural nioxoadipi.
     Brother_Of_Woman = kbcNoun "nioxoa" "nioxoadipi" "TODO_BROTHER_P1" "TODO_BROTHER_P3" "TODO_BROTHER_P1_PL" "TODO_BROTHER_P3_PL" ;
-    -- Griffiths (2002), s.v. niwatece: plural niwateceli.
-    Canoe = kbcNoun "niwatece" "niwateceli" "TODO_CANOE_P1" "TODO_CANOE_P3" "TODO_CANOE_P1_PL" "TODO_CANOE_P3_PL" ;
+    -- Possessive root watece; citation forms retain the ni- prefix.
+    Canoe = kbcNounSmart "niwatece" "niwateceli" (kbcPossessiveC "watece" "wateceli") KbcFem ;
     Child = kbcMissingNoun ;
     -- Griffiths (2002), s.v. nigotaǥa: plural nigotadi.
     City = kbcNoun "nigotaGa" "nigotadi" "TODO_CITY_P1" "TODO_CITY_P3" "TODO_CITY_P1_PL" "TODO_CITY_P3_PL" ;
@@ -126,17 +129,16 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
-    Food = kbcNoun "weenigi" "weenaGa" "TODO_FOOD_P1" "TODO_FOOD_P3" "TODO_FOOD_P1_PL" "TODO_FOOD_P3_PL" ;
+    Food = kbcNounSmart "weenigi" "weenaGa" (kbcPossessiveC "weenigi" "weenaGa") KbcMasc ;
     -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
     Grandfather = kbcNoun "nelokodi" "nelokododipi" "TODO_GRANDFATHER_P1" "TODO_GRANDFATHER_P3" "TODO_GRANDFATHER_P1_PL" "TODO_GRANDFATHER_P3_PL" ;
     Hog_Plum = kbcMissingNoun ;
-    -- Griffiths (2002), s.v. lomiigo: plural lomiigoli.
-    Hook = kbcNoun "lomiigo" "lomiigoli" "TODO_HOOK_P1" "TODO_HOOK_P3" "TODO_HOOK_P1_PL" "TODO_HOOK_P3_PL" ;
-    House = kbcNoun "Geladi" "Gelatedi" "iGeladi" "liGeladi" "iGelatedi" "liGelatedi" ;
-    Husband = kbcMissingNoun ;
+    -- Possessive root omiigo; citation forms retain the l- prefix.
+    Hook = kbcNounSmart "lomiigo" "lomiigoli" (kbcPossessiveV "omiigo" "TODO_HOOK_POSS_PL") KbcFem ;
+    House = kbcNounSmart "Geladi" "Gelatedi" (kbcPossessiveC "Geladi" "Gelatedi") KbcMasc ;
+    Husband = kbcNounSmart "lodawa" "TODO_HUSBAND_PL" (kbcPossessiveV "odawa" "TODO_HUSBAND_POSS_PL") KbcMasc ;
     Joanna = properNameKbc "Joana" ;
-    John = properNameKbc "João" ;
-    Knife = kbcNoun "lodajo" "TODO_KNIFE_PL" "TODO_KNIFE_P1" "TODO_KNIFE_P3" "TODO_KNIFE_P1_PL" "TODO_KNIFE_P3_PL" ;
+    Knife = kbcNounSmart "lodajo" "TODO_KNIFE_PL" (kbcPossessiveV "odaajo" "TODO_KNIFE_POSS_PL") KbcMasc ;
     Language = kbcMissingNoun ;
     Life = kbcMissingNoun ;
     Man = kbcMissingNoun ;
@@ -145,10 +147,9 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Nest = kbcMissingNoun ;
     -- Griffiths (2002), s.v. naigi: plural naicoli.
     Path = kbcNoun "naigi" "naicoli" "TODO_PATH_P1" "TODO_PATH_P3" "TODO_PATH_P1_PL" "TODO_PATH_P3_PL" ;
-    Peter = properNameKbc "Pedilo" ;
     Pedro = properNameKbc "Pedilo" ;
-    -- Griffiths (2002), s.v. niwigo: plural niwicidi.
-    Picture = kbcNoun "niwigo" "niwicidi" "TODO_PICTURE_P1" "liwigo" "TODO_PICTURE_P1_PL" "TODO_PICTURE_P3_PL" ;
+    -- Possessive root iwigo; citation forms retain the ni- prefix.
+    Picture = kbcNounSmart "niwigo" "niwicidi" (kbcPossessiveV "iwigo" "TODO_PICTURE_POSS_PL") KbcMasc ;
     Pit = kbcMissingNoun ;
     Pumpkin = kbcMissingNoun ;
     River = kbcNoun "weiigi" "TODO_RIVER_PL" "TODO_RIVER_P1" "TODO_RIVER_P3" "TODO_RIVER_P1_PL" "TODO_RIVER_P3_PL" ;
@@ -165,8 +166,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths (2002), s.v. niale: plural nialeli.
     Tree = kbcNoun "niale" "nialeli" "TODO_TREE_P1" "TODO_TREE_P3" "TODO_TREE_P1_PL" "TODO_TREE_P3_PL" ;
     Water = kbcMissingNoun ;
-    -- Griffiths (2002), s.v. lodawa: two listed plurals.
-    Wife = kbcNoun "lodawa" ("lodawadi" | "lodawadipi") "TODO_WIFE_P1" "TODO_WIFE_P3" "TODO_WIFE_P1_PL" "TODO_WIFE_P3_PL" ;
+    -- The XFST distinguishes homophonous roots by sense and gender.
+    Wife = kbcNounSmart "lodawa" ("lodawadi" | "lodawadipi") (kbcPossessiveV "odawa" "TODO_WIFE_POSS_PL") KbcFem ;
     Woman = kbcNoun "iwaalo" "iwalepodi" "TODO_WOMAN_P1" "TODO_WOMAN_P3" "TODO_WOMAN_P1_PL" "TODO_WOMAN_P3_PL" ;
-    Word = kbcNoun "lotaGa" "TODO_WORD_PL" "TODO_WORD_P1" "TODO_WORD_P3" "TODO_WORD_P1_PL" "TODO_WORD_P3_PL" ;
+    Word = kbcNounSmart "lotaGa" "TODO_WORD_PL" (kbcPossessiveV "otaGa" "TODO_WORD_POSS_PL") KbcMasc ;
 }
