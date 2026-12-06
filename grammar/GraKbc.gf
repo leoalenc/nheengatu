@@ -122,7 +122,12 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     City = kbcNoun "nigotaGa" "nigotadi" "TODO_CITY_P1" "TODO_CITY_P3" "TODO_CITY_P1_PL" "TODO_CITY_P3_PL" ;
     -- Griffiths (2002), s.v. waaca: plural wacali.
     Cow = kbcNoun "waaca" "wacali" "TODO_COW_P1" "TODO_COW_P3" "TODO_COW_P1_PL" "TODO_COW_P3_PL" ;
-    Community = kbcMissingNoun ;
+    -- In the UD treebank, loigi (SG) and loigipodi (PL) have lemma oigi;
+    -- both are masculine. Godoigi ('our community') has lemma oiigi and
+    -- Number[psor]=Plur. Use oigi as the stem here because it generates the
+    -- attested surface forms loigi, Godoigi, and loigipodi. Reconcile the
+    -- oiigi lemma assigned to Godoigi with the XFST/Griffiths spelling.
+    Community = kbcNounSmart "oigi" "oigipodi" (kbcPossessiveV "oigi" "oigipodi") KbcMasc ;
     Door = kbcMissingNoun ;
     Dove = kbcMissingNoun ;
     Egg = kbcNoun "getedi" "nigetedi" "TODO_EGG_P1" "ligetedi" "TODO_EGG_P1_PL" "TODO_EGG_P3_PL" ;
@@ -132,6 +137,10 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Food = kbcNounSmart "weenigi" "weenaGa" (kbcPossessiveC "weenigi" "weenaGa") KbcMasc ;
     -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
     Grandfather = kbcNoun "nelokodi" "nelokododipi" "TODO_GRANDFATHER_P1" "TODO_GRANDFATHER_P3" "TODO_GRANDFATHER_P1_PL" "TODO_GRANDFATHER_P3_PL" ;
+    -- Griffiths' bound root acilo is vowel-initial. The lexicon records
+    -- yacilo 'my head', lacilo 'his/her head', and plural acilodi forms.
+    -- Requires Head to be added to the abstract SimpleKind list in Cont.gf.
+    Head = kbcNounSmart "acilo" "acilodi" (kbcPossessiveV "acilo" "acilodi") KbcMasc ;
     Hog_Plum = kbcMissingNoun ;
     -- Possessive root omiigo; citation forms retain the l- prefix.
     Hook = kbcNounSmart "lomiigo" "lomiigoli" (kbcPossessiveV "omiigo" "TODO_HOOK_POSS_PL") KbcFem ;
@@ -148,16 +157,26 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths (2002), s.v. naigi: plural naicoli.
     Path = kbcNoun "naigi" "naicoli" "TODO_PATH_P1" "TODO_PATH_P3" "TODO_PATH_P1_PL" "TODO_PATH_P3_PL" ;
     Pedro = properNameKbc "Pedilo" ;
-    -- Possessive root iwigo; citation forms retain the ni- prefix.
-    Picture = kbcNounSmart "niwigo" "niwicidi" (kbcPossessiveV "iwigo" "TODO_PICTURE_POSS_PL") KbcMasc ;
+    -- Griffiths (2002:85): iwigo 'my spirit', liwigo 'his/her spirit',
+    -- Godiwigo 'our spirit'. Root iwigo; 1SG i- coalesces with root-initial i.
+    Picture = kbcNounSmart "niwigo" "niwicidi" (kbcPossessiveIInitial "iwigo" "iwicidi") KbcMasc ;
     Pit = kbcMissingNoun ;
     Pumpkin = kbcMissingNoun ;
     River = kbcNoun "weiigi" "TODO_RIVER_PL" "TODO_RIVER_P1" "TODO_RIVER_P3" "TODO_RIVER_P1_PL" "TODO_RIVER_P3_PL" ;
     Seed = kbcMissingNoun ;
-    Daughter_Of_Man = kbcNoun "lionigipi" "TODO_DAUGHTER_PL" "TODO_DAUGHTER_P1" "TODO_DAUGHTER_P3" "TODO_DAUGHTER_P1_PL" "TODO_DAUGHTER_P3_PL" ;
-    Son_Of_Man = kbcNoun "leonigipi" "TODO_SON_PL" "TODO_SON_P1" "TODO_SON_P3" "TODO_SON_P1_PL" "TODO_SON_P3_PL" ;
-    Son_Of_Woman = kbcNoun "leonigipi" "TODO_SON_PL" "TODO_SON_P1" "TODO_SON_P3" "TODO_SON_P1_PL" "TODO_SON_P3_PL" ;
-    Daughter_Of_Woman = kbcNoun "lionigipi" "TODO_DAUGHTER_PL" "TODO_DAUGHTER_P1" "TODO_DAUGHTER_P3" "TODO_DAUGHTER_P1_PL" "TODO_DAUGHTER_P3_PL" ;
+    -- The parent's gender distinguishes Nheengatu terms, but is irrelevant
+    -- in Portuguese, English, and Kadiwéu; the possessor phrase identifies
+    -- the parent. Thus each abstract pair shares one Kadiwéu paradigm.
+    -- XFST/Griffiths distinguishes ionigi 'son' (masc.) from iona 'daughter'
+    -- (fem.). The UD treebank lemmatizes the attested plural forms lionigipi,
+    -- lionaGa, and leonigipi as iona, including examples translated both as
+    -- 'sons' and 'daughters'. The explicit plural bases below reflect the
+    -- dictionary and attested forms; leonigipi remains a treebank variant
+    -- whose relation to the XFST roots needs further analysis.
+    Daughter_Of_Man = kbcNounSmart "iona" ("ionigipi" | "ionaGa") (kbcPossessiveIInitial "iona" ("ionigipi" | "ionaGa")) KbcFem ;
+    Son_Of_Man = kbcNounSmart "ionigi" "ionigipi" (kbcPossessiveIInitial "ionigi" "ionigipi") KbcMasc ;
+    Son_Of_Woman = kbcNounSmart "ionigi" "ionigipi" (kbcPossessiveIInitial "ionigi" "ionigipi") KbcMasc ;
+    Daughter_Of_Woman = kbcNounSmart "iona" ("ionigipi" | "ionaGa") (kbcPossessiveIInitial "iona" ("ionigipi" | "ionaGa")) KbcFem ;
     Stone = kbcNoun "wetiGa" "wetiadi" "TODO_STONE_P1" "TODO_STONE_P3" "TODO_STONE_P1_PL" "TODO_STONE_P3_PL" ;
     Street = kbcMissingNoun ;
     Tapioca_Cake = kbcNoun "biju" "bejoli" "TODO_CAKE_P1" "TODO_CAKE_P3" "TODO_CAKE_P1_PL" "TODO_CAKE_P3_PL" ;

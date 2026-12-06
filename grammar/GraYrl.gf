@@ -109,6 +109,7 @@ Good = adjYrl "katú" C2;
 Grandfather = RelPrefNoun "samunha";
 Happy = adjYrl "rurí" NCS;
 Hard = adjYrl "santá" C1;
+Head = regNounYrl "akanga";
 Heavy = adjYrl "pusé" C2;
 Hog_Plum = regNounYrl "taperiwá";
 Hook = regNounYrl "pindá";

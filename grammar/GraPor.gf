@@ -117,6 +117,7 @@ Good = adjPor "bom" "bons" "boa" "boas";
 Grandfather = regNounPor "avô" Masc;
 Happy = adj2 "feliz" "felizes" | adj2 "alegre" "alegres";
 Hard = adjO "duro";
+Head = regNounPor "cabeça" Fem;
 Heavy = adjO "pesado";
 Hog_Plum = regNounPor ("cajá"|"taperebá") Masc;
 Hook = nounPor "anzol" "anzóis" Masc;

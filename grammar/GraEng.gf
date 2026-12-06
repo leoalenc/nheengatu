@@ -110,6 +110,7 @@ Grandfather = regNounEng "grandfather" CommonN;
 Happy = adj "happy";
 Hard = adj "hard";
 Heavy = adj "heavy";
+Head = regNounEng "head" CommonN;
 Hog_Plum = regNounEng "hog plum" CommonN;
 Hook = regNounEng "hook" CommonN;
 Hot = adj "hot";

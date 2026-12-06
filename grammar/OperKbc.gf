@@ -69,6 +69,27 @@ resource OperKbc = open Oper, Prelude in {
         }
       } ;
 
+    -- Griffiths (2002:85) records iwigo 'my spirit', liwigo 'his/her
+    -- spirit', and Godiwigo 'our spirit'. The root is iwigo. The 1SG prefix
+    -- i- coalesces with the root-initial i; other prefixes remain visible.
+    kbcPossessiveIInitial : Str -> Str -> KBC_POSSESSIVE_FORMS =
+      \sgBase,plBase -> {
+        poss = table {
+          Sg => table {
+            KbcP1Sg => sgBase ;
+            KbcP2Sg => "Gad" + sgBase ; KbcP2Pl => "Gad" + sgBase ;
+            KbcP3Sg => "l" + sgBase ; KbcP3Pl => "l" + sgBase ;
+            KbcP1Pl => "God" + sgBase
+          } ;
+          Pl => table {
+            KbcP1Sg => plBase ;
+            KbcP2Sg => "Gad" + plBase ; KbcP2Pl => "Gad" + plBase ;
+            KbcP3Sg => "l" + plBase ; KbcP3Pl => "l" + plBase ;
+            KbcP1Pl => "God" + plBase
+          }
+        }
+      } ;
+
     kbcNounSmart : Str -> Str -> KBC_POSSESSIVE_FORMS -> KBC_GENDER -> KBC_KIND =
       \sg,pl,forms,gender -> {
         s = table {Sg => sg ; Pl => pl} ;
@@ -78,7 +99,7 @@ resource OperKbc = open Oper, Prelude in {
 
     -- Legacy constructor for nouns whose possessive forms are entered
     -- individually. New entries with a regular prefix paradigm should use
-    -- kbcNounSmart with kbcPossessiveC or kbcPossessiveV above.
+    -- kbcNounSmart with a class-specific constructor above.
     kbcNoun : Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
       \sg,pl,p1sg,p3sg,p1pl,p3pl -> {
         s = table {Sg => sg ; Pl => pl} ;
