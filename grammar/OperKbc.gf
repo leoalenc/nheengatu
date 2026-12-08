@@ -29,10 +29,13 @@ resource OperKbc = open Oper, Prelude in {
     KBC_STATE : Type = KBC_QUAL ** {l : Level} ;
     KBC_LOCATION : Type = {s : Str} ;
     KBC_NUM : Type = {s : Str ; n : Number} ;
+    -- A form that is absent from a defective paradigm, including singular
+    -- forms of pluralia tantum nouns.
+    kbcNoForm : Str = nonExist ;
 
-    -- Griffiths & Griffiths (1976:337), Quadro 1. The singular and plural
-    -- possessed stems are both explicit arguments; this operation does not
-    -- predict plural formation.
+    -- Possessive realization helpers. They take the same lemma and plural
+    -- form that the noun constructor receives; noun entries must not repeat
+    -- these two forms in a nested operation.
     kbcPossessiveC : Str -> Str -> KBC_POSSESSIVE_FORMS =
       \sgBase,plBase -> {
         poss = table {
@@ -90,16 +93,44 @@ resource OperKbc = open Oper, Prelude in {
         }
       } ;
 
-    kbcNounSmart : Str -> Str -> KBC_POSSESSIVE_FORMS -> KBC_GENDER -> KBC_KIND =
-      \sg,pl,forms,gender -> {
-        s = table {Sg => sg ; Pl => pl} ;
-        poss = forms.poss ;
+    kbcNounWithParadigm : Str -> Str -> (Str -> Str -> KBC_POSSESSIVE_FORMS) -> KBC_GENDER -> KBC_KIND =
+      \lemma,plural,paradigm,gender -> {
+        s = table {Sg => lemma ; Pl => plural} ;
+        poss = (paradigm lemma plural).poss ;
         g = gender
       } ;
 
+    -- Smart noun paradigms take exactly the GF lemma, its explicit plural,
+    -- and gender. The onset-class-specific helper applies to those same two
+    -- forms, so lexical entries do not duplicate paradigm bases.
+    kbcNounC : Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveC gender ;
+    kbcNounV : Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveV gender ;
+    kbcNounIInitial : Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveIInitial gender ;
+
+    -- Pluralia tantum whose plural possessive forms follow the regular
+    -- vowel-initial paradigm. The same root is passed as both bases because
+    -- this noun has no separate singular and plural stems. Only the plural
+    -- possessed-noun cells are available; singular and unpossessed forms are
+    -- absent. Gender remains unspecified because agreement is neutralized.
+    kbcNounPluralOnlyV : Str -> KBC_KIND =
+      \root -> {
+        s = table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+        poss = table {
+          Sg => table {
+            KbcP1Sg => kbcNoForm ; KbcP2Sg => kbcNoForm ; KbcP3Sg => kbcNoForm ;
+            KbcP1Pl => kbcNoForm ; KbcP2Pl => kbcNoForm ; KbcP3Pl => kbcNoForm
+          } ;
+          Pl => (kbcPossessiveV root root).poss ! Pl
+        } ;
+        g = KbcGenderUnknown
+      } ;
+
     -- Legacy constructor for nouns whose possessive forms are entered
-    -- individually. New entries with a regular prefix paradigm should use
-    -- kbcNounSmart with a class-specific constructor above.
+    -- individually. Entries with a regular prefix paradigm should use one
+    -- of kbcNounC, kbcNounV, or kbcNounIInitial instead.
     kbcNoun : Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
       \sg,pl,p1sg,p3sg,p1pl,p3pl -> {
         s = table {Sg => sg ; Pl => pl} ;
