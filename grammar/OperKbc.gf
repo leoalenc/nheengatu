@@ -8,6 +8,8 @@ resource OperKbc = open Oper, Prelude in {
   -- syncretic (li-/l-), so Kadiwéu maps both values to the same noun forms.
   param KBC_PFORM = KbcP1Sg | KbcP2Sg | KbcP3Sg | KbcP1Pl | KbcP2Pl | KbcP3Pl ;
   param KBC_GENDER = KbcMasc | KbcFem | KbcGenderUnknown ;
+  -- Possessor requirement is lexical and independent of prefix allomorphy.
+  param KBC_POSSESSIBILITY = KbcBound | KbcOptional ;
 
   oper
     KBC_KIND : Type = {
@@ -93,9 +95,15 @@ resource OperKbc = open Oper, Prelude in {
         }
       } ;
 
-    kbcNounWithParadigm : Str -> Str -> (Str -> Str -> KBC_POSSESSIVE_FORMS) -> KBC_GENDER -> KBC_KIND =
-      \lemma,plural,paradigm,gender -> {
-        s = table {Sg => lemma ; Pl => plural} ;
+    kbcBareNounForms : KBC_POSSESSIBILITY -> Str -> Str -> Number => Str =
+      \class,lemma,plural -> case class of {
+        KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+        KbcOptional => table {Sg => lemma ; Pl => plural}
+      } ;
+
+    kbcNounWithParadigm : KBC_POSSESSIBILITY -> Str -> Str -> (Str -> Str -> KBC_POSSESSIVE_FORMS) -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,paradigm,gender -> {
+        s = kbcBareNounForms class lemma plural ;
         poss = (paradigm lemma plural).poss ;
         g = gender
       } ;
@@ -103,21 +111,27 @@ resource OperKbc = open Oper, Prelude in {
     -- Smart noun paradigms take exactly the GF lemma, its explicit plural,
     -- and gender. The onset-class-specific helper applies to those same two
     -- forms, so lexical entries do not duplicate paradigm bases.
-    kbcNounC : Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveC gender ;
-    kbcNounV : Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveV gender ;
-    kbcNounIInitial : Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \lemma,plural,gender -> kbcNounWithParadigm lemma plural kbcPossessiveIInitial gender ;
+    kbcNounC : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveC gender ;
+    kbcNounV : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveV gender ;
+    kbcNounIInitial : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveIInitial gender ;
 
     -- Pluralia tantum whose plural possessive forms follow the regular
     -- vowel-initial paradigm. The same root is passed as both bases because
     -- this noun has no separate singular and plural stems. Only the plural
     -- possessed-noun cells are available; singular and unpossessed forms are
     -- absent. Gender remains unspecified because agreement is neutralized.
-    kbcNounPluralOnlyV : Str -> KBC_KIND =
-      \root -> {
-        s = table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+    kbcNounPluralOnlyV : KBC_POSSESSIBILITY -> Str -> KBC_KIND =
+      \class,root -> {
+        -- Number defect and possessor requirement are separate properties:
+        -- pluralia tantum lack singular forms; bound nouns also lack bare
+        -- forms. An optional-possession pluralia tantum may occur bare plural.
+        s = case class of {
+          KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+          KbcOptional => table {Sg => kbcNoForm ; Pl => root}
+        } ;
         poss = table {
           Sg => table {
             KbcP1Sg => kbcNoForm ; KbcP2Sg => kbcNoForm ; KbcP3Sg => kbcNoForm ;
@@ -131,9 +145,9 @@ resource OperKbc = open Oper, Prelude in {
     -- Legacy constructor for nouns whose possessive forms are entered
     -- individually. Entries with a regular prefix paradigm should use one
     -- of kbcNounC, kbcNounV, or kbcNounIInitial instead.
-    kbcNoun : Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
-      \sg,pl,p1sg,p3sg,p1pl,p3pl -> {
-        s = table {Sg => sg ; Pl => pl} ;
+    kbcNoun : KBC_POSSESSIBILITY -> Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
+      \class,sg,pl,p1sg,p3sg,p1pl,p3pl -> {
+        s = kbcBareNounForms class sg pl ;
         poss = table {
           Sg => table {
             KbcP1Sg => p1sg ; KbcP2Sg => "TODO_P2_SG" ; KbcP3Sg => p3sg ;
@@ -153,12 +167,12 @@ resource OperKbc = open Oper, Prelude in {
     } ;
 
     kbcMissingNoun : KBC_KIND =
-      kbcNoun "TODO_NOUN" "TODO_NOUN_PL" "TODO_P1_SG" "TODO_P3_SG" "TODO_P1_PL" "TODO_P3_PL" ;
+      kbcNoun KbcOptional "TODO_NOUN" "TODO_NOUN_PL" "TODO_P1_SG" "TODO_P3_SG" "TODO_P1_PL" "TODO_P3_PL" ;
 
     -- Proper names are singular-only in this grammar. `nonExist` prevents
     -- the parser/generator from treating a name as a plural noun.
     properNameKbc : Str -> KBC_KIND =
-      \name -> kbcNoun name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
+      \name -> kbcNoun KbcOptional name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
         "TODO_NAME_P1_PL" "TODO_NAME_P3_PL" ;
 
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
