@@ -35,6 +35,16 @@ resource OperKbc = open Oper, Prelude in {
     -- forms of pluralia tantum nouns.
     kbcNoForm : Str = nonExist ;
 
+    -- In XFST, a third-person l- prefix deletes before an n-initial root,
+    -- rather than taking the general li- allomorph used before consonants:
+    -- l^nioxoa -> nioxoa. This test is restricted to the C-initial paradigm;
+    -- vowel- and i-initial stems keep their separate prefix behavior.
+    kbcThirdPersonC : Str -> Str =
+      \stem -> case stem of {
+        "n" + rest => stem ;
+        _ => "li" + stem
+      } ;
+
     -- Possessive realization helpers. They take the same lemma and plural
     -- form that the noun constructor receives; noun entries must not repeat
     -- these two forms in a nested operation.
@@ -44,13 +54,13 @@ resource OperKbc = open Oper, Prelude in {
           Sg => table {
             KbcP1Sg => "i" + sgBase ;
             KbcP2Sg => "Ga" + sgBase ; KbcP2Pl => "Ga" + sgBase ;
-            KbcP3Sg => "li" + sgBase ; KbcP3Pl => "li" + sgBase ;
+            KbcP3Sg => kbcThirdPersonC sgBase ; KbcP3Pl => kbcThirdPersonC sgBase ;
             KbcP1Pl => "Go" + sgBase
           } ;
           Pl => table {
             KbcP1Sg => "i" + plBase ;
             KbcP2Sg => "Ga" + plBase ; KbcP2Pl => "Ga" + plBase ;
-            KbcP3Sg => "li" + plBase ; KbcP3Pl => "li" + plBase ;
+            KbcP3Sg => kbcThirdPersonC plBase ; KbcP3Pl => kbcThirdPersonC plBase ;
             KbcP1Pl => "Go" + plBase
           }
         }

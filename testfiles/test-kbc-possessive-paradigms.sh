@@ -46,6 +46,7 @@ p -cat=Item -lang=GraKbc "iwigo"
 p -cat=Item -lang=GraKbc "liGeladi"
 p -cat=Item -lang=GraKbc "João liGeladi"
 p -cat=Item -lang=GraKbc "liGeladi João"
+p -cat=Item -lang=GraKbc "nioxoa"
 p -cat=Item -lang=GraKbc "weiigi"
 l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind_ (Poss_ His Milk))))
 p -cat=Item -lang=GraKbc "lotiidi"
@@ -77,6 +78,14 @@ expect 'KbcP1Pl => GoGeladi'
 expect 'Oper.Pl => OperKbc.KbcP1Sg => iGelatedi'
 expect 'Oper.Pl => OperKbc.KbcP2Pl => GaGelatedi'
 expect 'Oper.Pl => OperKbc.KbcP3Pl => liGelatedi'
+# N-initial C stems: XFST deletes l before n, with no epenthetic i.
+expect 'KbcP2Sg => Ganioxoa'
+expect 'KbcP3Sg => nioxoa'
+expect 'KbcP3Pl => nioxoa'
+expect 'Oper.Pl => OperKbc.KbcP3Sg => nioxoadipi'
+expect 'Oper.Pl => OperKbc.KbcP3Pl => nioxoadipi'
+expect 'KbcP3Sg => naigi'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her Brother_Of_Woman)))'
 # V-initial paradigm: head.
 expect 'KbcP1Sg => yacilo'
 expect 'KbcP2Sg => Gadacilo'
@@ -120,4 +129,4 @@ if grep -Fq 'TheSG (mkKind Milk)' regression.out; then
   exit 1
 fi
 
-echo "PASS: GF compiled; lexical possessor classes and C-, V-, I-initial paradigms checked; bound forms reject bare analyses; possessive NPs parse in both orders; River is bare-licensed; Milk is plural-only."
+echo "PASS: GF compiled; C-, V-, I-, and n-initial possessive paradigms checked; bound forms reject bare analyses; possessive NPs parse in both orders; River is bare-licensed; Milk is plural-only."
