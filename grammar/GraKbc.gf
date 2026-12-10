@@ -113,11 +113,14 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Bird = kbcMissingNoun ;
     Blood = kbcMissingNoun ;
     Boy = kbcNoun KbcOptional "nigaanigawaanigi" "TODO_BOY_PL" "TODO_BOY_P1" "TODO_BOY_P3" "TODO_BOY_P1_PL" "TODO_BOY_P3_PL" ;
-    Branch = kbcMissingNoun ;
+    Branch = KbcNounC KbcBound "biwe" "biwedi" KbcFem ;
     -- Griffiths (2002), s.v. nioxoa: plural nioxoadipi.
     Brother_Of_Woman = kbcNounC KbcBound "nioxoa" "nioxoadipi" KbcMasc ;
     -- Lemma/plural from the GF lexicon; n-/ni- neutral-possessor forms are
     -- intentionally deferred. The same lemma/plural feed the C paradigm.
+    Brother_Of_Man = kbcNounC KbcBound "nioxoa" "nioxoadipi" KbcMasc ;
+    Sister_Of_Woman = kbcNounC KbcBound "niwaalo" "niwaalepodi" KbcFem ;
+    Sister_Of_Man = kbcNounC KbcBound "niwaalo" "niwaalepodi" KbcFem ;
     Canoe = kbcNounC KbcBound "watece" "wateceli" KbcFem ;
     Child = kbcMissingNoun ;
     -- Griffiths (2002), s.v. nigotaǥa: plural nigotadi.
@@ -132,13 +135,13 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Community = kbcNounV KbcBound "oigi" "oigipodi" KbcMasc ;
     Door = kbcMissingNoun ;
     Dove = kbcMissingNoun ;
-    Egg = kbcNoun KbcOptional "getedi" "nigetedi" "TODO_EGG_P1" "ligetedi" "TODO_EGG_P1_PL" "TODO_EGG_P3_PL" ;
+    Egg = kbcNounC KbcBound "getegi" "getedi" KbcMasc ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
     Food = kbcNounC KbcBound "weenigi" "weenaGa" KbcMasc ;
     -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
-    Grandfather = kbcNoun KbcBound "nelokodi" "nelokododipi" "TODO_GRANDFATHER_P1" "TODO_GRANDFATHER_P3" "TODO_GRANDFATHER_P1_PL" "TODO_GRANDFATHER_P3_PL" ;
+    Grandfather = kbcNounC KbcBound "nelokodi" "nelokododipi" KbcMasc ;
     -- Griffiths' bound root acilo is vowel-initial. The lexicon records
     -- yacilo 'my head', lacilo 'his/her head', and plural acilodi forms.
     -- Requires Head to be added to the abstract SimpleKind list in Cont.gf.
