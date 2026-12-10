@@ -1,89 +1,56 @@
-# Kadiwéu GF noun-paradigm revision
+# Kadiwéu GF noun metaparadigms
 
-This revision removes the duplicated lemma/plural pair from smart noun
-entries. For an ordinary C-initial stem, the redundant nested paradigm is
-replaced by `kbcNounC lemma plural gender`. House follows the same I-initial
-paradigm as Picture because Griffiths gives its root as *-iGeladi*.
+This bundle revises the Kadiwéu concrete syntax using the manually edited
+GraKbc(4).gf supplied for this task and carries forward the n-initial
+third-person rule from the latest project OperKbc.gf.
 
-`kbcNounC`, `kbcNounV`, and `kbcNounIInitial` take a lexical possession class
-(`KbcBound` or `KbcOptional`), one GF lemma, its explicit plural form, and
-gender. The class controls whether the lemma can occur without an overt
-possessor; the onset-specific paradigm independently generates the possessed
-forms. `KbcBound` suppresses bare noun forms while retaining every possessive
-cell. `KbcOptional` licenses both bare and possessed uses. Plural formation is
-still explicit; the paradigm does not infer a plural. The lower-level `kbcPossessiveC`,
-`kbcPossessiveV`, and `kbcPossessiveIInitial` helpers remain internal to the
-noun constructors.
+## Entry constructors
 
-For C-initial stems, the shared helper `kbcThirdPersonC` checks the first
-character. Before an n-initial stem it returns the stem without the 3rd-person
-*l-* prefix, matching XFST `l+n -> n` (for example, *nioxoa*); before other
-consonants it supplies *li-*. This applies to both the singular lemma and the
-explicit plural base, so the 3SG and 3PL cells remain distinct analyses with
-syncretic forms. It does not implement the separate unknown-possessor `n-/ni-`
-prefix series, which remains deferred.
+Regular bound masculine and feminine nouns now use two concise wrappers:
 
-Noun entries that previously supplied possessor-marked forms as citation
-forms now use their lemma-level forms where these are documented, e.g. `watece`
-for Canoe, `iwigo`/`iwicidi` for Picture, `odawa` for Husband/Wife, `odaajo`
-for Knife, and `otaGa` for Word. Plurals remain `TODO` where the available
-forms are possessor-marked rather than verified lemma-level plural forms. The
-n-/ni- neutral-possessor series is
-intentionally not implemented in this revision. Consequently, n-/ni-prefixed
-forms such as `niwatece` and `niwigo` are not generated as ordinary forms by
-these entries yet. TODO plural forms remain where no lemma-level plural was
-established in the current source.
+    House = kbcBoundMasc "iGeladi" "iGelatedi" ;
+    Canoe = kbcBoundFem "watece" "wateceli" ;
 
-`Head` is added to the abstract `SimpleKind` lexicon because `GraKbc.gf`
-already defines it and this revision's test covers its vowel-initial paradigm.
+The wrappers encode boundness and gender, while kbcNounAuto handles the
+possessive paradigm. It inspects the initial segment of the lemma and the
+explicit plural base independently: i selects the I-initial paradigm, the
+other vowels a/e/o/u select the V-initial paradigm, and consonants select
+the C-initial paradigm. The consonant pathway retains the n-initial
+third-person deletion (l+n -> n). Plural formation remains explicit.
+
+The underlying properties remain separate. kbcNounAuto accepts a
+KBC_POSSESSIBILITY value and a KBC_GENDER value independently, so an
+optional-possession noun can use the same automatic onset selection:
+
+    River = kbcNounAuto KbcOptional "weiigi" "weiicitedi" KbcMasc ;
+
+The existing kbcNoun remains the fallback for lexemes whose possessive
+forms are still entered individually. kbcNounPluralOnly remains a distinct
+number-defective constructor for Milk; its boundness and lack of singular
+forms are separate restrictions. Its onset-sensitive prefix paradigm uses the same automatic selector.
+
+## Changes in this bundle
+
+Bound lexicon entries with regular prefix realization now use only
+kbcBoundMasc or kbcBoundFem; the onset-specific noun constructors were
+removed from the entry-writing interface. The paired lemma and plural forms
+are not repeated in a nested possessive-helper call. The attachment's manual
+entries and comments were retained, and the accidental uppercase
+KbcNounC spelling in Branch was corrected to the lower-case smart wrapper.
+Unresolved lexical and plural forms remain marked as TODO.
 
 ## Run the regression test
 
-From the extracted standalone directory:
+From the bundle root:
 
-```sh
-./testfiles/test-kbc-possessive-paradigms.sh
-```
+    GF=/path/to/gf ./testfiles/test-kbc-metaparadigms.sh
 
-The same script also works when copied to the GrammYEP repository's
-`testfiles/` directory; run it from the repository root as above. It detects
-GF sources under `grammar/`. If you are already in `testfiles/`, run
-`./test-kbc-possessive-paradigms.sh` instead.
+For example, if GF is on PATH, run:
 
-If GF is not on `PATH`, set `GF` to its executable path:
+    ./testfiles/test-kbc-metaparadigms.sh
 
-```sh
-GF="$HOME/.ghcup/bin/gf" ./testfiles/test-kbc-possessive-paradigms.sh
-```
+The script compiles the grammar and checks every ASCII vowel onset, the C-
+and n-initial paradigms, independent classification of lemma and plural, bound and optional possession, gender values, plural-only Milk,
+core parsing analyses, and both possessor orders.
 
-The script builds a clean temporary copy with `gf -make`, checks the C-, V-, i-initial, and n-initial paradigm tables, verifies 2SG/2PL and 3SG/3PL syncretism while
-retaining separate parameter labels, and checks parsing of `iGeladi`,
-`liGeladi`, `João liGeladi`, and `liGeladi João`.
-
-`Milk` is a bound pluralia tantum with a vowel-initial root. Its entry uses
-`kbcNounPluralOnlyV KbcBound "otiidi"`; the possessor class and number defect
-are independent inputs. `KbcBound` blocks unpossessed forms, and the pluralia
-tantum restriction blocks singular forms. The constructor delegates plural
-possessive forms to `kbcPossessiveV`, with the lemma supplied as both bases. The test checks `yotiidi`,
-`Gadotiidi`, `lotiidi`, and `Godotiidi`, including the 2nd- and 3rd-person
-number syncretisms.
-
-`House` and `Picture` are bound roots, so both use
-`kbcNounIInitial KbcBound`, reusing the same I-initial possessive paradigm as
-other nouns while suppressing unpossessed noun forms. The roots are *-iGeladi*
-and *-iwigo*. Their 1SG forms result from coalescence (*i+iGeladi* →
-*iGeladi*; *i+iwigo* → *iwigo*); the same paradigm generates
-*GadiGeladi*, *liGeladi*, and *GodiGeladi* for House.
-
-
-The updated XFST inventory provides the same bound-root classification for
-House, Head, Canoe, Food, Knife, Wife, Husband, Word, Picture, People
-(`Community` in the current abstract lexicon), Son, Daughter, Hook, Brother,
-Path, and Milk. It checks that *nioxoa* and its explicit plural base *nioxoadipi*
-receive the 3rd-person forms without *l-* or epenthetic *i*. Sister (`niwaalo`) has no corresponding abstract lexeme in the
-current `Cont.gf` and is therefore not yet mapped. The
-constructor records this shared lexical property once per entry; it does not
-create separate bound-root operations for each onset class. `River` is
-`KbcOptional`, following the user's diagnostic that *weiigi* can occur
-unpossessed. The forthcoming `n-`/`ni-` neutral-possessor forms are not part of
-this revision.
+Compilation currently reports warnings for three concrete functions from the attached file that are not declared in the bundled abstract lexicon: Brother_Of_Man, Sister_Of_Man, and Sister_Of_Woman. These pre-existing lexicon/abstract mismatches are retained rather than changing the shared abstract or other language concrete syntaxes in this task.

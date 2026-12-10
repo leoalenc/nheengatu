@@ -23,7 +23,6 @@ resource OperKbc = open Oper, Prelude in {
       g : KBC_GENDER
     } ;
     KBC_POSSKIND : Type = {s : Number => Str ; g : KBC_GENDER} ;
-    KBC_POSSESSIVE_FORMS : Type = {poss : Number => KBC_PFORM => Str} ;
     KBC_ITEM : Type = {s : Str ; n : Number ; p : Person} ;
     KBC_PSOR : Type = {s : Str ; n : Number} ;
     KBC_POSSPRO : Type = {s : Str ; n : Number ; p : Person ; pf : KBC_PFORM} ;
@@ -45,64 +44,45 @@ resource OperKbc = open Oper, Prelude in {
         _ => "li" + stem
       } ;
 
-    -- Possessive realization helpers. They take the same lemma and plural
-    -- form that the noun constructor receives; noun entries must not repeat
-    -- these two forms in a nested operation.
-    kbcPossessiveC : Str -> Str -> KBC_POSSESSIVE_FORMS =
-      \sgBase,plBase -> {
-        poss = table {
-          Sg => table {
-            KbcP1Sg => "i" + sgBase ;
-            KbcP2Sg => "Ga" + sgBase ; KbcP2Pl => "Ga" + sgBase ;
-            KbcP3Sg => kbcThirdPersonC sgBase ; KbcP3Pl => kbcThirdPersonC sgBase ;
-            KbcP1Pl => "Go" + sgBase
-          } ;
-          Pl => table {
-            KbcP1Sg => "i" + plBase ;
-            KbcP2Sg => "Ga" + plBase ; KbcP2Pl => "Ga" + plBase ;
-            KbcP3Sg => kbcThirdPersonC plBase ; KbcP3Pl => kbcThirdPersonC plBase ;
-            KbcP1Pl => "Go" + plBase
-          }
-        }
+    -- These helpers realize one stem, while kbcNounAuto supplies the lemma
+    -- and the separately specified plural base.
+    kbcPossessiveC : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "i" + stem ;
+        KbcP2Sg => "Ga" + stem ; KbcP2Pl => "Ga" + stem ;
+        KbcP3Sg => kbcThirdPersonC stem ; KbcP3Pl => kbcThirdPersonC stem ;
+        KbcP1Pl => "Go" + stem
       } ;
 
-    kbcPossessiveV : Str -> Str -> KBC_POSSESSIVE_FORMS =
-      \sgBase,plBase -> {
-        poss = table {
-          Sg => table {
-            KbcP1Sg => "y" + sgBase ;
-            KbcP2Sg => "Gad" + sgBase ; KbcP2Pl => "Gad" + sgBase ;
-            KbcP3Sg => "l" + sgBase ; KbcP3Pl => "l" + sgBase ;
-            KbcP1Pl => "God" + sgBase
-          } ;
-          Pl => table {
-            KbcP1Sg => "y" + plBase ;
-            KbcP2Sg => "Gad" + plBase ; KbcP2Pl => "Gad" + plBase ;
-            KbcP3Sg => "l" + plBase ; KbcP3Pl => "l" + plBase ;
-            KbcP1Pl => "God" + plBase
-          }
-        }
+    kbcPossessiveV : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "y" + stem ;
+        KbcP2Sg => "Gad" + stem ; KbcP2Pl => "Gad" + stem ;
+        KbcP3Sg => "l" + stem ; KbcP3Pl => "l" + stem ;
+        KbcP1Pl => "God" + stem
       } ;
 
-    -- Griffiths (2002:85) records iwigo 'my spirit', liwigo 'his/her
-    -- spirit', and Godiwigo 'our spirit'. The root is iwigo. The 1SG prefix
-    -- i- coalesces with the root-initial i; other prefixes remain visible.
-    kbcPossessiveIInitial : Str -> Str -> KBC_POSSESSIVE_FORMS =
-      \sgBase,plBase -> {
-        poss = table {
-          Sg => table {
-            KbcP1Sg => sgBase ;
-            KbcP2Sg => "Gad" + sgBase ; KbcP2Pl => "Gad" + sgBase ;
-            KbcP3Sg => "l" + sgBase ; KbcP3Pl => "l" + sgBase ;
-            KbcP1Pl => "God" + sgBase
-          } ;
-          Pl => table {
-            KbcP1Sg => plBase ;
-            KbcP2Sg => "Gad" + plBase ; KbcP2Pl => "Gad" + plBase ;
-            KbcP3Sg => "l" + plBase ; KbcP3Pl => "l" + plBase ;
-            KbcP1Pl => "God" + plBase
-          }
-        }
+    -- With an i-initial root, 1SG i- coalesces with the root-initial i.
+    kbcPossessiveIInitial : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => stem ;
+        KbcP2Sg => "Gad" + stem ; KbcP2Pl => "Gad" + stem ;
+        KbcP3Sg => "l" + stem ; KbcP3Pl => "l" + stem ;
+        KbcP1Pl => "God" + stem
+      } ;
+
+    -- Select prefix allomorphy from the stem's first segment. The project
+    -- orthography's vowel inventory follows the XFST script (a, e, i, o, u);
+    -- i-initial stems have a separate 1SG coalescence rule. The fallback is
+    -- consonant-initial, including n-initial third-person deletion.
+    kbcPossessiveFor : Str -> KBC_PFORM => Str =
+      \stem -> case stem of {
+        "i" + rest => kbcPossessiveIInitial stem ;
+        "a" + rest => kbcPossessiveV stem ;
+        "e" + rest => kbcPossessiveV stem ;
+        "o" + rest => kbcPossessiveV stem ;
+        "u" + rest => kbcPossessiveV stem ;
+        _ => kbcPossessiveC stem
       } ;
 
     kbcBareNounForms : KBC_POSSESSIBILITY -> Str -> Str -> Number => Str =
@@ -111,29 +91,30 @@ resource OperKbc = open Oper, Prelude in {
         KbcOptional => table {Sg => lemma ; Pl => plural}
       } ;
 
-    kbcNounWithParadigm : KBC_POSSESSIBILITY -> Str -> Str -> (Str -> Str -> KBC_POSSESSIVE_FORMS) -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,paradigm,gender -> {
+    -- General smart noun constructor. Possession class, number forms, and
+    -- gender remain independent parameters; onset is inferred separately
+    -- for the lemma and explicit plural form.
+    kbcNounAuto : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> {
         s = kbcBareNounForms class lemma plural ;
-        poss = (paradigm lemma plural).poss ;
+        poss = table {
+          Sg => kbcPossessiveFor lemma ;
+          Pl => kbcPossessiveFor plural
+        } ;
         g = gender
       } ;
 
-    -- Smart noun paradigms take exactly the GF lemma, its explicit plural,
-    -- and gender. The onset-class-specific helper applies to those same two
-    -- forms, so lexical entries do not duplicate paradigm bases.
-    kbcNounC : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveC gender ;
-    kbcNounV : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveV gender ;
-    kbcNounIInitial : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,gender -> kbcNounWithParadigm class lemma plural kbcPossessiveIInitial gender ;
-
-    -- Pluralia tantum whose plural possessive forms follow the regular
-    -- vowel-initial paradigm. The same root is passed as both bases because
-    -- this noun has no separate singular and plural stems. Only the plural
-    -- possessed-noun cells are available; singular and unpossessed forms are
-    -- absent. Gender remains unspecified because agreement is neutralized.
-    kbcNounPluralOnlyV : KBC_POSSESSIBILITY -> Str -> KBC_KIND =
+    -- Convenience metaparadigms fix only possession class and gender.
+    -- Number remains explicit and onset-sensitive realization is automatic.
+    kbcBoundMasc : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcMasc ;
+    kbcBoundFem : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcFem ;
+    -- Pluralia tantum with an explicit bound/optional class. The root is the
+    -- plural base; onset allomorphy is selected by kbcPossessiveFor. Only
+    -- plural possessive cells exist, and gender is unknown because agreement
+    -- is neutralized in the plural.
+    kbcNounPluralOnly : KBC_POSSESSIBILITY -> Str -> KBC_KIND =
       \class,root -> {
         -- Number defect and possessor requirement are separate properties:
         -- pluralia tantum lack singular forms; bound nouns also lack bare
@@ -147,14 +128,14 @@ resource OperKbc = open Oper, Prelude in {
             KbcP1Sg => kbcNoForm ; KbcP2Sg => kbcNoForm ; KbcP3Sg => kbcNoForm ;
             KbcP1Pl => kbcNoForm ; KbcP2Pl => kbcNoForm ; KbcP3Pl => kbcNoForm
           } ;
-          Pl => (kbcPossessiveV root root).poss ! Pl
+          Pl => kbcPossessiveFor root
         } ;
         g = KbcGenderUnknown
       } ;
 
     -- Legacy constructor for nouns whose possessive forms are entered
     -- individually. Entries with a regular prefix paradigm should use one
-    -- of kbcNounC, kbcNounV, or kbcNounIInitial instead.
+    -- of kbcBoundMasc/kbcBoundFem or the generic kbcNounAuto constructor instead.
     kbcNoun : KBC_POSSESSIBILITY -> Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
       \class,sg,pl,p1sg,p3sg,p1pl,p3pl -> {
         s = kbcBareNounForms class sg pl ;
