@@ -71,6 +71,24 @@ resource OperKbc = open Oper, Prelude in {
         KbcP1Pl => "God" + stem
       } ;
 
+    -- The weiigi noun has a lexically specified possessive prefix series:
+    -- iniweiigi (1SG), Ganiweiigi (2nd person), niweiigi (3rd person),
+    -- Goniweiigi (1PL). Apply the same prefix pattern to its explicit
+    -- plural base; confirm the resulting plural possessed forms against a
+    -- dictionary entry or speaker data. The source TBP JSON segments the
+    -- surface token niweiigi as n + weiigi (MGloss=Ant-lake); this comment
+    -- reports that source annotation without equating it with this paradigm.
+    kbcPossessiveRiver : Str -> KBC_PFORM => Str =
+      \stem -> case stem of {
+        "wei" + rest => table {
+          KbcP1Sg => "iniwei" + rest ;
+          KbcP2Sg => "Ganiwei" + rest ; KbcP2Pl => "Ganiwei" + rest ;
+          KbcP3Sg => "niwei" + rest ; KbcP3Pl => "niwei" + rest ;
+          KbcP1Pl => "Goniwei" + rest
+        } ;
+        _ => kbcPossessiveFor stem
+      } ;
+
     -- Select prefix allomorphy from the stem's first segment. The project
     -- orthography's vowel inventory follows the XFST script (a, e, i, o, u);
     -- i-initial stems have a separate 1SG coalescence rule. The fallback is
@@ -91,18 +109,23 @@ resource OperKbc = open Oper, Prelude in {
         KbcOptional => table {Sg => lemma ; Pl => plural}
       } ;
 
-    -- General smart noun constructor. Possession class, number forms, and
-    -- gender remain independent parameters; onset is inferred separately
-    -- for the lemma and explicit plural form.
-    kbcNounAuto : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,gender -> {
+    -- Shared constructor for regular and lexically exceptional paradigms.
+    -- Possibility class, lemma/plural forms, and gender are independent.
+    kbcNounWithPossessive : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> (Str -> KBC_PFORM => Str) -> KBC_KIND =
+      \class,lemma,plural,gender,paradigm -> {
         s = kbcBareNounForms class lemma plural ;
         poss = table {
-          Sg => kbcPossessiveFor lemma ;
-          Pl => kbcPossessiveFor plural
+          Sg => paradigm lemma ;
+          Pl => paradigm plural
         } ;
         g = gender
       } ;
+
+    -- General smart noun constructor. Onset is inferred separately for the
+    -- lemma and explicit plural form; lexemes with a non-default series may
+    -- use kbcNounWithPossessive and supply their own paradigm selector.
+    kbcNounAuto : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> kbcNounWithPossessive class lemma plural gender kbcPossessiveFor ;
 
     -- Convenience metaparadigms fix only possession class and gender.
     -- Number remains explicit and onset-sensitive realization is automatic.

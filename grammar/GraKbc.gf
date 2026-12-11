@@ -174,7 +174,14 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Picture = kbcBoundMasc "iwigo" "iwicidi" ;
     Pit = kbcMissingNoun ;
     Pumpkin = kbcMissingNoun ;
-    River = kbcNoun KbcOptional "weiigi" "weiicitedi" "TODO_RIVER_P1" "TODO_RIVER_P3" "TODO_RIVER_P1_PL" "TODO_RIVER_P3_PL" ;
+    -- UD treebank: bare weiigi occurs as an NP. The supplied possessive
+    -- paradigm has iniweiigi (1SG), Ganiweiigi (2nd person), niweiigi
+    -- (3rd person), and Goniweiigi (1PL). In the source TBP JSON, the token
+    -- niweiigi is segmented as n + weiigi and glossed Ant-lake. The segment
+    -- sequence is not a surface form; the source analysis is preserved here
+    -- without reinterpreting Ant. The same prefix rule applies to
+    -- the explicit plural base; verify its outputs against a source.
+    River = kbcNounWithPossessive KbcOptional "weiigi" "weiicitedi" KbcMasc kbcPossessiveRiver ;
     Seed = kbcMissingNoun ;
     -- The parent's gender distinguishes Nheengatu terms, but is irrelevant
     -- in Portuguese, English, and Kadiwéu; the possessor phrase identifies
