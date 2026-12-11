@@ -1,0 +1,229 @@
+-- GrammYEP Kadiweu operations.
+-- This initial version makes unattested forms visible as TODO strings.
+resource OperKbc = open Oper, Prelude in {
+  flags coding=utf8 ;
+
+  -- Griffiths & Griffiths (1976:337), Quadro 1, distinguish possessor
+  -- person and number in the interlanguage. Their 3SG and 3PL prefixes are
+  -- syncretic (li-/l-), so Kadiwéu maps both values to the same noun forms.
+  param KBC_PFORM = KbcP1Sg | KbcP2Sg | KbcP3Sg | KbcP1Pl | KbcP2Pl | KbcP3Pl ;
+  param KBC_GENDER = KbcMasc | KbcFem | KbcGenderUnknown ;
+  -- Possessor requirement is lexical and independent of prefix allomorphy.
+  param KBC_POSSESSIBILITY = KbcBound | KbcOptional ;
+
+  oper
+    KBC_KIND : Type = {
+      s : Number => Str ;
+      poss : Number => KBC_PFORM => Str ;
+      g : KBC_GENDER
+    } ;
+    KBC_NONDEITIC : Type = {
+      s : Str ; n : Number ; det : Str ;
+      poss : Number => KBC_PFORM => Str ;
+      g : KBC_GENDER
+    } ;
+    KBC_POSSKIND : Type = {s : Number => Str ; g : KBC_GENDER} ;
+    KBC_ITEM : Type = {s : Str ; n : Number ; p : Person} ;
+    KBC_PSOR : Type = {s : Str ; n : Number} ;
+    KBC_POSSPRO : Type = {s : Str ; n : Number ; p : Person ; pf : KBC_PFORM} ;
+    KBC_QUAL : Type = {s : Number => Person => Str} ;
+    KBC_STATE : Type = KBC_QUAL ** {l : Level} ;
+    KBC_LOCATION : Type = {s : Str} ;
+    KBC_NUM : Type = {s : Str ; n : Number} ;
+    -- A form that is absent from a defective paradigm, including singular
+    -- forms of pluralia tantum nouns.
+    kbcNoForm : Str = nonExist ;
+
+    -- In XFST, a third-person l- prefix deletes before an n-initial root,
+    -- rather than taking the general li- allomorph used before consonants:
+    -- l^nioxoa -> nioxoa. This test is restricted to the C-initial paradigm;
+    -- vowel- and i-initial stems keep their separate prefix behavior.
+    kbcThirdPersonC : Str -> Str =
+      \stem -> case stem of {
+        "n" + rest => stem ;
+        _ => "li" + stem
+      } ;
+
+    -- These helpers realize one stem, while kbcNounAuto supplies the lemma
+    -- and the separately specified plural base.
+    kbcPossessiveC : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "i" + stem ;
+        KbcP2Sg => "Ga" + stem ; KbcP2Pl => "Ga" + stem ;
+        KbcP3Sg => kbcThirdPersonC stem ; KbcP3Pl => kbcThirdPersonC stem ;
+        KbcP1Pl => "Go" + stem
+      } ;
+
+    kbcPossessiveV : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "y" + stem ;
+        KbcP2Sg => "Gad" + stem ; KbcP2Pl => "Gad" + stem ;
+        KbcP3Sg => "l" + stem ; KbcP3Pl => "l" + stem ;
+        KbcP1Pl => "God" + stem
+      } ;
+
+    -- With an i-initial root, 1SG i- coalesces with the root-initial i.
+    kbcPossessiveIInitial : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => stem ;
+        KbcP2Sg => "Gad" + stem ; KbcP2Pl => "Gad" + stem ;
+        KbcP3Sg => "l" + stem ; KbcP3Pl => "l" + stem ;
+        KbcP1Pl => "God" + stem
+      } ;
+
+    -- The weiigi noun has a lexically specified possessive prefix series:
+    -- iniweiigi (1SG), Ganiweiigi (2nd person), niweiigi (3rd person),
+    -- Goniweiigi (1PL). Apply the same prefix pattern to its explicit
+    -- plural base; confirm the resulting plural possessed forms against a
+    -- dictionary entry or speaker data. The source TBP JSON segments the
+    -- surface token niweiigi as n + weiigi (MGloss=Ant-lake); this comment
+    -- reports that source annotation without equating it with this paradigm.
+    kbcPossessiveRiver : Str -> KBC_PFORM => Str =
+      \stem -> case stem of {
+        "wei" + rest => table {
+          KbcP1Sg => "iniwei" + rest ;
+          KbcP2Sg => "Ganiwei" + rest ; KbcP2Pl => "Ganiwei" + rest ;
+          KbcP3Sg => "niwei" + rest ; KbcP3Pl => "niwei" + rest ;
+          KbcP1Pl => "Goniwei" + rest
+        } ;
+        _ => kbcPossessiveFor stem
+      } ;
+
+    -- Select prefix allomorphy from the stem's first segment. The project
+    -- orthography's vowel inventory follows the XFST script (a, e, i, o, u);
+    -- i-initial stems have a separate 1SG coalescence rule. The fallback is
+    -- consonant-initial, including n-initial third-person deletion.
+    kbcPossessiveFor : Str -> KBC_PFORM => Str =
+      \stem -> case stem of {
+        "i" + rest => kbcPossessiveIInitial stem ;
+        "a" + rest => kbcPossessiveV stem ;
+        "e" + rest => kbcPossessiveV stem ;
+        "o" + rest => kbcPossessiveV stem ;
+        "u" + rest => kbcPossessiveV stem ;
+        _ => kbcPossessiveC stem
+      } ;
+
+    kbcBareNounForms : KBC_POSSESSIBILITY -> Str -> Str -> Number => Str =
+      \class,lemma,plural -> case class of {
+        KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+        KbcOptional => table {Sg => lemma ; Pl => plural}
+      } ;
+
+    -- Shared constructor for regular and lexically exceptional paradigms.
+    -- Possibility class, lemma/plural forms, and gender are independent.
+    kbcNounWithPossessive : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> (Str -> KBC_PFORM => Str) -> KBC_KIND =
+      \class,lemma,plural,gender,paradigm -> {
+        s = kbcBareNounForms class lemma plural ;
+        poss = table {
+          Sg => paradigm lemma ;
+          Pl => paradigm plural
+        } ;
+        g = gender
+      } ;
+
+    -- General smart noun constructor. Onset is inferred separately for the
+    -- lemma and explicit plural form; lexemes with a non-default series may
+    -- use kbcNounWithPossessive and supply their own paradigm selector.
+    kbcNounAuto : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
+      \class,lemma,plural,gender -> kbcNounWithPossessive class lemma plural gender kbcPossessiveFor ;
+
+    -- Convenience metaparadigms fix only possession class and gender.
+    -- Number remains explicit and onset-sensitive realization is automatic.
+    kbcBoundMasc : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcMasc ;
+    kbcBoundFem : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcFem ;
+    -- Pluralia tantum with an explicit bound/optional class. The root is the
+    -- plural base; onset allomorphy is selected by kbcPossessiveFor. Only
+    -- plural possessive cells exist, and gender is unknown because agreement
+    -- is neutralized in the plural.
+    kbcNounPluralOnly : KBC_POSSESSIBILITY -> Str -> KBC_KIND =
+      \class,root -> {
+        -- Number defect and possessor requirement are separate properties:
+        -- pluralia tantum lack singular forms; bound nouns also lack bare
+        -- forms. An optional-possession pluralia tantum may occur bare plural.
+        s = case class of {
+          KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+          KbcOptional => table {Sg => kbcNoForm ; Pl => root}
+        } ;
+        poss = table {
+          Sg => table {
+            KbcP1Sg => kbcNoForm ; KbcP2Sg => kbcNoForm ; KbcP3Sg => kbcNoForm ;
+            KbcP1Pl => kbcNoForm ; KbcP2Pl => kbcNoForm ; KbcP3Pl => kbcNoForm
+          } ;
+          Pl => kbcPossessiveFor root
+        } ;
+        g = KbcGenderUnknown
+      } ;
+
+    -- Legacy constructor for nouns whose possessive forms are entered
+    -- individually. Entries with a regular prefix paradigm should use one
+    -- of kbcBoundMasc/kbcBoundFem or the generic kbcNounAuto constructor instead.
+    kbcNoun : KBC_POSSESSIBILITY -> Str -> Str -> Str -> Str -> Str -> Str -> KBC_KIND =
+      \class,sg,pl,p1sg,p3sg,p1pl,p3pl -> {
+        s = kbcBareNounForms class sg pl ;
+        poss = table {
+          Sg => table {
+            KbcP1Sg => p1sg ; KbcP2Sg => "TODO_P2_SG" ; KbcP3Sg => p3sg ;
+            KbcP1Pl => "TODO_OUR_SG_NOUN" ; KbcP2Pl => "TODO_YOUR_PL_SG_NOUN" ; KbcP3Pl => p3sg
+          } ;
+          Pl => table {
+            KbcP1Sg => p1pl ; KbcP2Sg => "TODO_P2_PL" ; KbcP3Sg => p3pl ;
+            KbcP1Pl => "TODO_OUR_PL_NOUN" ; KbcP2Pl => "TODO_YOUR_PL_PL_NOUN" ; KbcP3Pl => p3pl
+          }
+        } ;
+        g = KbcGenderUnknown
+      } ;
+
+    kbcPossForm : Number -> Person -> KBC_PFORM = \n,p -> case n of {
+      Sg => case p of {P1 => KbcP1Sg ; P2 => KbcP2Sg ; P3 => KbcP3Sg} ;
+      Pl => case p of {P1 => KbcP1Pl ; P2 => KbcP2Pl ; P3 => KbcP3Pl}
+    } ;
+
+    kbcMissingNoun : KBC_KIND =
+      kbcNoun KbcOptional "TODO_NOUN" "TODO_NOUN_PL" "TODO_P1_SG" "TODO_P3_SG" "TODO_P1_PL" "TODO_P3_PL" ;
+
+    -- Proper names are singular-only in this grammar. `nonExist` prevents
+    -- the parser/generator from treating a name as a plural noun.
+    properNameKbc : Str -> KBC_KIND =
+      \name -> kbcNoun KbcOptional name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
+        "TODO_NAME_P1_PL" "TODO_NAME_P3_PL" ;
+
+    kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
+      \n,d,k -> {
+        s = d ++ k.s ! n ; n = n ; det = d ; poss = k.poss ; g = k.g
+      } ;
+
+    kbcPossessum : KBC_NONDEITIC -> Number -> Person -> Str =
+      \np,n,pers -> np.poss ! n ! kbcPossForm Sg pers ;
+
+    kbcPossessumWithPossessorNumber : KBC_NONDEITIC -> Number -> Number -> Person -> Str =
+      \np,n,possessorNumber,p -> np.poss ! n ! kbcPossForm possessorNumber p ;
+
+    kbcAsKind : KBC_POSSKIND -> KBC_KIND =
+      \pk -> {
+        s = pk.s ;
+        g = pk.g ;
+        poss = table {
+          Sg => table {
+            KbcP1Sg => "TODO_REPOSSESSED_SG" ; KbcP2Sg => "TODO_REPOSSESSED_SG" ;
+            KbcP3Sg => "TODO_REPOSSESSED_SG" ; KbcP1Pl => "TODO_REPOSSESSED_SG_PL_POSS" ;
+            KbcP2Pl => "TODO_REPOSSESSED_SG_PL_POSS" ; KbcP3Pl => "TODO_REPOSSESSED_SG_PL_POSS"
+          } ;
+          Pl => table {
+            KbcP1Sg => "TODO_REPOSSESSED_PL" ; KbcP2Sg => "TODO_REPOSSESSED_PL" ;
+            KbcP3Sg => "TODO_REPOSSESSED_PL" ; KbcP1Pl => "TODO_REPOSSESSED_PL_PL_POSS" ;
+            KbcP2Pl => "TODO_REPOSSESSED_PL_PL_POSS" ; KbcP3Pl => "TODO_REPOSSESSED_PL_PL_POSS"
+          }
+        }
+      } ;
+
+    -- KadGrammPed attests both possessor–possessum and possessum–possessor.
+    kbcPossessorPossessum : Str -> Str -> Str =
+      \possessor,possessum -> possessor ++ possessum | possessum ++ possessor ;
+
+    kbcQuality : Str -> KBC_QUAL =
+      \form -> {s = table {_ => table {_ => form}}} ;
+
+    kbcLocation : Str -> KBC_LOCATION = \form -> {s = form} ;
+}
