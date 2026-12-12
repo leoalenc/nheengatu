@@ -71,22 +71,35 @@ resource OperKbc = open Oper, Prelude in {
         KbcP1Pl => "God" + stem
       } ;
 
-    -- The weiigi noun has a lexically specified possessive prefix series:
-    -- iniweiigi (1SG), Ganiweiigi (2nd person), niweiigi (3rd person),
-    -- Goniweiigi (1PL). Apply the same prefix pattern to its explicit
-    -- plural base; confirm the resulting plural possessed forms against a
-    -- dictionary entry or speaker data. The source TBP JSON segments the
-    -- surface token niweiigi as n + weiigi (MGloss=Ant-lake); this comment
-    -- reports that source annotation without equating it with this paradigm.
-    kbcPossessiveRiver : Str -> KBC_PFORM => Str =
+    -- Free nouns follow Griffiths (2002:338), Quadro 2. Before a
+    -- consonant-initial root their prefixes are ini-, Gani-, ni-, Goni-;
+    -- before a vowel-initial root they are in-, Gan-, n-, Gon-. The treebank
+    -- segments surface niweiigi as n + weiigi (MGloss=Ant-lake): the i is
+    -- supplied by morphophonology and is not part of that segmentation.
+    kbcFreePossessiveC : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "ini" + stem ;
+        KbcP2Sg => "Gani" + stem ; KbcP2Pl => "Gani" + stem ;
+        KbcP3Sg => "ni" + stem ; KbcP3Pl => "ni" + stem ;
+        KbcP1Pl => "Goni" + stem
+      } ;
+
+    kbcFreePossessiveV : Str -> KBC_PFORM => Str =
+      \stem -> table {
+        KbcP1Sg => "in" + stem ;
+        KbcP2Sg => "Gan" + stem ; KbcP2Pl => "Gan" + stem ;
+        KbcP3Sg => "n" + stem ; KbcP3Pl => "n" + stem ;
+        KbcP1Pl => "Gon" + stem
+      } ;
+
+    kbcFreePossessiveFor : Str -> KBC_PFORM => Str =
       \stem -> case stem of {
-        "wei" + rest => table {
-          KbcP1Sg => "iniwei" + rest ;
-          KbcP2Sg => "Ganiwei" + rest ; KbcP2Pl => "Ganiwei" + rest ;
-          KbcP3Sg => "niwei" + rest ; KbcP3Pl => "niwei" + rest ;
-          KbcP1Pl => "Goniwei" + rest
-        } ;
-        _ => kbcPossessiveFor stem
+        "a" + rest => kbcFreePossessiveV stem ;
+        "e" + rest => kbcFreePossessiveV stem ;
+        "i" + rest => kbcFreePossessiveV stem ;
+        "o" + rest => kbcFreePossessiveV stem ;
+        "u" + rest => kbcFreePossessiveV stem ;
+        _ => kbcFreePossessiveC stem
       } ;
 
     -- Select prefix allomorphy from the stem's first segment. The project
@@ -125,7 +138,10 @@ resource OperKbc = open Oper, Prelude in {
     -- lemma and explicit plural form; lexemes with a non-default series may
     -- use kbcNounWithPossessive and supply their own paradigm selector.
     kbcNounAuto : KBC_POSSESSIBILITY -> Str -> Str -> KBC_GENDER -> KBC_KIND =
-      \class,lemma,plural,gender -> kbcNounWithPossessive class lemma plural gender kbcPossessiveFor ;
+      \class,lemma,plural,gender -> case class of {
+        KbcBound => kbcNounWithPossessive class lemma plural gender kbcPossessiveFor ;
+        KbcOptional => kbcNounWithPossessive class lemma plural gender kbcFreePossessiveFor
+      } ;
 
     -- Convenience metaparadigms fix only possession class and gender.
     -- Number remains explicit and onset-sensitive realization is automatic.
@@ -133,6 +149,10 @@ resource OperKbc = open Oper, Prelude in {
       \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcMasc ;
     kbcBoundFem : Str -> Str -> KBC_KIND =
       \lemma,plural -> kbcNounAuto KbcBound lemma plural KbcFem ;
+    kbcFreeMasc : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcOptional lemma plural KbcMasc ;
+    kbcFreeFem : Str -> Str -> KBC_KIND =
+      \lemma,plural -> kbcNounAuto KbcOptional lemma plural KbcFem ;
     -- Pluralia tantum with an explicit bound/optional class. The root is the
     -- plural base; onset allomorphy is selected by kbcPossessiveFor. Only
     -- plural possessive cells exist, and gender is unknown because agreement

@@ -105,13 +105,15 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
 
     -- kbcNoun is the explicit-form fallback for nouns whose possessive paradigms are not yet established.
     -- Griffiths (2002), s.v. dibixoǥo: sg dibixoǥo, pl dibixodi.
-    Ant = kbcNoun KbcOptional "dibixoGo" "dibixodi" "TODO_ANT_P1" "TODO_ANT_P3" "TODO_ANT_P1_PL" "TODO_ANT_P3_PL" ;
+    Ant = kbcFreeMasc  "dibixoGo" "dibixodi" ;
     Antonio = properNameKbc "Antônio" ;
     John = properNameKbc "João" ;
     Peter = properNameKbc "Pedilo" ;
+    Bank = kbcFreeFem "baanco" "baancotedi" ;
     Beak = kbcMissingNoun ;
     Bird = kbcMissingNoun ;
     Blood = kbcMissingNoun ;
+    Bone = kbcBoundMasc "bitagi" "bitaka" ;
     Boy = kbcNoun KbcOptional "nigaanigawaanigi" "TODO_BOY_PL" "TODO_BOY_P1" "TODO_BOY_P3" "TODO_BOY_P1_PL" "TODO_BOY_P3_PL" ;
     Branch = kbcBoundFem "biwe" "biwedi" ;
     -- Griffiths (2002), s.v. nioxoa: plural nioxoadipi.
@@ -126,6 +128,9 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths (2002), s.v. nigotaǥa: plural nigotadi.
     City = kbcBoundFem "nigotaGa" "nigotadi" ;
     -- Griffiths (2002), s.v. waaca: plural wacali.
+    Coin = kbcFreeFem "beexo" "beexotedi" ;
+    Cooked_Food = kbcMissingNoun ;
+    Stored_Food = kbcBoundMasc "boi" "boilidi" ;
     Cow = kbcNoun KbcOptional "waaca" "wacali" "TODO_COW_P1" "TODO_COW_P3" "TODO_COW_P1_PL" "TODO_COW_P3_PL" ;
     -- In the UD treebank, loigi (SG) and loigipodi (PL) have lemma oigi;
     -- both are masculine. Godoigi ('our community') has lemma oiigi and
@@ -136,15 +141,21 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Door = kbcMissingNoun ;
     Dove = kbcMissingNoun ;
     Egg = kbcBoundMasc "getegi" "getedi" ;
+    Enemy = kbcBoundMasc "akapetegi" "amapetedipi" ;
+    Expense = kbcBoundMasc "aakatagi" "aakataka" ;
+    Farm = kbcFreeFem "bajeenda" "bajeendatedi" ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
     Food = kbcBoundMasc "weenigi" "weenaGa" ;
     -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
+    Gift = kbcBoundMasc "boonigi" "boonaGa" ;
     Grandfather = kbcBoundMasc "nelokodi" "nelokododipi" ;
     -- Griffiths' bound root acilo is vowel-initial. The automatic paradigm
     -- selects y- before this stem and uses the explicit plural acilodi.
+    Grave = kbcFreeMasc "apiigo" "apiigotedi" ;
     Head = kbcBoundMasc "acilo" "acilodi" ;
+    Heart = kbcBoundFem "aaleGena" "aaleGenali" ;
     Hog_Plum = kbcMissingNoun ;
     -- The automatic paradigm selects l- before this vowel-initial root; the
     -- plural form still needs a verified lemma-level entry.
@@ -156,7 +167,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- nioladi niolatedi 
     Language = kbcBoundMasc "ioladi" "iolatedi" ;
     Life = kbcMissingNoun ;
-    Man = kbcMissingNoun ;
+    Man = kbcFreeMasc "Goneleegiwa" "Goneleegiwadi" ;
     Maria = properNameKbc "Maria" ;
     -- UD lemma otiidi; lotiidi is attested as Number=Plur and Person[psor]=3.
     -- This plurale tantum has no unpossessed or singular form. Gender is
@@ -164,8 +175,14 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- The automatic onset selector recognizes the vowel-initial plural stem
     -- (Griffiths 2002:337).
     Milk = kbcNounPluralOnly KbcBound "otiidi" ;
+    Name = kbcBoundMasc "boonaGadi" "boonaGatedi" ;
+    Need = kbcBoundMasc "aGalanigi" "aGalanaGa" ;
     Nest = kbcMissingNoun ;
     -- Griffiths (2002), s.v. naigi: plural naicoli.
+    News = kbcBoundMasc "bodigi" "bodicetedi" ;
+    Night = kbcMissingNoun ;
+    Oil = kbcMissingNoun ;
+    Palm = kbcMissingNoun ;
     Path = kbcBoundMasc "naigi" "naicoli" ;
     Pedro = properNameKbc "Pedilo" ;
     -- Griffiths (2002:85) gives iwigo/iwicidi; niwigo/niwicidi are not
@@ -173,16 +190,20 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- paradigm generates iwigo, liwigo, and Godiwigo from these forms.
     Picture = kbcBoundMasc "iwigo" "iwicidi" ;
     Pit = kbcMissingNoun ;
+    Pot = kbcFreeFem "boote" "bootitedi" ;
     Pumpkin = kbcMissingNoun ;
-    -- UD treebank: bare weiigi occurs as an NP. The supplied possessive
-    -- paradigm has iniweiigi (1SG), Ganiweiigi (2nd person), niweiigi
-    -- (3rd person), and Goniweiigi (1PL). In the source TBP JSON, the token
-    -- niweiigi is segmented as n + weiigi and glossed Ant-lake. The segment
-    -- sequence is not a surface form; the source analysis is preserved here
-    -- without reinterpreting Ant. The same prefix rule applies to
-    -- the explicit plural base; verify its outputs against a source.
-    River = kbcNounWithPossessive KbcOptional "weiigi" "weiicitedi" KbcMasc kbcPossessiveRiver ;
+    -- A free noun: bare weiigi occurs as an NP in the UD treebank. Griffiths
+    -- (2002:338), Quadro 2, gives the general free-noun prefixes: ini-/Gani-/
+    -- ni-/Goni- before consonants and in-/Gan-/n-/Gon- before vowels.
+    -- The source TBP JSON segments surface niweiigi as n + weiigi and glosses
+    -- the prefix Ant; morphophonology supplies i before the root-initial w.
+    -- The plural possessed base remains explicit; verify its forms from a
+    -- source or speaker data.
+    Lake = kbcFreeMasc "weiigi" "weiicitedi" ;
+    River = kbcFreeMasc "akiidi" "akiititedi" ;
     Seed = kbcMissingNoun ;
+    -- Griffiths (2002): beneela,plural beneelatedi. No 3rd-person possessive forms is provided.
+    Sieve = kbcFreeFem "beneela" "beneelatedi" ;
     -- The parent's gender distinguishes Nheengatu terms, but is irrelevant
     -- in Portuguese, English, and Kadiwéu; the possessor phrase identifies
     -- the parent. Thus each abstract pair shares one Kadiwéu paradigm.
@@ -196,19 +217,24 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Son_Of_Man = kbcBoundMasc "ionigi" "ionigipi" ;
     Son_Of_Woman = kbcBoundMasc "ionigi" "ionigipi" ;
     Daughter_Of_Woman = kbcBoundFem "iona" ("ionigipi" | "ionaGa") ;
-    Stone = kbcNoun KbcOptional "wetiGa" "wetiadi" "TODO_STONE_P1" "TODO_STONE_P3" "TODO_STONE_P1_PL" "TODO_STONE_P3_PL" ;
+    Stone = kbcFreeFem "wetiGa" "wetiadi"  ;
     -- niladigodi niladigotiidi subst masc rua dele
     -- só na cidade
     -- ladigodi rua da cidade
-    Street = kbcBoundMasc "ladigodi" "ladigotiidi" ;
+    Street = kbcFreeMasc "ladigodi" "ladigotiidi" ;
     Tapioca_Cake = kbcNoun KbcOptional "biju" "bejoli" "TODO_CAKE_P1" "TODO_CAKE_P3" "TODO_CAKE_P1_PL" "TODO_CAKE_P3_PL" ;
+    Tent = kbcFreeFem "balaacogo" "balaacogoli";
     -- Griffiths (2002), s.v. ǥatodi: plural Gatotitedi.
     Toucan = kbcNoun KbcOptional "Gatodi" "Gatotitedi" "TODO_TOUCAN_P1" "TODO_TOUCAN_P3" "TODO_TOUCAN_P1_PL" "TODO_TOUCAN_P3_PL" ;
     -- Griffiths (2002), s.v. niale: plural nialeli.
     Tree = kbcNoun KbcOptional "niale" "nialeli" "TODO_TREE_P1" "TODO_TREE_P3" "TODO_TREE_P1_PL" "TODO_TREE_P3_PL" ;
+    Walking_Stick = kbcBoundMasc "giilaGadi" "giilaGadi" ; -- PL not listed in Griffiths (2002)
+    Wave = kbcFreeMasc "ebeeGa" "ebekadi" ;
     Water = kbcMissingNoun ;
     -- The XFST distinguishes homophonous roots by sense and gender.
-    Wife = kbcBoundFem "odawa" "TODO_WIFE_PL" ;
-    Woman = kbcNoun KbcOptional "iwaalo" "iwalepodi" "TODO_WOMAN_P1" "TODO_WOMAN_P3" "TODO_WOMAN_P1_PL" "TODO_WOMAN_P3_PL" ;
+    Wife = kbcBoundFem "odawa" "odawadi" ;
+    Woman = kbcFreeFem "iwaalo" "iwalepodi" ;
     Word = kbcBoundMasc "otaGa" "TODO_WORD_PL" ;
+    Work = kbcBoundMasc "bakedi" "baketedi" ;
+    Work_Place = kbcBoundMasc "bakadi" "bakatedi" ;
 }

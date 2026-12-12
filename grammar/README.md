@@ -18,20 +18,23 @@ other vowels a/e/o/u select the V-initial paradigm, and consonants select
 the C-initial paradigm. The consonant pathway retains the n-initial
 third-person deletion (l+n -> n). Plural formation remains explicit.
 
-The underlying properties remain separate. kbcNounAuto accepts a
-KBC_POSSESSIBILITY value and a KBC_GENDER value independently. Nouns with a
-lexically exceptional possessive series can use kbcNounWithPossessive with a
-custom selector rather than forcing their forms into a regular onset class.
+The underlying properties remain separate: `kbcNounAuto` accepts possession
+class and gender independently, while selecting the relevant prefix paradigm.
+Bound nouns use the bound-noun paradigm (Griffiths 2002:337, Quadro 1);
+optional/free nouns use the free-noun paradigm (Griffiths 2002:338, Quadro 2).
+For free nouns, the prefixes are `ini-`, `Gani-`, `ni-`, and `Goni-` before
+consonant-initial roots, and `in-`, `Gan-`, `n-`, and `Gon-` before
+vowel-initial roots. The onset is detected separately for the lemma and the
+explicit plural base.
 
-River is optional-possession: the UD treebank contains bare weiigi as an NP.
-Its lexically specified possessor forms are iniweiigi, Ganiweiigi, niweiigi,
-and Goniweiigi. The third-person form is niweiigi. The source TBP JSON records
-the surface token niweiigi with the segmentation n + weiigi and MGloss=Ant-lake.
-This segmentation is not a surface form; the source gloss is reported without
-reinterpreting it or equating it with the possessive paradigm. The constructor
-applies the same prefix pattern to the explicit plural base weiicitedi; verify
-those plural possessed forms
-against a dictionary entry or speaker data.
+River is a free noun: bare `weiigi` can occur as an NP in the UD treebank. Its
+possessed forms `iniweiigi`, `Ganiweiigi`, `niweiigi`, and `Goniweiigi` follow
+the general consonant-initial free-noun pattern, not a lexical exception. The
+source TBP JSON segments the surface token `niweiigi` as `n` + `weiigi` and
+glosses the prefix `Ant`; the `i` in the surface form is supplied by
+morphophonology. The constructor generates possessed forms for the explicit
+plural base `weiicitedi`; those plural forms still need confirmation from a
+source or speaker data.
 
 The existing kbcNoun remains the fallback for lexemes whose possessive
 forms are still entered individually. kbcNounPluralOnly remains a distinct
@@ -66,9 +69,9 @@ assertion from the earlier possessive regression script, adapting only the
 constructor calls to the new API. It still checks the generated C-, V-, and
 I-initial forms; parsing iGeladi, liGeladi, João liGeladi, and liGeladi João;
 Milk generation and parsing; and waaca lotiidi. It also checks n-initial
-deletion, all supported vowel onsets, independent onset selection for lemma
-and plural, noun class and gender, River's bare parse and its four specified singular
-possessor forms, and rejects bare parses for bound nouns and singular parses
-for Milk.
+deletion, all supported bound-noun vowel onsets, free-noun C- and V-initial
+prefix sets, independent onset selection for lemma and plural, noun class and
+gender, River's bare parse and its four singular possessor forms, and rejects
+bare parses for bound nouns and singular parses for Milk.
 
 Compilation currently reports warnings for three concrete functions from the attached file that are not declared in the bundled abstract lexicon: Brother_Of_Man, Sister_Of_Man, and Sister_Of_Woman. These pre-existing lexicon/abstract mismatches are retained rather than changing the shared abstract or other language concrete syntaxes in this task.

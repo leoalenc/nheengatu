@@ -40,7 +40,8 @@ cc -table kbcBoundMasc "iwigo" "iwicidi"
 cc -table kbcBoundMasc "nioxoa" "nioxoadipi"
 cc -table kbcBoundMasc "naigi" "naicoli"
 cc -table kbcBoundFem "odawa" "odawadi"
-cc -table kbcNounWithPossessive KbcOptional "weiigi" "weiicitedi" KbcMasc kbcPossessiveRiver
+cc -table kbcFreeMasc "weiigi" "weiicitedi"
+cc -table kbcFreeFem "afoo" "efoo"
 cc -table River
 cc -table kbcNounPluralOnly KbcBound "otiidi"
 p -cat=Item -lang=GraKbc "iGeladi"
@@ -111,8 +112,22 @@ expect 'KbcP3Pl => lacilo'
 expect 'g . OperKbc.KbcMasc'
 expect 'g . OperKbc.KbcFem'
 expect 's . Oper.Sg => Predef.nonExist'
-# The general constructor keeps optional possession independent of gender.
+# The general constructor keeps optional possession independent of gender,
+# and selects the free-noun Table 2 prefix set automatically.
 expect 's . Oper.Sg => weiigi'
+# Free-noun vowel-initial prefixes (Table 2) are selected automatically.
+expect 'KbcP1Sg => inafoo'
+expect 'KbcP2Sg => Ganafoo'
+expect 'KbcP3Sg => nafoo'
+expect 'KbcP1Pl => Gonafoo'
+expect 'KbcP2Pl => Ganafoo'
+expect 'KbcP3Pl => nafoo'
+expect 'KbcP1Sg => inefoo'
+expect 'KbcP2Sg => Ganefoo'
+expect 'KbcP3Sg => nefoo'
+expect 'KbcP1Pl => Gonefoo'
+expect 'KbcP2Pl => Ganefoo'
+expect 'KbcP3Pl => nefoo'
 expect 'poss . Oper.Sg => OperKbc.KbcP1Sg => iniweiigi'
 expect 'poss . Oper.Sg => OperKbc.KbcP2Sg => Ganiweiigi'
 expect 'poss . Oper.Sg => OperKbc.KbcP3Sg => niweiigi'
@@ -163,4 +178,4 @@ if grep -Eq 'TheSG .*Milk' regression.out; then
   exit 1
 fi
 
-echo "PASS: GF compiled; automatic onset selection, bound masculine/feminine wrappers, optional nouns, n-initial deletion, plurale tantum, and core possessive parse regressions checked."
+echo "PASS: GF compiled; bound-noun and free-noun C/V prefix paradigms, automatic onset selection, bound masculine/feminine and free masculine/feminine wrappers, n-initial deletion, optional bare forms, plurale tantum, and possessive parse regressions checked."
