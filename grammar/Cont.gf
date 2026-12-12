@@ -38,14 +38,20 @@ fun
   Brother_Of_Woman : SimpleKind;
   Canoe : SimpleKind;
   Child : SimpleKind;
+  Climb : SimpleKind;
+  Cloud : SimpleKind;
   City : SimpleKind;
   Coin : SimpleKind;
   Cooked_Food : SimpleKind;
   Community : SimpleKind;
   Cow : SimpleKind;
   Crown : SimpleKind;
+  Cultivated_Plot : SimpleKind;
   Daughter_Of_Man : SimpleKind;
   Daughter_Of_Woman : SimpleKind;
+  Debt : SimpleKind;
+  Death : SimpleKind;
+  Dog : SimpleKind;
   Door : SimpleKind;
   Dove : SimpleKind;
   Drink : SimpleKind;
@@ -56,6 +62,7 @@ fun
   Face : SimpleKind;
   Farm : SimpleKind;
   Father : SimpleKind;
+  Mother : SimpleKind;
   Feather : SimpleKind;
   Fire : SimpleKind;
   Fish : SimpleKind;
@@ -67,6 +74,7 @@ fun
   Grandfather : SimpleKind;
   Grandmother : SimpleKind;
   Grave : SimpleKind;
+  Habit : SimpleKind;
   Hair : SimpleKind;
   Hand : SimpleKind;
   Head : SimpleKind;
@@ -78,6 +86,8 @@ fun
   Hook : SimpleKind;
   Hour : SimpleKind;
   House : SimpleKind;
+  Hunt : SimpleKind;
+  Suffering : SimpleKind;
   Husband : SimpleKind;
   Joanna : SimpleKind;
   John : SimpleKind;
@@ -104,7 +114,10 @@ fun
   Pot : SimpleKind;
   Pumpkin : SimpleKind;
   River : SimpleKind;
+  Shelf : SimpleKind;
+  Seasoned_Food : SimpleKind;
   Seed : SimpleKind;
+  Service : SimpleKind;
   Sieve : SimpleKind;
   Sister_Of_Man : SimpleKind;
   Sister_Of_Woman : SimpleKind;
@@ -112,6 +125,7 @@ fun
   Son_Of_Woman : SimpleKind;
   Stone : SimpleKind;
   Stored_Food : SimpleKind;
+  Story : SimpleKind;
   Street : SimpleKind;
   Sun : SimpleKind;
   Tapioca_Cake : SimpleKind;
@@ -120,10 +134,12 @@ fun
   Tree : SimpleKind;
   Walking_Stick : SimpleKind;
   Wave : SimpleKind;
+  Weakness : SimpleKind;
   Wind : SimpleKind;
   Water : SimpleKind;
   Wife : SimpleKind;
   Woman : SimpleKind;
+  Wonder : SimpleKind;
   Word : SimpleKind;
   Work : SimpleKind;
   Work_Place : SimpleKind;

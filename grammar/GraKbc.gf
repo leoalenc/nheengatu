@@ -131,6 +131,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Coin = kbcFreeFem "beexo" "beexotedi" ;
     Cooked_Food = kbcMissingNoun ;
     Stored_Food = kbcBoundMasc "boi" "boilidi" ;
+    Climb = kbcBoundFem "alaGate" "alaGateli" ;
     Cow = kbcNoun KbcOptional "waaca" "wacali" "TODO_COW_P1" "TODO_COW_P3" "TODO_COW_P1_PL" "TODO_COW_P3_PL" ;
     -- In the UD treebank, loigi (SG) and loigipodi (PL) have lemma oigi;
     -- both are masculine. Godoigi ('our community') has lemma oiigi and
@@ -138,12 +139,17 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- attested surface forms loigi, Godoigi, and loigipodi. Reconcile the
     -- oiigi lemma assigned to Godoigi with the XFST/Griffiths spelling.
     Community = kbcBoundMasc "oigi" "oigipodi" ;
+    Cultivated_Plot = kbcBoundMasc "ixoGotagi" "ixoGotaka" ;
+    Debt = kbcBoundMasc "naalewe" "naaleweli" ;
     Door = kbcMissingNoun ;
     Dove = kbcMissingNoun ;
     Egg = kbcBoundMasc "getegi" "getedi" ;
     Enemy = kbcBoundMasc "akapetegi" "amapetedipi" ;
     Expense = kbcBoundMasc "aakatagi" "aakataka" ;
     Farm = kbcFreeFem "bajeenda" "bajeendatedi" ;
+    -- TODO: irregular nouns, e.g., eiodo 'my father', eliodi 'his father', eniodo 'mother'.
+    Father = kbcBoundMasc "iodi" "iododipi" ; 
+    Mother = kbcBoundFem "iodo" "iododipi" ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
@@ -154,6 +160,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- Griffiths' bound root acilo is vowel-initial. The automatic paradigm
     -- selects y- before this stem and uses the explicit plural acilodi.
     Grave = kbcFreeMasc "apiigo" "apiigotedi" ;
+    Habit = kbcBoundMasc "akatigi" "akataGa" ;
     Head = kbcBoundMasc "acilo" "acilodi" ;
     Heart = kbcBoundFem "aaleGena" "aaleGenali" ;
     Hog_Plum = kbcMissingNoun ;
@@ -161,6 +168,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- plural form still needs a verified lemma-level entry.
     Hook = kbcBoundFem "omiigo" "omiigoli" ;
     House = kbcBoundMasc "iGeladi" "iGelatedi" ;
+    Hunt = kbcBoundMasc "awikajegi" "awikajetedi" ;
+    Suffering = kbcBoundMasc "awikodigi" "awikodico" ;
     Husband = kbcBoundMasc "odawa" "odawadi" ;
     Joanna = properNameKbc "Joana" ;
     Knife = kbcBoundMasc "odaajo" "odaajoli" ;
@@ -201,9 +210,12 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     -- source or speaker data.
     Lake = kbcFreeMasc "weiigi" "weiicitedi" ;
     River = kbcFreeMasc "akiidi" "akiititedi" ;
+    Shelf = kbcBoundFem "anodaGalate" "anodaGaladi" ;
+    Seasoned_Food = kbcBoundMasc "biogo" "biko" ;
     Seed = kbcMissingNoun ;
     -- Griffiths (2002): beneela,plural beneelatedi. No 3rd-person possessive forms is provided.
     Sieve = kbcFreeFem "beneela" "beneelatedi" ;
+    Story = kbcBoundMasc "atematigo" "atematiko" ;
     -- The parent's gender distinguishes Nheengatu terms, but is irrelevant
     -- in Portuguese, English, and Kadiwéu; the possessor phrase identifies
     -- the parent. Thus each abstract pair shares one Kadiwéu paradigm.
@@ -217,6 +229,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Son_Of_Man = kbcBoundMasc "ionigi" "ionigipi" ;
     Son_Of_Woman = kbcBoundMasc "ionigi" "ionigipi" ;
     Daughter_Of_Woman = kbcBoundFem "iona" ("ionigipi" | "ionaGa") ;
+    Service = kbcBoundMasc "oenatagi" "oenataka" ;
     Stone = kbcFreeFem "wetiGa" "wetiadi"  ;
     -- niladigodi niladigotiidi subst masc rua dele
     -- só na cidade
@@ -231,10 +244,12 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Walking_Stick = kbcBoundMasc "giilaGadi" "giilaGadi" ; -- PL not listed in Griffiths (2002)
     Wave = kbcFreeMasc "ebeeGa" "ebekadi" ;
     Water = kbcMissingNoun ;
+    Weakness = kbcBoundMasc "aGamalaGa" "aGamaleGeco" ;
     -- The XFST distinguishes homophonous roots by sense and gender.
     Wife = kbcBoundFem "odawa" "odawadi" ;
     Woman = kbcFreeFem "iwaalo" "iwalepodi" ;
-    Word = kbcBoundMasc "otaGa" "TODO_WORD_PL" ;
+    Wonder = kbcBoundMasc "biniigi" "binico" ;
+    Word = kbcBoundMasc "otaGa" "otaka" ;
     Work = kbcBoundMasc "bakedi" "baketedi" ;
     Work_Place = kbcBoundMasc "bakadi" "bakatedi" ;
 }
