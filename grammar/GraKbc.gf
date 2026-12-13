@@ -149,6 +149,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Farm = kbcFreeFem "bajeenda" "bajeendatedi" ;
     -- TODO: irregular nouns, e.g., eiodo 'my father', eliodi 'his father', eniodo 'mother'.
     Father = kbcBoundMasc "iodi" "iododipi" ; 
+    Mistake = kbcBoundMasc "batiigi" "batico" ;
     Mother = kbcBoundFem "iodo" "iododipi" ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
@@ -173,8 +174,8 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Husband = kbcBoundMasc "odawa" "odawadi" ;
     Joanna = properNameKbc "Joana" ;
     Knife = kbcBoundMasc "odaajo" "odaajoli" ;
-    -- nioladi niolatedi 
-    Language = kbcBoundMasc "ioladi" "iolatedi" ;
+    -- ioladi iolatedi (Griffiths 2002)
+    Language = kbcFreeMasc "ioladi" "iolatedi" ;
     Life = kbcMissingNoun ;
     Man = kbcFreeMasc "Goneleegiwa" "Goneleegiwadi" ;
     Maria = properNameKbc "Maria" ;
