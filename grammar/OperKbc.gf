@@ -102,6 +102,20 @@ resource OperKbc = open Oper, Prelude in {
         _ => kbcFreePossessiveC stem
       } ;
 
+    -- N-prefixed forms let a bound root occur as a free nominal. The same
+    -- onset-sensitive n/ni allomorphy applies to singular and plural bases:
+    -- n before vowels and ni before consonants (e.g. iwigo -> niwigo;
+    -- watece -> niwatece).
+    kbcNPrefixForm : Str -> Str =
+      \stem -> case stem of {
+        "a" + rest => "n" + stem ;
+        "e" + rest => "n" + stem ;
+        "i" + rest => "n" + stem ;
+        "o" + rest => "n" + stem ;
+        "u" + rest => "n" + stem ;
+        _ => "ni" + stem
+      } ;
+
     -- Select prefix allomorphy from the stem's first segment. The project
     -- orthography's vowel inventory follows the XFST script (a, e, i, o, u);
     -- i-initial stems have a separate 1SG coalescence rule. The fallback is
@@ -116,9 +130,11 @@ resource OperKbc = open Oper, Prelude in {
         _ => kbcPossessiveC stem
       } ;
 
+    -- Bound roots cannot surface bare, but their n-prefixed forms are
+    -- licensed as free nominals. Optional roots retain the unprefixed forms.
     kbcBareNounForms : KBC_POSSESSIBILITY -> Str -> Str -> Number => Str =
       \class,lemma,plural -> case class of {
-        KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+        KbcBound => table {Sg => kbcNPrefixForm lemma ; Pl => kbcNPrefixForm plural} ;
         KbcOptional => table {Sg => lemma ; Pl => plural}
       } ;
 
@@ -160,10 +176,10 @@ resource OperKbc = open Oper, Prelude in {
     kbcNounPluralOnly : KBC_POSSESSIBILITY -> Str -> KBC_KIND =
       \class,root -> {
         -- Number defect and possessor requirement are separate properties:
-        -- pluralia tantum lack singular forms; bound nouns also lack bare
-        -- forms. An optional-possession pluralia tantum may occur bare plural.
+        -- Pluralia tantum lack singular forms. Bound pluralia use the
+        -- n-prefixed plural form as a free nominal; optional ones may be bare.
         s = case class of {
-          KbcBound => table {Sg => kbcNoForm ; Pl => kbcNoForm} ;
+          KbcBound => table {Sg => kbcNoForm ; Pl => kbcNPrefixForm root} ;
           KbcOptional => table {Sg => kbcNoForm ; Pl => root}
         } ;
         poss = table {

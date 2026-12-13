@@ -37,6 +37,7 @@ cc -table kbcBoundMasc "efoo" "efodi"
 cc -table kbcBoundMasc "ufoo" "ufodi"
 cc -table kbcNounAuto KbcBound "Geladi" "acilodi" KbcMasc
 cc -table kbcBoundMasc "iwigo" "iwicidi"
+cc -table kbcBoundFem "watece" "wateceli"
 cc -table kbcBoundMasc "nioxoa" "nioxoadipi"
 cc -table kbcBoundMasc "naigi" "naicoli"
 cc -table kbcBoundFem "odawa" "odawadi"
@@ -46,16 +47,23 @@ cc -table River
 cc -table kbcNounPluralOnly KbcBound "otiidi"
 p -cat=Item -lang=GraKbc "iGeladi"
 p -cat=Item -lang=GraKbc "iwigo"
+p -cat=Item -lang=GraKbc "niwigo"
+p -cat=Item -lang=GraKbc "niwicidi"
+p -cat=Item -lang=GraKbc "niwatece"
+p -cat=Item -lang=GraKbc "niwateceli"
 p -cat=Item -lang=GraKbc "liGeladi"
 p -cat=Item -lang=GraKbc "João liGeladi"
 p -cat=Item -lang=GraKbc "liGeladi João"
 p -cat=Item -lang=GraKbc "nioxoa"
 p -cat=Item -lang=GraKbc "weiigi"
+p -cat=Item -lang=GraKbc "akiidi"
+p -cat=Item -lang=GraKbc "nakiidi"
 p -cat=Item -lang=GraKbc "iniweiigi"
 p -cat=Item -lang=GraKbc "Ganiweiigi"
 p -cat=Item -lang=GraKbc "niweiigi"
 p -cat=Item -lang=GraKbc "Goniweiigi"
 p -cat=Item -lang=GraKbc "lotiidi"
+p -cat=Item -lang=GraKbc "notiidi"
 p -cat=Item -lang=GraKbc "waaca lotiidi"
 l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind_ (Poss_ Her Milk))))
 l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind_ (Poss_ His Milk))))
@@ -111,7 +119,13 @@ expect 'KbcP3Pl => lacilo'
 # The convenience wrappers encode gender and boundness without exposing onset.
 expect 'g . OperKbc.KbcMasc'
 expect 'g . OperKbc.KbcFem'
-expect 's . Oper.Sg => Predef.nonExist'
+# Bound roots expose n-prefixed free forms; their unprefixed roots stay hidden.
+expect 's . Oper.Sg => niGeladi'
+expect 's . Oper.Pl => niGelatedi'
+expect 's . Oper.Sg => niwigo'
+expect 's . Oper.Pl => niwicidi'
+expect 's . Oper.Sg => niwatece'
+expect 's . Oper.Pl => niwateceli'
 # The general constructor keeps optional possession independent of gender,
 # and selects the free-noun Table 2 prefix set automatically.
 expect 's . Oper.Sg => weiigi'
@@ -141,15 +155,18 @@ expect 'poss . Oper.Pl => OperKbc.KbcP1Pl => Goniweiicitedi'
 expect 'poss . Oper.Pl => OperKbc.KbcP2Pl => Ganiweiicitedi'
 expect 'poss . Oper.Pl => OperKbc.KbcP3Pl => niweiicitedi'
 expect 'mkItemNonDeitic (TheSG (mkKind River))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ My River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ YourSG River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ YourPL River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ His River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Its River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Their River)))'
-expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Our River)))' 
-# Plural-only milk remains an independent defective paradigm.
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ My Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ YourSG Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ YourPL Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ His Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Its Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Their Lake)))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Our Lake)))' 
+# Plural-only Milk remains singular-defective and gets an n-prefixed
+# free-noun form from its plural root.
+expect 's . Oper.Sg => Predef.nonExist'
+expect 's . Oper.Pl => notiidi'
 expect 'KbcP1Sg => yotiidi'
 expect 'KbcP2Sg => Gadotiidi'
 expect 'KbcP3Sg => lotiidi'
@@ -167,15 +184,14 @@ expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her House)))'
 expect 'Poss (mkPsor SG John) (TheSG (mkKind House))'
 expect 'Poss (mkPsor SG Cow) (ThePL (mkKind Milk))'
 expect 'mkItemNonDeitic (TheSG (mkKind River))'
-if grep -Eq 'mkItemNonDeitic \(TheSG \(mkKind (House|Picture)\)\)' regression.out; then
-  echo "FAIL: bound House or Picture received a bare parse" >&2
-  cat regression.out >&2
-  exit 1
-fi
+expect 'mkItemNonDeitic (TheSG (mkKind Canoe))'
+expect 'mkItemNonDeitic (ThePL (mkKind Canoe))'
+expect 'mkItemNonDeitic (TheSG (mkKind Picture))'
+expect 'mkItemNonDeitic (ThePL (mkKind Picture))'
 if grep -Eq 'TheSG .*Milk' regression.out; then
   echo "FAIL: pluralia tantum Milk received a singular parse" >&2
   cat regression.out >&2
   exit 1
 fi
 
-echo "PASS: GF compiled; bound-noun and free-noun C/V prefix paradigms, automatic onset selection, bound masculine/feminine and free masculine/feminine wrappers, n-initial deletion, optional bare forms, plurale tantum, and possessive parse regressions checked."
+echo "PASS: GF compiled; n-prefixed free forms for bound roots (singular and plural), personal possessive paradigms, automatic onset selection, bound/free noun wrappers, n-initial deletion, optional bare forms, plurale tantum, and possessive parse regressions checked."
