@@ -1,0 +1,14 @@
+-- Number/gender agreement for the current jo-class definite determiner.
+i -retain GraKbc.gf
+-- Generate: gendered singular forms; one plural form for both genders.
+l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Lake)))
+l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Canoe)))
+l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Egg)))
+l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Stone)))
+-- Parse attested forms plus a feminine-plural candidate for neutralization.
+p -cat=Item -lang=GraKbc "ijo weiigi"
+p -cat=Item -lang=GraKbc "ajo niwatece"
+p -cat=Item -lang=GraKbc "ijoa nigetedi"
+-- This plural feminine noun still takes the single masculine-shaped plural form.
+p -cat=Item -lang=GraKbc "ijoa wetiadi"
+q

@@ -8,17 +8,22 @@ resource OperKbc = open Oper, Prelude in {
   -- syncretic (li-/l-), so Kadiwéu maps both values to the same noun forms.
   param KBC_PFORM = KbcP1Sg | KbcP2Sg | KbcP3Sg | KbcP1Pl | KbcP2Pl | KbcP3Pl ;
   param KBC_GENDER = KbcMasc | KbcFem | KbcGenderUnknown ;
+  -- A classifier is a number- and gender-indexed determiner paradigm. Keeping
+  -- it on the NP lets us add classifier meanings without changing noun entries.
+
   -- Possessor requirement is lexical and independent of prefix allomorphy.
   param KBC_POSSESSIBILITY = KbcBound | KbcOptional ;
 
   oper
+    KbcClassifier : Type = Number => KBC_GENDER => Str ;
+
     KBC_KIND : Type = {
       s : Number => Str ;
       poss : Number => KBC_PFORM => Str ;
       g : KBC_GENDER
     } ;
     KBC_NONDEITIC : Type = {
-      s : Str ; n : Number ; det : Str ;
+      s : Str ; n : Number ; det : Str ; class : KbcClassifier ;
       poss : Number => KBC_PFORM => Str ;
       g : KBC_GENDER
     } ;
@@ -225,9 +230,34 @@ resource OperKbc = open Oper, Prelude in {
       \name -> kbcNoun KbcOptional name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
         "TODO_NAME_P1_PL" "TODO_NAME_P3_PL" ;
 
+    -- Fixed legacy forms can be represented as a degenerate classifier table.
+    kbcFixedClassifier : Str -> KbcClassifier =
+      \form -> table {
+        Sg => table {_ => form} ;
+        Pl => table {_ => form}
+      } ;
+
+    -- The current generic definite classifier is the jo-class: ijo/ajo in
+    -- the singular and ijoa in the plural. The plural form is gender-neutral.
+    kbcJoClassifier : KbcClassifier = table {
+      Sg => table {
+        KbcMasc => "ijo" ;
+        KbcFem => "ajo" ;
+        KbcGenderUnknown => variants {"ijo" ; "ajo"}
+      } ;
+      Pl => table {_ => "ijoa"}
+    } ;
+
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
       \n,d,k -> {
-        s = d ++ k.s ! n ; n = n ; det = d ; poss = k.poss ; g = k.g
+        s = d ++ k.s ! n ; n = n ; det = d ; class = kbcFixedClassifier d ;
+        poss = k.poss ; g = k.g
+      } ;
+
+    kbcClassifierDeterminer : Number -> KbcClassifier -> KBC_KIND -> KBC_NONDEITIC =
+      \n,class,k -> {
+        s = class ! n ! k.g ++ k.s ! n ; n = n ;
+        det = class ! n ! k.g ; class = class ; poss = k.poss ; g = k.g
       } ;
 
     kbcPossessum : KBC_NONDEITIC -> Number -> Person -> Str =

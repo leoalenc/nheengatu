@@ -62,8 +62,10 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
 
     SG = {s = "" ; n = Sg} ;
     PL = {s = "" ; n = Pl} ;
-    TheSG = kbcDeterminer Sg "" ;
-    ThePL = kbcDeterminer Pl "" ;
+    --TheSG = kbcDeterminer Sg "" ;
+    --ThePL = kbcDeterminer Pl "" ;
+    TheSG = kbcClassifierDeterminer Sg kbcJoClassifier ;
+    ThePL = kbcClassifierDeterminer Pl kbcJoClassifier ;
     This = kbcDeterminer Sg "ica" ;
     That = kbcDeterminer Sg "ajo" ;
     These = kbcDeterminer Pl "TODO_DEMONSTRATIVE_PL" ;
