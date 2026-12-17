@@ -1,14 +1,26 @@
--- Number/gender agreement for the current jo-class definite determiner.
+-- Number/gender agreement and optional realization of the current jo-class determiner.
+i -retain GraPor.gf
+i -retain GraYrl.gf
 i -retain GraKbc.gf
 -- Generate: gendered singular forms; one plural form for both genders.
-l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Lake)))
-l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Canoe)))
-l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Egg)))
-l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Stone)))
--- Parse attested forms plus a feminine-plural candidate for neutralization.
+l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Lake)))
+l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Canoe)))
+l -all -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Egg)))
+l -all -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Stone)))
+-- TheSG and ThePL can be silent, as in Nheengatu, while overt classifier
+-- forms remain available as alternatives.
+l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind_ (Poss_ His House))))
+-- Parse bare bound roots and possessed nouns through the silent determiner.
+p -cat=Item -lang=GraKbc "liGeladi"
+p -cat=Item -lang=GraKbc "niwatece"
+p -cat=Item -lang=GraKbc "nigetedi"
+-- Overt classifiers remain parseable.
 p -cat=Item -lang=GraKbc "ijo weiigi"
 p -cat=Item -lang=GraKbc "ajo niwatece"
 p -cat=Item -lang=GraKbc "ijoa nigetedi"
--- This plural feminine noun still takes the single masculine-shaped plural form.
+-- The plural feminine noun takes the same overt plural classifier.
 p -cat=Item -lang=GraKbc "ijoa wetiadi"
+-- Silent Kadiwéu determiners map to Portuguese NPs with overt articles.
+p -cat=Item -lang=GraKbc "liGeladi" | l -lang=GraPor
+p -cat=Item -lang=GraKbc "niwatece" | l -lang=GraPor
 q

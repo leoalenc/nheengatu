@@ -13,7 +13,7 @@ TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 cp "$GRAMMAR_DIR"/*.gf "$TMP"/
 cd "$TMP"
-"$GF" -make GraKbc.gf >compile.log 2>&1 || { cat compile.log >&2; exit 1; }
+"$GF" -make GraPor.gf GraYrl.gf GraKbc.gf >compile.log 2>&1 || { cat compile.log >&2; exit 1; }
 "$GF" -s < "$TEST_DIR/kbc-np-determiners.gfs" >regression.out 2>&1
 expect() {
   if ! grep -Fq -- "$1" regression.out; then
@@ -23,11 +23,20 @@ expect() {
   fi
 }
 expect 'ijo weiigi'
-expect 'ajo niwatece'
+expect 'mkItemNonDeitic (That (mkKind Canoe))'
 expect 'ijoa nigetedi'
 expect 'ijoa wetiadi'
+expect 'niwatece'
+expect 'liGeladi'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her House)))'
+expect 'mkItemNonDeitic (ThePL (mkKind Egg))'
+expect 'mkItemNonDeitic (TheSG (mkKind Canoe))'
+expect 'mkItemNonDeitic (TheSG (mkKind_ (Poss_ His House)))'
 expect 'TheSG (mkKind Lake)'
 expect 'TheSG (mkKind Canoe)'
 expect 'ThePL (mkKind Egg)'
 expect 'ThePL (mkKind Stone)'
-echo "PASS: TheSG selects ijo/ajo by noun gender; ThePL uses ijoa for masculine and feminine plurals."
+expect 'a casa dela'
+expect 'a casa dele'
+expect 'a canoa'
+echo "PASS: overt and silent determiners parse; TheSG agrees with noun gender, ThePL is neutralized, and silent Kadiwéu NPs translate to Portuguese."

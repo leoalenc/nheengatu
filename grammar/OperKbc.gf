@@ -237,15 +237,16 @@ resource OperKbc = open Oper, Prelude in {
         Pl => table {_ => form}
       } ;
 
-    -- The current generic definite classifier is the jo-class: ijo/ajo in
-    -- the singular and ijoa in the plural. The plural form is gender-neutral.
+    -- The jo-class has gendered overt singular forms (ijo/ajo), one plural
+    -- form (ijoa), and a zero realization in every number/gender cell. This
+    -- lets TheSG/ThePL mark bare Kadiwéu NPs while remaining overtly usable.
     kbcJoClassifier : KbcClassifier = table {
       Sg => table {
-        KbcMasc => "ijo" ;
-        KbcFem => "ajo" ;
-        KbcGenderUnknown => variants {"ijo" ; "ajo"}
+        KbcMasc => variants {"ijo" ; ""} ;
+        KbcFem => variants {"ajo" ; ""} ;
+        KbcGenderUnknown => variants {"ijo" ; "ajo" ; ""}
       } ;
-      Pl => table {_ => "ijoa"}
+      Pl => table {_ => variants {"ijoa" ; ""}}
     } ;
 
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =

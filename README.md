@@ -4,9 +4,9 @@ This working bundle adds the first number/gender-sensitive classifier paradigm f
 
 ## Current scope
 
-`KBC_NONDEITIC` stores `class : KbcClassifier`, where `KbcClassifier` is a number-by-gender surface paradigm. The current `kbcJoClassifier` realizes `ijo` (masculine singular), `ajo` (feminine singular), and `ijoa` for either gender in the plural. `TheSG` and `ThePL` select that paradigm. No classifier meanings such as Sitting or Absent are added to the abstract syntax.
+`KBC_NONDEITIC` stores `class : KbcClassifier`, where `KbcClassifier` is a number-by-gender surface paradigm. The current `kbcJoClassifier` has overt `ijo` (masculine singular), `ajo` (feminine singular), and `ijoa` (plural, for either gender). It also has a zero realization in every number/gender cell, so `TheSG` and `ThePL` can be silent as in Nheengatu. This lets bare Kadiwéu forms such as `niwatece` and `liGeladi` parse through the existing abstract syntax. Portuguese supplies its article for these same analyses (for example, `liGeladi` → `a casa dele/dela`). No classifier meanings such as Sitting or Absent are added to the abstract syntax.
 
-The regression set checks attested NP forms and the plural form with a feminine noun to exercise gender neutralization. The Portuguese translations are retained in the TSV fixture for the later cross-language tests.
+The regression set checks overt and silent determiner forms, including bare bound and possessed nouns, plural gender neutralization, and Kadiwéu-to-Portuguese translation. The Portuguese translations are retained in the TSV fixture for the broader test set.
 
 ## Treebank fixture
 
@@ -22,4 +22,4 @@ From this directory, with GF 3.12 available on `PATH`, run:
 testfiles/test-kbc-np-determiners.sh
 ```
 
-The test compiles `GraKbc.gf` and checks generation and parsing for singular masculine/feminine forms and the single plural form.
+The test compiles the Kadiwéu, Portuguese, and Nheengatu concretes. It checks overt and silent classifier realizations, parses bare bound and possessed NPs, and verifies Portuguese translations of `liGeladi` and `niwatece`.
