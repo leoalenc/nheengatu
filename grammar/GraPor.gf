@@ -20,7 +20,7 @@ concrete GraPor of Lex = open Oper, OperPor in {
     NonDeitic = ITEM_POR ;
     PossPro = POSSPRO ;
     Num = DEF_POR ;
-    Classifier = CLASSIFIER_POR ;
+    Classifier = {s : Str} ;
 
   lin
     Pred pol item st =
@@ -30,16 +30,16 @@ concrete GraPor of Lex = open Oper, OperPor in {
     IndLevelState quality = {s=\\n,g => quality.s ! n ! g ; l= Ind} ;
     mkItemDeitic var = mkItemPor var;
     mkItemNonDeitic nonvar =  mkItemPor nonvar ;
-    ProxClassifierSG classifier kind = detPor Sg ("este"|"esse") ("esta"|"essa") kind ;
-    ClassifierSG classifier kind = detPor Sg "o" "a" kind ;
-    ProxClassifierPL classifier kind = detPor Pl "estes" "estas" kind ;
-    ClassifierPL classifier kind = detPor Pl "os" "as" kind ;
-    Standing = PorStanding ;
-    Sitting = PorSitting ;
-    Coming = PorComing ;
-    Lying = PorLying ;
-    GoingAway = PorGoingAway ;
-    Absent = PorAbsent ;
+    ProxClassifierSG classifier kind = withClassifier classifier.s (detPor Sg ("este"|"esse") ("esta"|"essa") kind) ;
+    ClassifierSG classifier kind = withClassifier classifier.s (detPor Sg "o" "a" kind) ;
+    ProxClassifierPL classifier kind = withClassifier classifier.s (detPor Pl "estes" "estas" kind) ;
+    ClassifierPL classifier kind = withClassifier classifier.s (detPor Pl "os" "as" kind) ;
+    Standing = {s = []} ;
+    Sitting = {s = []} ;
+    Coming = {s = []} ;
+    Lying = {s = []} ;
+    GoingAway = {s = []} ;
+    Absent = {s = []} ;
     mkKind k = mkKindPor k ;
     mkKind_ k = mkKindPor k ;
     mkPropLoc loc = mkPropLocPor loc ;
@@ -167,4 +167,9 @@ Wife = regNounPor ("esposa"|"mulher") Fem;
 Woman = nounPor "mulher" "mulheres" Fem;
 Word = regNounPor "palavra" Fem;
 
+
+  oper
+    -- Keep the silent classifier in the parse so GF reconstructs its root.
+    withClassifier : Str -> ITEM_POR -> ITEM_POR =
+      \marker,np -> np ** {s = \\c => marker ++ np.s ! c} ;
 }
