@@ -5,3 +5,8 @@
 *.dot
 *.bak
 *.bak.*
+*.errors
+*.*dt.txt
+output.*
+*.tgz
+
