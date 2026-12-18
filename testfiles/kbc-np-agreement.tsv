@@ -1,0 +1,208 @@
+group	expected	det	noun	comment
+control	accept	-	iwaalo	bare noun in reference grammar
+control	accept	-	iwalepodi	bare noun in reference grammar
+gender	accept	ajo	iwaalo	singular feminine noun
+gender	accept	naGajo	iwaalo	singular feminine noun
+gender	accept	nGajo	iwaalo	singular feminine noun
+gender	reject	ijo	iwaalo	singular feminine noun
+gender	reject	niGijo	iwaalo	singular feminine noun
+gender	reject	nGijo	iwaalo	singular feminine noun
+gender	accept	aca	iwaalo	singular feminine noun
+gender	accept	naGaca	iwaalo	singular feminine noun
+gender	accept	nGaca	iwaalo	singular feminine noun
+gender	reject	ica	iwaalo	singular feminine noun
+gender	reject	niGica	iwaalo	singular feminine noun
+gender	reject	nGica	iwaalo	singular feminine noun
+gender	accept	ana	iwaalo	singular feminine noun
+gender	accept	naGana	iwaalo	singular feminine noun
+gender	accept	nGana	iwaalo	singular feminine noun
+gender	reject	ina	iwaalo	singular feminine noun
+gender	reject	niGina	iwaalo	singular feminine noun
+gender	reject	nGina	iwaalo	singular feminine noun
+gender	accept	adi	iwaalo	singular feminine noun
+gender	accept	naGadi	iwaalo	singular feminine noun
+gender	accept	nGadi	iwaalo	singular feminine noun
+gender	reject	idi	iwaalo	singular feminine noun
+gender	reject	niGidi	iwaalo	singular feminine noun
+gender	reject	nGidi	iwaalo	singular feminine noun
+gender	accept	ada	iwaalo	singular feminine noun
+gender	accept	naGada	iwaalo	singular feminine noun
+gender	accept	nGada	iwaalo	singular feminine noun
+gender	reject	ida	iwaalo	singular feminine noun
+gender	reject	niGida	iwaalo	singular feminine noun
+gender	reject	nGida	iwaalo	singular feminine noun
+gender	accept	ani	iwaalo	singular feminine noun
+gender	accept	naGani	iwaalo	singular feminine noun
+gender	accept	nGani	iwaalo	singular feminine noun
+gender	reject	ini	iwaalo	singular feminine noun
+gender	reject	niGini	iwaalo	singular feminine noun
+gender	reject	nGini	iwaalo	singular feminine noun
+number	observe	ajo	iwalepodi	noun only
+number	observe	ijoa	iwaalo	determiner only
+number	observe	ijoa	iwalepodi	both
+number	observe	naGajo	iwalepodi	noun only
+number	observe	niGijoa	iwaalo	determiner only
+number	observe	niGijoa	iwalepodi	both
+number	observe	adi	iwalepodi	noun only
+number	observe	idiwa	iwaalo	determiner only
+number	observe	idiwa	iwalepodi	both
+number	observe	naGadi	iwalepodi	noun only
+number	observe	niGidiwa	iwaalo	determiner only
+number	observe	niGidiwa	iwalepodi	both
+control	accept	-	niwatece	bare noun in reference grammar
+control	accept	-	niwateceli	bare noun in reference grammar
+gender	accept	ajo	niwatece	singular feminine noun
+gender	accept	naGajo	niwatece	singular feminine noun
+gender	accept	nGajo	niwatece	singular feminine noun
+gender	reject	ijo	niwatece	singular feminine noun
+gender	reject	niGijo	niwatece	singular feminine noun
+gender	reject	nGijo	niwatece	singular feminine noun
+gender	accept	aca	niwatece	singular feminine noun
+gender	accept	naGaca	niwatece	singular feminine noun
+gender	accept	nGaca	niwatece	singular feminine noun
+gender	reject	ica	niwatece	singular feminine noun
+gender	reject	niGica	niwatece	singular feminine noun
+gender	reject	nGica	niwatece	singular feminine noun
+gender	accept	ana	niwatece	singular feminine noun
+gender	accept	naGana	niwatece	singular feminine noun
+gender	accept	nGana	niwatece	singular feminine noun
+gender	reject	ina	niwatece	singular feminine noun
+gender	reject	niGina	niwatece	singular feminine noun
+gender	reject	nGina	niwatece	singular feminine noun
+gender	accept	adi	niwatece	singular feminine noun
+gender	accept	naGadi	niwatece	singular feminine noun
+gender	accept	nGadi	niwatece	singular feminine noun
+gender	reject	idi	niwatece	singular feminine noun
+gender	reject	niGidi	niwatece	singular feminine noun
+gender	reject	nGidi	niwatece	singular feminine noun
+gender	accept	ada	niwatece	singular feminine noun
+gender	accept	naGada	niwatece	singular feminine noun
+gender	accept	nGada	niwatece	singular feminine noun
+gender	reject	ida	niwatece	singular feminine noun
+gender	reject	niGida	niwatece	singular feminine noun
+gender	reject	nGida	niwatece	singular feminine noun
+gender	accept	ani	niwatece	singular feminine noun
+gender	accept	naGani	niwatece	singular feminine noun
+gender	accept	nGani	niwatece	singular feminine noun
+gender	reject	ini	niwatece	singular feminine noun
+gender	reject	niGini	niwatece	singular feminine noun
+gender	reject	nGini	niwatece	singular feminine noun
+number	observe	ajo	niwateceli	noun only
+number	observe	ijoa	niwatece	determiner only
+number	observe	ijoa	niwateceli	both
+number	observe	naGajo	niwateceli	noun only
+number	observe	niGijoa	niwatece	determiner only
+number	observe	niGijoa	niwateceli	both
+number	observe	adi	niwateceli	noun only
+number	observe	idiwa	niwatece	determiner only
+number	observe	idiwa	niwateceli	both
+number	observe	naGadi	niwateceli	noun only
+number	observe	niGidiwa	niwatece	determiner only
+number	observe	niGidiwa	niwateceli	both
+control	accept	-	nigetegi	bare noun in reference grammar
+control	accept	-	nigetedi	bare noun in reference grammar
+gender	reject	ajo	nigetegi	singular masculine noun
+gender	reject	naGajo	nigetegi	singular masculine noun
+gender	reject	nGajo	nigetegi	singular masculine noun
+gender	accept	ijo	nigetegi	singular masculine noun
+gender	accept	niGijo	nigetegi	singular masculine noun
+gender	accept	nGijo	nigetegi	singular masculine noun
+gender	reject	aca	nigetegi	singular masculine noun
+gender	reject	naGaca	nigetegi	singular masculine noun
+gender	reject	nGaca	nigetegi	singular masculine noun
+gender	accept	ica	nigetegi	singular masculine noun
+gender	accept	niGica	nigetegi	singular masculine noun
+gender	accept	nGica	nigetegi	singular masculine noun
+gender	reject	ana	nigetegi	singular masculine noun
+gender	reject	naGana	nigetegi	singular masculine noun
+gender	reject	nGana	nigetegi	singular masculine noun
+gender	accept	ina	nigetegi	singular masculine noun
+gender	accept	niGina	nigetegi	singular masculine noun
+gender	accept	nGina	nigetegi	singular masculine noun
+gender	reject	adi	nigetegi	singular masculine noun
+gender	reject	naGadi	nigetegi	singular masculine noun
+gender	reject	nGadi	nigetegi	singular masculine noun
+gender	accept	idi	nigetegi	singular masculine noun
+gender	accept	niGidi	nigetegi	singular masculine noun
+gender	accept	nGidi	nigetegi	singular masculine noun
+gender	reject	ada	nigetegi	singular masculine noun
+gender	reject	naGada	nigetegi	singular masculine noun
+gender	reject	nGada	nigetegi	singular masculine noun
+gender	accept	ida	nigetegi	singular masculine noun
+gender	accept	niGida	nigetegi	singular masculine noun
+gender	accept	nGida	nigetegi	singular masculine noun
+gender	reject	ani	nigetegi	singular masculine noun
+gender	reject	naGani	nigetegi	singular masculine noun
+gender	reject	nGani	nigetegi	singular masculine noun
+gender	accept	ini	nigetegi	singular masculine noun
+gender	accept	niGini	nigetegi	singular masculine noun
+gender	accept	nGini	nigetegi	singular masculine noun
+number	observe	ijo	nigetedi	noun only
+number	observe	ijoa	nigetegi	determiner only
+number	observe	ijoa	nigetedi	both
+number	observe	niGijo	nigetedi	noun only
+number	observe	niGijoa	nigetegi	determiner only
+number	observe	niGijoa	nigetedi	both
+number	observe	idi	nigetedi	noun only
+number	observe	idiwa	nigetegi	determiner only
+number	observe	idiwa	nigetedi	both
+number	observe	niGidi	nigetedi	noun only
+number	observe	niGidiwa	nigetegi	determiner only
+number	observe	niGidiwa	nigetedi	both
+control	accept	-	akiidi	bare noun in reference grammar
+control	accept	-	akiititedi	bare noun in reference grammar
+gender	reject	ajo	akiidi	singular masculine noun
+gender	reject	naGajo	akiidi	singular masculine noun
+gender	reject	nGajo	akiidi	singular masculine noun
+gender	accept	ijo	akiidi	singular masculine noun
+gender	accept	niGijo	akiidi	singular masculine noun
+gender	accept	nGijo	akiidi	singular masculine noun
+gender	reject	aca	akiidi	singular masculine noun
+gender	reject	naGaca	akiidi	singular masculine noun
+gender	reject	nGaca	akiidi	singular masculine noun
+gender	accept	ica	akiidi	singular masculine noun
+gender	accept	niGica	akiidi	singular masculine noun
+gender	accept	nGica	akiidi	singular masculine noun
+gender	reject	ana	akiidi	singular masculine noun
+gender	reject	naGana	akiidi	singular masculine noun
+gender	reject	nGana	akiidi	singular masculine noun
+gender	accept	ina	akiidi	singular masculine noun
+gender	accept	niGina	akiidi	singular masculine noun
+gender	accept	nGina	akiidi	singular masculine noun
+gender	reject	adi	akiidi	singular masculine noun
+gender	reject	naGadi	akiidi	singular masculine noun
+gender	reject	nGadi	akiidi	singular masculine noun
+gender	accept	idi	akiidi	singular masculine noun
+gender	accept	niGidi	akiidi	singular masculine noun
+gender	accept	nGidi	akiidi	singular masculine noun
+gender	reject	ada	akiidi	singular masculine noun
+gender	reject	naGada	akiidi	singular masculine noun
+gender	reject	nGada	akiidi	singular masculine noun
+gender	accept	ida	akiidi	singular masculine noun
+gender	accept	niGida	akiidi	singular masculine noun
+gender	accept	nGida	akiidi	singular masculine noun
+gender	reject	ani	akiidi	singular masculine noun
+gender	reject	naGani	akiidi	singular masculine noun
+gender	reject	nGani	akiidi	singular masculine noun
+gender	accept	ini	akiidi	singular masculine noun
+gender	accept	niGini	akiidi	singular masculine noun
+gender	accept	nGini	akiidi	singular masculine noun
+number	observe	ijo	akiititedi	noun only
+number	observe	ijoa	akiidi	determiner only
+number	observe	ijoa	akiititedi	both
+number	observe	niGijo	akiititedi	noun only
+number	observe	niGijoa	akiidi	determiner only
+number	observe	niGijoa	akiititedi	both
+number	observe	idi	akiititedi	noun only
+number	observe	idiwa	akiidi	determiner only
+number	observe	idiwa	akiititedi	both
+number	observe	niGidi	akiititedi	noun only
+number	observe	niGidiwa	akiidi	determiner only
+number	observe	niGidiwa	akiititedi	both
+spelling	observe	-	iwaalepodi	double aa
+spelling	observe	ajo	iwaalepodi	double aa
+spelling	observe	ajoa	iwaalepodi	double aa
+spelling	observe	ijoa	iwaalepodi	double aa
+spelling	observe	ajoa	iwaalo	probe a-initial plural
+spelling	observe	ajoa	iwalepodi	probe a-initial plural
+spelling	observe	ajoa	nigetedi	probe a-initial plural

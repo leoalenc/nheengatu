@@ -1,0 +1,208 @@
+group	expected	det	noun	comment	phrase	actual	status	response
+control	accept	-	iwaalo	bare noun in reference grammar	iwaalo	accept	PASS	mkItemNonDeitic (TheSG (mkKind Woman))
+control	accept	-	iwalepodi	bare noun in reference grammar	iwalepodi	accept	PASS	mkItemNonDeitic (ThePL (mkKind Woman))
+gender	accept	ajo	iwaalo	singular feminine noun	ajo iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind Woman))
+gender	accept	naGajo	iwaalo	singular feminine noun	naGajo iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Woman))
+gender	accept	nGajo	iwaalo	singular feminine noun	nGajo iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Woman))
+gender	reject	ijo	iwaalo	singular feminine noun	ijo iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGijo	iwaalo	singular feminine noun	niGijo iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGijo	iwaalo	singular feminine noun	nGijo iwaalo	reject	PASS	The sentence is not complete
+gender	accept	aca	iwaalo	singular feminine noun	aca iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG Absent (mkKind Woman))
+gender	accept	naGaca	iwaalo	singular feminine noun	naGaca iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Woman))
+gender	accept	nGaca	iwaalo	singular feminine noun	nGaca iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Woman))
+gender	reject	ica	iwaalo	singular feminine noun	ica iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGica	iwaalo	singular feminine noun	niGica iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGica	iwaalo	singular feminine noun	nGica iwaalo	reject	PASS	The sentence is not complete
+gender	accept	ana	iwaalo	singular feminine noun	ana iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG Coming (mkKind Woman))
+gender	accept	naGana	iwaalo	singular feminine noun	naGana iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Woman))
+gender	accept	nGana	iwaalo	singular feminine noun	nGana iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Woman))
+gender	reject	ina	iwaalo	singular feminine noun	ina iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGina	iwaalo	singular feminine noun	niGina iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGina	iwaalo	singular feminine noun	nGina iwaalo	reject	PASS	The sentence is not complete
+gender	accept	adi	iwaalo	singular feminine noun	adi iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG Lying (mkKind Woman))
+gender	accept	naGadi	iwaalo	singular feminine noun	naGadi iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Woman))
+gender	accept	nGadi	iwaalo	singular feminine noun	nGadi iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Woman))
+gender	reject	idi	iwaalo	singular feminine noun	idi iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGidi	iwaalo	singular feminine noun	niGidi iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGidi	iwaalo	singular feminine noun	nGidi iwaalo	reject	PASS	The sentence is not complete
+gender	accept	ada	iwaalo	singular feminine noun	ada iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG Standing (mkKind Woman))
+gender	accept	naGada	iwaalo	singular feminine noun	naGada iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Woman))
+gender	accept	nGada	iwaalo	singular feminine noun	nGada iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Woman))
+gender	reject	ida	iwaalo	singular feminine noun	ida iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGida	iwaalo	singular feminine noun	niGida iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGida	iwaalo	singular feminine noun	nGida iwaalo	reject	PASS	The sentence is not complete
+gender	accept	ani	iwaalo	singular feminine noun	ani iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG Sitting (mkKind Woman))
+gender	accept	naGani	iwaalo	singular feminine noun	naGani iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Woman))
+gender	accept	nGani	iwaalo	singular feminine noun	nGani iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Woman))
+gender	reject	ini	iwaalo	singular feminine noun	ini iwaalo	reject	PASS	The sentence is not complete
+gender	reject	niGini	iwaalo	singular feminine noun	niGini iwaalo	reject	PASS	The sentence is not complete
+gender	reject	nGini	iwaalo	singular feminine noun	nGini iwaalo	reject	PASS	The sentence is not complete
+number	observe	ajo	iwalepodi	noun only	ajo iwalepodi	reject	OBS	The sentence is not complete
+number	observe	ijoa	iwaalo	determiner only	ijoa iwaalo	reject	OBS	The sentence is not complete
+number	observe	ijoa	iwalepodi	both	ijoa iwalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind Woman))
+number	observe	naGajo	iwalepodi	noun only	naGajo iwalepodi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	iwaalo	determiner only	niGijoa iwaalo	reject	OBS	The sentence is not complete
+number	observe	niGijoa	iwalepodi	both	niGijoa iwalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind Woman))
+number	observe	adi	iwalepodi	noun only	adi iwalepodi	reject	OBS	The sentence is not complete
+number	observe	idiwa	iwaalo	determiner only	idiwa iwaalo	reject	OBS	The sentence is not complete
+number	observe	idiwa	iwalepodi	both	idiwa iwalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind Woman))
+number	observe	naGadi	iwalepodi	noun only	naGadi iwalepodi	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	iwaalo	determiner only	niGidiwa iwaalo	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	iwalepodi	both	niGidiwa iwalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind Woman))
+control	accept	-	niwatece	bare noun in reference grammar	niwatece	accept	PASS	mkItemNonDeitic (TheSG (mkKind Canoe))
+control	accept	-	niwateceli	bare noun in reference grammar	niwateceli	accept	PASS	mkItemNonDeitic (ThePL (mkKind Canoe))
+gender	accept	ajo	niwatece	singular feminine noun	ajo niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind Canoe))
+gender	accept	naGajo	niwatece	singular feminine noun	naGajo niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Canoe))
+gender	accept	nGajo	niwatece	singular feminine noun	nGajo niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Canoe))
+gender	reject	ijo	niwatece	singular feminine noun	ijo niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGijo	niwatece	singular feminine noun	niGijo niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGijo	niwatece	singular feminine noun	nGijo niwatece	reject	PASS	The sentence is not complete
+gender	accept	aca	niwatece	singular feminine noun	aca niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG Absent (mkKind Canoe))
+gender	accept	naGaca	niwatece	singular feminine noun	naGaca niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Canoe))
+gender	accept	nGaca	niwatece	singular feminine noun	nGaca niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Canoe))
+gender	reject	ica	niwatece	singular feminine noun	ica niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGica	niwatece	singular feminine noun	niGica niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGica	niwatece	singular feminine noun	nGica niwatece	reject	PASS	The sentence is not complete
+gender	accept	ana	niwatece	singular feminine noun	ana niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG Coming (mkKind Canoe))
+gender	accept	naGana	niwatece	singular feminine noun	naGana niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Canoe))
+gender	accept	nGana	niwatece	singular feminine noun	nGana niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Canoe))
+gender	reject	ina	niwatece	singular feminine noun	ina niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGina	niwatece	singular feminine noun	niGina niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGina	niwatece	singular feminine noun	nGina niwatece	reject	PASS	The sentence is not complete
+gender	accept	adi	niwatece	singular feminine noun	adi niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG Lying (mkKind Canoe))
+gender	accept	naGadi	niwatece	singular feminine noun	naGadi niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Canoe))
+gender	accept	nGadi	niwatece	singular feminine noun	nGadi niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Canoe))
+gender	reject	idi	niwatece	singular feminine noun	idi niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGidi	niwatece	singular feminine noun	niGidi niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGidi	niwatece	singular feminine noun	nGidi niwatece	reject	PASS	The sentence is not complete
+gender	accept	ada	niwatece	singular feminine noun	ada niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG Standing (mkKind Canoe))
+gender	accept	naGada	niwatece	singular feminine noun	naGada niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Canoe))
+gender	accept	nGada	niwatece	singular feminine noun	nGada niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Canoe))
+gender	reject	ida	niwatece	singular feminine noun	ida niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGida	niwatece	singular feminine noun	niGida niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGida	niwatece	singular feminine noun	nGida niwatece	reject	PASS	The sentence is not complete
+gender	accept	ani	niwatece	singular feminine noun	ani niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG Sitting (mkKind Canoe))
+gender	accept	naGani	niwatece	singular feminine noun	naGani niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Canoe))
+gender	accept	nGani	niwatece	singular feminine noun	nGani niwatece	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Canoe))
+gender	reject	ini	niwatece	singular feminine noun	ini niwatece	reject	PASS	The sentence is not complete
+gender	reject	niGini	niwatece	singular feminine noun	niGini niwatece	reject	PASS	The sentence is not complete
+gender	reject	nGini	niwatece	singular feminine noun	nGini niwatece	reject	PASS	The sentence is not complete
+number	observe	ajo	niwateceli	noun only	ajo niwateceli	reject	OBS	The sentence is not complete
+number	observe	ijoa	niwatece	determiner only	ijoa niwatece	reject	OBS	The sentence is not complete
+number	observe	ijoa	niwateceli	both	ijoa niwateceli	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind Canoe))
+number	observe	naGajo	niwateceli	noun only	naGajo niwateceli	reject	OBS	The sentence is not complete
+number	observe	niGijoa	niwatece	determiner only	niGijoa niwatece	reject	OBS	The sentence is not complete
+number	observe	niGijoa	niwateceli	both	niGijoa niwateceli	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind Canoe))
+number	observe	adi	niwateceli	noun only	adi niwateceli	reject	OBS	The sentence is not complete
+number	observe	idiwa	niwatece	determiner only	idiwa niwatece	reject	OBS	The sentence is not complete
+number	observe	idiwa	niwateceli	both	idiwa niwateceli	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind Canoe))
+number	observe	naGadi	niwateceli	noun only	naGadi niwateceli	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	niwatece	determiner only	niGidiwa niwatece	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	niwateceli	both	niGidiwa niwateceli	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind Canoe))
+control	accept	-	nigetegi	bare noun in reference grammar	nigetegi	accept	PASS	mkItemNonDeitic (TheSG (mkKind Egg))
+control	accept	-	nigetedi	bare noun in reference grammar	nigetedi	accept	PASS	mkItemNonDeitic (ThePL (mkKind Egg))
+gender	reject	ajo	nigetegi	singular masculine noun	ajo nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGajo	nigetegi	singular masculine noun	naGajo nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGajo	nigetegi	singular masculine noun	nGajo nigetegi	reject	PASS	The sentence is not complete
+gender	accept	ijo	nigetegi	singular masculine noun	ijo nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind Egg))
+gender	accept	niGijo	nigetegi	singular masculine noun	niGijo nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Egg))
+gender	accept	nGijo	nigetegi	singular masculine noun	nGijo nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Egg))
+gender	reject	aca	nigetegi	singular masculine noun	aca nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGaca	nigetegi	singular masculine noun	naGaca nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGaca	nigetegi	singular masculine noun	nGaca nigetegi	reject	PASS	The sentence is not complete
+gender	accept	ica	nigetegi	singular masculine noun	ica nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG Absent (mkKind Egg))
+gender	accept	niGica	nigetegi	singular masculine noun	niGica nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Egg))
+gender	accept	nGica	nigetegi	singular masculine noun	nGica nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind Egg))
+gender	reject	ana	nigetegi	singular masculine noun	ana nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGana	nigetegi	singular masculine noun	naGana nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGana	nigetegi	singular masculine noun	nGana nigetegi	reject	PASS	The sentence is not complete
+gender	accept	ina	nigetegi	singular masculine noun	ina nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG Coming (mkKind Egg))
+gender	accept	niGina	nigetegi	singular masculine noun	niGina nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Egg))
+gender	accept	nGina	nigetegi	singular masculine noun	nGina nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind Egg))
+gender	reject	adi	nigetegi	singular masculine noun	adi nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGadi	nigetegi	singular masculine noun	naGadi nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGadi	nigetegi	singular masculine noun	nGadi nigetegi	reject	PASS	The sentence is not complete
+gender	accept	idi	nigetegi	singular masculine noun	idi nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG Lying (mkKind Egg))
+gender	accept	niGidi	nigetegi	singular masculine noun	niGidi nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Egg))
+gender	accept	nGidi	nigetegi	singular masculine noun	nGidi nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind Egg))
+gender	reject	ada	nigetegi	singular masculine noun	ada nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGada	nigetegi	singular masculine noun	naGada nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGada	nigetegi	singular masculine noun	nGada nigetegi	reject	PASS	The sentence is not complete
+gender	accept	ida	nigetegi	singular masculine noun	ida nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG Standing (mkKind Egg))
+gender	accept	niGida	nigetegi	singular masculine noun	niGida nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Egg))
+gender	accept	nGida	nigetegi	singular masculine noun	nGida nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind Egg))
+gender	reject	ani	nigetegi	singular masculine noun	ani nigetegi	reject	PASS	The sentence is not complete
+gender	reject	naGani	nigetegi	singular masculine noun	naGani nigetegi	reject	PASS	The sentence is not complete
+gender	reject	nGani	nigetegi	singular masculine noun	nGani nigetegi	reject	PASS	The sentence is not complete
+gender	accept	ini	nigetegi	singular masculine noun	ini nigetegi	accept	PASS	mkItemNonDeitic (ClassifierSG Sitting (mkKind Egg))
+gender	accept	niGini	nigetegi	singular masculine noun	niGini nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Egg))
+gender	accept	nGini	nigetegi	singular masculine noun	nGini nigetegi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind Egg))
+number	observe	ijo	nigetedi	noun only	ijo nigetedi	reject	OBS	The sentence is not complete
+number	observe	ijoa	nigetegi	determiner only	ijoa nigetegi	reject	OBS	The sentence is not complete
+number	observe	ijoa	nigetedi	both	ijoa nigetedi	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind Egg))
+number	observe	niGijo	nigetedi	noun only	niGijo nigetedi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	nigetegi	determiner only	niGijoa nigetegi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	nigetedi	both	niGijoa nigetedi	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind Egg))
+number	observe	idi	nigetedi	noun only	idi nigetedi	reject	OBS	The sentence is not complete
+number	observe	idiwa	nigetegi	determiner only	idiwa nigetegi	reject	OBS	The sentence is not complete
+number	observe	idiwa	nigetedi	both	idiwa nigetedi	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind Egg))
+number	observe	niGidi	nigetedi	noun only	niGidi nigetedi	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	nigetegi	determiner only	niGidiwa nigetegi	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	nigetedi	both	niGidiwa nigetedi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind Egg))
+control	accept	-	akiidi	bare noun in reference grammar	akiidi	accept	PASS	mkItemNonDeitic (TheSG (mkKind River))
+control	accept	-	akiititedi	bare noun in reference grammar	akiititedi	accept	PASS	mkItemNonDeitic (ThePL (mkKind River))
+gender	reject	ajo	akiidi	singular masculine noun	ajo akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGajo	akiidi	singular masculine noun	naGajo akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGajo	akiidi	singular masculine noun	nGajo akiidi	reject	PASS	The sentence is not complete
+gender	accept	ijo	akiidi	singular masculine noun	ijo akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind River))
+gender	accept	niGijo	akiidi	singular masculine noun	niGijo akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind River))
+gender	accept	nGijo	akiidi	singular masculine noun	nGijo akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind River))
+gender	reject	aca	akiidi	singular masculine noun	aca akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGaca	akiidi	singular masculine noun	naGaca akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGaca	akiidi	singular masculine noun	nGaca akiidi	reject	PASS	The sentence is not complete
+gender	accept	ica	akiidi	singular masculine noun	ica akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG Absent (mkKind River))
+gender	accept	niGica	akiidi	singular masculine noun	niGica akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind River))
+gender	accept	nGica	akiidi	singular masculine noun	nGica akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Absent (mkKind River))
+gender	reject	ana	akiidi	singular masculine noun	ana akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGana	akiidi	singular masculine noun	naGana akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGana	akiidi	singular masculine noun	nGana akiidi	reject	PASS	The sentence is not complete
+gender	accept	ina	akiidi	singular masculine noun	ina akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG Coming (mkKind River))
+gender	accept	niGina	akiidi	singular masculine noun	niGina akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind River))
+gender	accept	nGina	akiidi	singular masculine noun	nGina akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Coming (mkKind River))
+gender	reject	adi	akiidi	singular masculine noun	adi akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGadi	akiidi	singular masculine noun	naGadi akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGadi	akiidi	singular masculine noun	nGadi akiidi	reject	PASS	The sentence is not complete
+gender	accept	idi	akiidi	singular masculine noun	idi akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG Lying (mkKind River))
+gender	accept	niGidi	akiidi	singular masculine noun	niGidi akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind River))
+gender	accept	nGidi	akiidi	singular masculine noun	nGidi akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Lying (mkKind River))
+gender	reject	ada	akiidi	singular masculine noun	ada akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGada	akiidi	singular masculine noun	naGada akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGada	akiidi	singular masculine noun	nGada akiidi	reject	PASS	The sentence is not complete
+gender	accept	ida	akiidi	singular masculine noun	ida akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG Standing (mkKind River))
+gender	accept	niGida	akiidi	singular masculine noun	niGida akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind River))
+gender	accept	nGida	akiidi	singular masculine noun	nGida akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Standing (mkKind River))
+gender	reject	ani	akiidi	singular masculine noun	ani akiidi	reject	PASS	The sentence is not complete
+gender	reject	naGani	akiidi	singular masculine noun	naGani akiidi	reject	PASS	The sentence is not complete
+gender	reject	nGani	akiidi	singular masculine noun	nGani akiidi	reject	PASS	The sentence is not complete
+gender	accept	ini	akiidi	singular masculine noun	ini akiidi	accept	PASS	mkItemNonDeitic (ClassifierSG Sitting (mkKind River))
+gender	accept	niGini	akiidi	singular masculine noun	niGini akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind River))
+gender	accept	nGini	akiidi	singular masculine noun	nGini akiidi	accept	PASS	mkItemNonDeitic (ProxClassifierSG Sitting (mkKind River))
+number	observe	ijo	akiititedi	noun only	ijo akiititedi	reject	OBS	The sentence is not complete
+number	observe	ijoa	akiidi	determiner only	ijoa akiidi	reject	OBS	The sentence is not complete
+number	observe	ijoa	akiititedi	both	ijoa akiititedi	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind River))
+number	observe	niGijo	akiititedi	noun only	niGijo akiititedi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	akiidi	determiner only	niGijoa akiidi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	akiititedi	both	niGijoa akiititedi	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind River))
+number	observe	idi	akiititedi	noun only	idi akiititedi	reject	OBS	The sentence is not complete
+number	observe	idiwa	akiidi	determiner only	idiwa akiidi	reject	OBS	The sentence is not complete
+number	observe	idiwa	akiititedi	both	idiwa akiititedi	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind River))
+number	observe	niGidi	akiititedi	noun only	niGidi akiititedi	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	akiidi	determiner only	niGidiwa akiidi	reject	OBS	The sentence is not complete
+number	observe	niGidiwa	akiititedi	both	niGidiwa akiititedi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind River))
+spelling	observe	-	iwaalepodi	double aa	iwaalepodi	reject	OBS	"The parser failed at token 1: ""iwaalepodi"""
+spelling	observe	ajo	iwaalepodi	double aa	ajo iwaalepodi	reject	OBS	"The parser failed at token 2: ""iwaalepodi"""
+spelling	observe	ajoa	iwaalepodi	double aa	ajoa iwaalepodi	reject	OBS	"The parser failed at token 1: ""ajoa"""
+spelling	observe	ijoa	iwaalepodi	double aa	ijoa iwaalepodi	reject	OBS	"The parser failed at token 2: ""iwaalepodi"""
+spelling	observe	ajoa	iwaalo	probe a-initial plural	ajoa iwaalo	reject	OBS	"The parser failed at token 1: ""ajoa"""
+spelling	observe	ajoa	iwalepodi	probe a-initial plural	ajoa iwalepodi	reject	OBS	"The parser failed at token 1: ""ajoa"""
+spelling	observe	ajoa	nigetedi	probe a-initial plural	ajoa nigetedi	reject	OBS	"The parser failed at token 1: ""ajoa"""
