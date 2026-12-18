@@ -87,6 +87,9 @@ fun
   Hour : SimpleKind;
   House : SimpleKind;
   Hunt : SimpleKind;
+  Intestine : SimpleKind;
+  Island : SimpleKind;
+  Job : SimpleKind;
   Suffering : SimpleKind;
   Husband : SimpleKind;
   Joanna : SimpleKind;

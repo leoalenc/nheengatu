@@ -165,8 +165,10 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
     Food = kbcBoundMasc "weenigi" "weenaGa" ;
-    -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
+    -- Griffiths (2002): liwenigi liwenadi liwenaǥa masc. n.
+    Intestine = kbcBoundMasc "wenigi" "wenadi" ;
     Gift = kbcBoundMasc "boonigi" "boonaGa" ;
+    -- Griffiths (2002), s.v. nelokodi: plural nelokododipi.
     Grandfather = kbcBoundMasc "nelokodi" "nelokododipi" ;
     -- Griffiths' bound root acilo is vowel-initial. The automatic paradigm
     -- selects y- before this stem and uses the explicit plural acilodi.
