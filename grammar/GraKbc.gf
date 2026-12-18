@@ -1,7 +1,7 @@
 -- GrammYEP Kadiweu concrete syntax.
 -- Structural coverage follows the current abstract Lex. TODO strings mark
 -- lexical or morphological forms that still need confirmation from sources.
-concrete GraKbc of Lex = open Oper, OperKbc in {
+concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
   flags coding=utf8 ;
 
   lincat
@@ -17,6 +17,7 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     NonDeitic = KBC_NONDEITIC ;
     PossPro = KBC_POSSPRO ;
     Num = KBC_NUM ;
+    Classifier = KbcClassifier ;
 
   lin
     Pred pol item st = {
@@ -62,14 +63,22 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
 
     SG = {s = "" ; n = Sg} ;
     PL = {s = "" ; n = Pl} ;
-    --TheSG = kbcDeterminer Sg "" ;
-    --ThePL = kbcDeterminer Pl "" ;
-    TheSG = kbcClassifierDeterminer Sg kbcJoClassifier ;
-    ThePL = kbcClassifierDeterminer Pl kbcJoClassifier ;
-    This = kbcDeterminer Sg "ica" ;
-    That = kbcDeterminer Sg "ajo" ;
-    These = kbcDeterminer Pl "TODO_DEMONSTRATIVE_PL" ;
-    Those = kbcDeterminer Pl "TODO_DEMONSTRATIVE_PL" ;
+    TheSG = kbcDeterminer Sg "" ;
+    ThePL = kbcDeterminer Pl "" ;
+    ProxClassifierSG classifier kind = kbcClassifierDeterminer Proximal Sg classifier kind ;
+    ClassifierSG classifier kind = kbcClassifierDeterminer Unmarked Sg classifier kind ;
+    ProxClassifierPL classifier kind = kbcClassifierDeterminer Proximal Pl classifier kind ;
+    ClassifierPL classifier kind = kbcClassifierDeterminer Unmarked Pl classifier kind ;
+    Standing = kbcStandingClassifier ;
+    Sitting = kbcSittingClassifier ;
+    Coming = kbcComingClassifier ;
+    Lying = kbcLyingClassifier ;
+    GoingAway = kbcGoingAwayClassifier ;
+    Absent = kbcAbsentClassifier ;
+    This = kbcDeterminer Sg nonExist ;
+    That = kbcDeterminer Sg nonExist ;
+    These = kbcDeterminer Pl nonExist ;
+    Those = kbcDeterminer Pl nonExist ;
 
     He = {s = "TODO_HE" ; n = Sg ; p = P3} ;
     She = {s = "TODO_SHE" ; n = Sg ; p = P3} ;
@@ -151,7 +160,6 @@ concrete GraKbc of Lex = open Oper, OperKbc in {
     Farm = kbcFreeFem "bajeenda" "bajeendatedi" ;
     -- TODO: irregular nouns, e.g., eiodo 'my father', eliodi 'his father', eniodo 'mother'.
     Father = kbcBoundMasc "iodi" "iododipi" ; 
-    Mistake = kbcBoundMasc "batiigi" "batico" ;
     Mother = kbcBoundFem "iodo" "iododipi" ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
     Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;

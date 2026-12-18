@@ -21,6 +21,7 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     PossPro = POSSPRO ;
     PossKind = POSSKIND ;
     Num = DEF ;
+    Classifier = CLASSIFIER_YRL ;
 
   lin
     Pred pol item st = let f: FORM = item.s ! st.c ! st.l ;  pred: Str = YrlCopula item.n item.p st.l st.c (st.s ! item.n ! item.p) st.v st.nc pol.s in
@@ -29,6 +30,16 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     IndLevelState qual = {s= qual.s; l= Ind; c=qual.c ; v=qual.v;  nc = qual.nc} ;
     mkItemDeitic var = mkItemYrl var;
     mkItemNonDeitic nonvar =  mkItemYrl nonvar ;
+    ProxClassifierSG classifier kind = detYrl Sg "kwá" kind ;
+    ClassifierSG classifier kind = detYrl Sg "" kind ;
+    ProxClassifierPL classifier kind = detYrl "kwá" kind ;
+    ClassifierPL classifier kind = detYrl Pl "" kind ;
+    Standing = YrlStanding ;
+    Sitting = YrlSitting ;
+    Coming = YrlComing ;
+    Lying = YrlLying ;
+    GoingAway = YrlGoingAway ;
+    Absent = YrlAbsent ;
     mkKind sk = mkKindYrl sk ;
     mkKind_ pk = mkKindYrl_ pk ;
     mkPropLoc loc = mkPropYrl loc ;
@@ -83,7 +94,6 @@ Alive = adjYrl "rikwé" NCS;
 Ant = regNounYrl "tukandira";
 Antonio = properNameYrl "Antônio";
 John = properNameYrl "João";
-Peter = properNameYrl "Pedro";
 Beak = regNounYrl "tĩ";
 Beautiful = adjYrl "puranga" C1;
 Bird = regNounYrl "wirá";
@@ -109,7 +119,6 @@ Good = adjYrl "katú" C2;
 Grandfather = RelPrefNoun "samunha";
 Happy = adjYrl "rurí" NCS;
 Hard = adjYrl "santá" C1;
-Head = regNounYrl "akanga";
 Heavy = adjYrl "pusé" C2;
 Hog_Plum = regNounYrl "taperiwá";
 Hook = regNounYrl "pindá";

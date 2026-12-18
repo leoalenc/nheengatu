@@ -10,6 +10,8 @@ fun
 
 	Very : Quality -> Quality ;
     TheSG, ThePL, This, That, These, Those : Kind -> NonDeitic ;
+    ClassifierSG, ClassifierPL, ProxClassifierSG, ProxClassifierPL : Classifier -> Kind -> NonDeitic ;
+    Standing, Sitting, Coming, Lying, GoingAway, Absent : Classifier ;
     He, She, It, They, I, YouSG, YouPL, We : Deitic;
     His, Her, Its, Their, My, YourSG, YourPL, Our : PossPro;
     On, With, In, Near : Item -> Location ;

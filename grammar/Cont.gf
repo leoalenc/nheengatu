@@ -57,14 +57,11 @@ fun
   Drink : SimpleKind;
   Egg : SimpleKind;
   Enemy : SimpleKind;
-  Error : SimpleKind;
   Expense : SimpleKind;
   Eye : SimpleKind;
   Face : SimpleKind;
   Farm : SimpleKind;
-  Fault : SimpleKind;
   Father : SimpleKind;
-  Guilt : SimpleKind;
   Mother : SimpleKind;
   Feather : SimpleKind;
   Fire : SimpleKind;
@@ -102,7 +99,6 @@ fun
   Man : SimpleKind;
   Maria : SimpleKind;
   Milk : SimpleKind;
-  Mistake : SimpleKind;
   Name : SimpleKind;
   Need : SimpleKind;
   Nest : SimpleKind;

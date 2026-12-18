@@ -7,6 +7,7 @@ resource OperKbc = open Oper, Prelude in {
   -- person and number in the interlanguage. Their 3SG and 3PL prefixes are
   -- syncretic (li-/l-), so Kadiwéu maps both values to the same noun forms.
   param KBC_PFORM = KbcP1Sg | KbcP2Sg | KbcP3Sg | KbcP1Pl | KbcP2Pl | KbcP3Pl ;
+  param KbcDeixis = Unmarked | Proximal ;
   param KBC_GENDER = KbcMasc | KbcFem | KbcGenderUnknown ;
   -- A classifier is a number- and gender-indexed determiner paradigm. Keeping
   -- it on the NP lets us add classifier meanings without changing noun entries.
@@ -15,7 +16,7 @@ resource OperKbc = open Oper, Prelude in {
   param KBC_POSSESSIBILITY = KbcBound | KbcOptional ;
 
   oper
-    KbcClassifier : Type = Number => KBC_GENDER => Str ;
+    KbcClassifier : Type = {root : Str ; forms : KbcDeixis => Number => KBC_GENDER => Str} ;
 
     KBC_KIND : Type = {
       s : Number => Str ;
@@ -232,22 +233,31 @@ resource OperKbc = open Oper, Prelude in {
 
     -- Fixed legacy forms can be represented as a degenerate classifier table.
     kbcFixedClassifier : Str -> KbcClassifier =
-      \form -> table {
-        Sg => table {_ => form} ;
-        Pl => table {_ => form}
-      } ;
+      \form -> {root = nonExist ; forms = table {_ => table {_ => table {_ => form}}}} ;
 
-    -- The jo-class has gendered overt singular forms (ijo/ajo), one plural
-    -- form (ijoa), and a zero realization in every number/gender cell. This
-    -- lets TheSG/ThePL mark bare Kadiwéu NPs while remaining overtly usable.
-    kbcJoClassifier : KbcClassifier = table {
-      Sg => table {
-        KbcMasc => variants {"ijo" ; ""} ;
-        KbcFem => variants {"ajo" ; ""} ;
-        KbcGenderUnknown => variants {"ijo" ; "ajo" ; ""}
-      } ;
-      Pl => table {_ => variants {"ijoa" ; ""}}
-    } ;
+    -- A single plural for both genders. Full proximal spelling comes first.
+    kbcRootClassifier : Str -> Str -> KbcClassifier =
+      \r,pl -> {root = r ; forms = table {
+        Unmarked => table {
+          Sg => table {KbcMasc => "i"+r ; KbcFem => "a"+r ; _ => variants {"i"+r ; "a"+r}} ;
+          Pl => table {_ => pl}
+        } ;
+        Proximal => table {
+          Sg => table {
+            KbcMasc => variants {"niGi"+r ; "nGi"+r} ;
+            KbcFem => variants {"naGa"+r ; "nGa"+r} ;
+            _ => variants {"niGi"+r ; "naGa"+r ; "nGi"+r ; "nGa"+r}
+          } ;
+          Pl => table {_ => variants {"niG"+pl ; "nG"+pl}}
+        }
+      }} ;
+
+    kbcStandingClassifier : KbcClassifier = kbcRootClassifier "da" "idoa" ;
+    kbcSittingClassifier : KbcClassifier = kbcRootClassifier "ni" "iniwa" ;
+    kbcComingClassifier : KbcClassifier = kbcRootClassifier "na" "inoa" ;
+    kbcLyingClassifier : KbcClassifier = kbcRootClassifier "di" "idiwa" ;
+    kbcGoingAwayClassifier : KbcClassifier = kbcRootClassifier "jo" "ijoa" ;
+    kbcAbsentClassifier : KbcClassifier = kbcRootClassifier "ca" "icoa" ;
 
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
       \n,d,k -> {
@@ -255,10 +265,10 @@ resource OperKbc = open Oper, Prelude in {
         poss = k.poss ; g = k.g
       } ;
 
-    kbcClassifierDeterminer : Number -> KbcClassifier -> KBC_KIND -> KBC_NONDEITIC =
-      \n,class,k -> {
-        s = class ! n ! k.g ++ k.s ! n ; n = n ;
-        det = class ! n ! k.g ; class = class ; poss = k.poss ; g = k.g
+    kbcClassifierDeterminer : KbcDeixis -> Number -> KbcClassifier -> KBC_KIND -> KBC_NONDEITIC =
+      \dx,n,class,k -> {
+        s = class.forms ! dx ! n ! k.g ++ k.s ! n ; n = n ;
+        det = class.forms ! dx ! n ! k.g ; class = class ; poss = k.poss ; g = k.g
       } ;
 
     kbcPossessum : KBC_NONDEITIC -> Number -> Person -> Str =
