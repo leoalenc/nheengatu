@@ -116,6 +116,7 @@ Cheap = adjO "barato";
 Child = regNounPor "criança" Fem;
 City = regNounPor "cidade" Fem;
 Community = regNounPor "comunidade" Fem;
+Cooked_Food = regNounPor "comida" Fem;
 Delicious = adjO "delicioso";
 Dirty = adjO "sujo";
 Door = regNounPor "porta" Fem;

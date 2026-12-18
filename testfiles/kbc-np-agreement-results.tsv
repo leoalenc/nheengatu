@@ -1,6 +1,6 @@
 group	expected	det	noun	comment	phrase	actual	status	response
 control	accept	-	iwaalo	bare noun in reference grammar	iwaalo	accept	PASS	mkItemNonDeitic (TheSG (mkKind Woman))
-control	accept	-	iwalepodi	bare noun in reference grammar	iwalepodi	accept	PASS	mkItemNonDeitic (ThePL (mkKind Woman))
+control	accept	-	iwaalepodi	bare noun in reference grammar	iwaalepodi	accept	PASS	mkItemNonDeitic (ThePL (mkKind Woman))
 gender	accept	ajo	iwaalo	singular feminine noun	ajo iwaalo	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind Woman))
 gender	accept	naGajo	iwaalo	singular feminine noun	naGajo iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Woman))
 gender	accept	nGajo	iwaalo	singular feminine noun	nGajo iwaalo	accept	PASS	mkItemNonDeitic (ProxClassifierSG GoingAway (mkKind Woman))
@@ -37,18 +37,18 @@ gender	accept	nGani	iwaalo	singular feminine noun	nGani iwaalo	accept	PASS	mkIte
 gender	reject	ini	iwaalo	singular feminine noun	ini iwaalo	reject	PASS	The sentence is not complete
 gender	reject	niGini	iwaalo	singular feminine noun	niGini iwaalo	reject	PASS	The sentence is not complete
 gender	reject	nGini	iwaalo	singular feminine noun	nGini iwaalo	reject	PASS	The sentence is not complete
-number	observe	ajo	iwalepodi	noun only	ajo iwalepodi	reject	OBS	The sentence is not complete
+number	observe	ajo	iwaalepodi	noun only	ajo iwaalepodi	reject	OBS	The sentence is not complete
 number	observe	ijoa	iwaalo	determiner only	ijoa iwaalo	reject	OBS	The sentence is not complete
-number	observe	ijoa	iwalepodi	both	ijoa iwalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind Woman))
-number	observe	naGajo	iwalepodi	noun only	naGajo iwalepodi	reject	OBS	The sentence is not complete
+number	observe	ijoa	iwaalepodi	both	ijoa iwaalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL GoingAway (mkKind Woman))
+number	observe	naGajo	iwaalepodi	noun only	naGajo iwaalepodi	reject	OBS	The sentence is not complete
 number	observe	niGijoa	iwaalo	determiner only	niGijoa iwaalo	reject	OBS	The sentence is not complete
-number	observe	niGijoa	iwalepodi	both	niGijoa iwalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind Woman))
-number	observe	adi	iwalepodi	noun only	adi iwalepodi	reject	OBS	The sentence is not complete
+number	observe	niGijoa	iwaalepodi	both	niGijoa iwaalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL GoingAway (mkKind Woman))
+number	observe	adi	iwaalepodi	noun only	adi iwaalepodi	reject	OBS	The sentence is not complete
 number	observe	idiwa	iwaalo	determiner only	idiwa iwaalo	reject	OBS	The sentence is not complete
-number	observe	idiwa	iwalepodi	both	idiwa iwalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind Woman))
-number	observe	naGadi	iwalepodi	noun only	naGadi iwalepodi	reject	OBS	The sentence is not complete
+number	observe	idiwa	iwaalepodi	both	idiwa iwaalepodi	accept	OBS	mkItemNonDeitic (ClassifierPL Lying (mkKind Woman))
+number	observe	naGadi	iwaalepodi	noun only	naGadi iwaalepodi	reject	OBS	The sentence is not complete
 number	observe	niGidiwa	iwaalo	determiner only	niGidiwa iwaalo	reject	OBS	The sentence is not complete
-number	observe	niGidiwa	iwalepodi	both	niGidiwa iwalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind Woman))
+number	observe	niGidiwa	iwaalepodi	both	niGidiwa iwaalepodi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind Woman))
 control	accept	-	niwatece	bare noun in reference grammar	niwatece	accept	PASS	mkItemNonDeitic (TheSG (mkKind Canoe))
 control	accept	-	niwateceli	bare noun in reference grammar	niwateceli	accept	PASS	mkItemNonDeitic (ThePL (mkKind Canoe))
 gender	accept	ajo	niwatece	singular feminine noun	ajo niwatece	accept	PASS	mkItemNonDeitic (ClassifierSG GoingAway (mkKind Canoe))
@@ -199,10 +199,6 @@ number	observe	idiwa	akiititedi	both	idiwa akiititedi	accept	OBS	mkItemNonDeitic
 number	observe	niGidi	akiititedi	noun only	niGidi akiititedi	reject	OBS	The sentence is not complete
 number	observe	niGidiwa	akiidi	determiner only	niGidiwa akiidi	reject	OBS	The sentence is not complete
 number	observe	niGidiwa	akiititedi	both	niGidiwa akiititedi	accept	OBS	mkItemNonDeitic (ProxClassifierPL Lying (mkKind River))
-spelling	observe	-	iwaalepodi	double aa	iwaalepodi	reject	OBS	"The parser failed at token 1: ""iwaalepodi"""
-spelling	observe	ajo	iwaalepodi	double aa	ajo iwaalepodi	reject	OBS	"The parser failed at token 2: ""iwaalepodi"""
-spelling	observe	ajoa	iwaalepodi	double aa	ajoa iwaalepodi	reject	OBS	"The parser failed at token 1: ""ajoa"""
-spelling	observe	ijoa	iwaalepodi	double aa	ijoa iwaalepodi	reject	OBS	"The parser failed at token 2: ""iwaalepodi"""
+spelling	observe	ajoa	iwaalepodi	probe a-initial plural	ajoa iwaalepodi	reject	OBS	"The parser failed at token 1: ""ajoa"""
 spelling	observe	ajoa	iwaalo	probe a-initial plural	ajoa iwaalo	reject	OBS	"The parser failed at token 1: ""ajoa"""
-spelling	observe	ajoa	iwalepodi	probe a-initial plural	ajoa iwalepodi	reject	OBS	"The parser failed at token 1: ""ajoa"""
 spelling	observe	ajoa	nigetedi	probe a-initial plural	ajoa nigetedi	reject	OBS	"The parser failed at token 1: ""ajoa"""

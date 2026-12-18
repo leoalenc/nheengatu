@@ -9,4 +9,4 @@
 *.*dt.txt
 output.*
 *.tgz
-
+.~lock.*

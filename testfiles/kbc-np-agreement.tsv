@@ -1,6 +1,6 @@
 group	expected	det	noun	comment
 control	accept	-	iwaalo	bare noun in reference grammar
-control	accept	-	iwalepodi	bare noun in reference grammar
+control	accept	-	iwaalepodi	bare noun in reference grammar
 gender	accept	ajo	iwaalo	singular feminine noun
 gender	accept	naGajo	iwaalo	singular feminine noun
 gender	accept	nGajo	iwaalo	singular feminine noun
@@ -37,18 +37,18 @@ gender	accept	nGani	iwaalo	singular feminine noun
 gender	reject	ini	iwaalo	singular feminine noun
 gender	reject	niGini	iwaalo	singular feminine noun
 gender	reject	nGini	iwaalo	singular feminine noun
-number	observe	ajo	iwalepodi	noun only
+number	observe	ajo	iwaalepodi	noun only
 number	observe	ijoa	iwaalo	determiner only
-number	observe	ijoa	iwalepodi	both
-number	observe	naGajo	iwalepodi	noun only
+number	observe	ijoa	iwaalepodi	both
+number	observe	naGajo	iwaalepodi	noun only
 number	observe	niGijoa	iwaalo	determiner only
-number	observe	niGijoa	iwalepodi	both
-number	observe	adi	iwalepodi	noun only
+number	observe	niGijoa	iwaalepodi	both
+number	observe	adi	iwaalepodi	noun only
 number	observe	idiwa	iwaalo	determiner only
-number	observe	idiwa	iwalepodi	both
-number	observe	naGadi	iwalepodi	noun only
+number	observe	idiwa	iwaalepodi	both
+number	observe	naGadi	iwaalepodi	noun only
 number	observe	niGidiwa	iwaalo	determiner only
-number	observe	niGidiwa	iwalepodi	both
+number	observe	niGidiwa	iwaalepodi	both
 control	accept	-	niwatece	bare noun in reference grammar
 control	accept	-	niwateceli	bare noun in reference grammar
 gender	accept	ajo	niwatece	singular feminine noun
@@ -199,10 +199,6 @@ number	observe	idiwa	akiititedi	both
 number	observe	niGidi	akiititedi	noun only
 number	observe	niGidiwa	akiidi	determiner only
 number	observe	niGidiwa	akiititedi	both
-spelling	observe	-	iwaalepodi	double aa
-spelling	observe	ajo	iwaalepodi	double aa
-spelling	observe	ajoa	iwaalepodi	double aa
-spelling	observe	ijoa	iwaalepodi	double aa
+spelling	observe	ajoa	iwaalepodi	probe a-initial plural
 spelling	observe	ajoa	iwaalo	probe a-initial plural
-spelling	observe	ajoa	iwalepodi	probe a-initial plural
 spelling	observe	ajoa	nigetedi	probe a-initial plural

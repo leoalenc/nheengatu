@@ -140,7 +140,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     City = kbcBoundFem "nigotaGa" "nigotadi" ;
     -- Griffiths (2002), s.v. waaca: plural wacali.
     Coin = kbcFreeFem "beexo" "beexotedi" ;
-    Cooked_Food = kbcMissingNoun ;
+    Cooked_Food = kbcBoundMasc "ooligi" "oolaGa" ;
     Stored_Food = kbcBoundMasc "boi" "boilidi" ;
     Climb = kbcBoundFem "alaGate" "alaGateli" ;
     Cow = kbcNoun KbcOptional "waaca" "wacali" "TODO_COW_P1" "TODO_COW_P3" "TODO_COW_P1_PL" "TODO_COW_P3_PL" ;
@@ -258,7 +258,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Weakness = kbcBoundMasc "aGamalaGa" "aGamaleGeco" ;
     -- The XFST distinguishes homophonous roots by sense and gender.
     Wife = kbcBoundFem "odawa" "odawadi" ;
-    Woman = kbcFreeFem "iwaalo" "iwalepodi" ;
+    Woman = kbcFreeFem "iwaalo" "iwaalepodi" ;
     Wonder = kbcBoundMasc "biniigi" "binico" ;
     Word = kbcBoundMasc "otaGa" "otaka" ;
     Work = kbcBoundMasc "bakedi" "baketedi" ;

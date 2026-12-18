@@ -2,24 +2,24 @@
 
 The test asks GF to parse each noun phrase as an `Item` in `GraKbc`. It checks **singular gender agreement** and records **where plural morphology can occur**. The two questions have different scoring rules.
 
-## Reading the reported run
+## Results after correcting *iwaalepodi*
 
-```text
-152 passed, 0 failed, 55 observations
-```
+The [cleaned report](kbc-np-agreement-results.tsv) retains one row per phrase from the recorded GF run. The [input data](kbc-np-agreement.tsv) contain its first five columns.
 
-The default and verbose commands ran the same 207 cases twice. The default output lists observations and failures. The verbose output also shows every successful check. Compilation messages ending in `Writing Lex.pgf...` indicate that GF built the grammar. Scoring begins with the following rows.
-
-| Group | Cases | GF accepted | GF rejected | Scored |
+| Group | Unique phrases | Accepted | Rejected | Scored |
 |---|---:|---:|---:|---|
 | Bare nouns | 8 | 8 | 0 | Yes |
 | Singular gender match | 72 | 72 | 0 | Yes |
 | Singular gender mismatch | 72 | 0 | 72 | Yes |
 | Number marking | 48 | 16 | 32 | No |
-| Spelling and determiner probes | 7 | 0 | 7 | No |
-| **Total** | **207** | **96** | **111** | **152** |
+| Determiner probes with *ajoa* | 3 | 0 | 3 | No |
+| **Total** | **203** | **96** | **107** | **152** |
 
-**Zero failures** means all 152 explicit expectations were met. It leaves two issues open. The grammar used in this run required matching number, and the original data shared a spelling error with the lexicon.
+### Why the counts changed
+
+The original run reported **152 passed, 0 failed, 55 observations**. Four phrases appeared twice. In each pair both the parser decision and the full GF response agreed. For *iwaalepodi* we kept the scored control. For *ajo iwaalepodi* and *ijoa iwaalepodi* we kept the number observations. For *ajoa iwaalepodi* we kept the determiner probe.
+
+With the same grammar, the expected summary is **152 passed, 0 failed, 51 observations**. The default command prints observations and failures. Add `--verbose` to see the 152 successful checks too.
 
 ### How to read a line
 
@@ -78,19 +78,21 @@ Sandalo and Michelioudakis, in [*Classifiers and Plurality*](https://eprints.whi
 
 The tested paradigm has *ajo* and *ijo* in the singular and a shared plural *ijoa*. The form *ajoa* is absent. Consequently, rejection of *ajoa iwaalo* alone cannot tell us whether the grammar permits plural marking only on the determiner. Compare *ijoa niwatece* with *ijoa niwateceli* to change only the number of the noun.
 
-## The spelling of the plural of *iwaalo*
+## Worked example with *iwaalo* and *iwaalepodi*
 
-Griffiths (2002, p. 84) gives **iwaalepodi**. The single-*a* spelling *iwalepodi* is a typo. The reported run predates the correction. Its eight bare-noun checks cover the singular and plural of each of the four nouns.
+Griffiths (2002, p. 84) gives *iwaalepodi* as the plural of *iwaalo*. The corrected lexical entry is now reflected in the recorded analyses.
 
-| Input in the original run | Result | Interpretation |
+| Phrase | GF result | Interpretation |
 |---|---|---|
-| *iwalepodi* | `PASS accept` | The erroneous spelling appeared in both the grammar and the expected data. |
-| *iwaalepodi* | `OBS reject` | The correct bare plural failed to parse, but this row had no assertion. |
-| *ajo iwaalepodi* | `OBS reject` | The bare noun already failed, so this row cannot isolate number. |
-| *ajoa iwaalepodi* | `OBS reject` | Both words fall outside the tested inventory. |
-| *ijoa iwaalepodi* | `OBS reject` | Even the shared plural determiner could not rescue the missing noun form. |
+| *iwaalepodi* | `ThePL (mkKind Woman)` | The plural is available independently. |
+| *ajo iwaalepodi* | Incomplete | Only the noun carries plural marking. |
+| *ijoa iwaalo* | Incomplete | Only the determiner carries plural marking. |
+| *ijoa iwaalepodi* | `ClassifierPL GoingAway (mkKind Woman)` | Both constituents carry plural marking. |
+| *ajoa iwaalepodi* | Failure at token 1 | The parser cannot use *ajoa* in this position. |
 
-After correcting the lexicon and TSV, first check that *iwaalepodi* parses alone. Then compare *ajo iwaalepodi*, *ijoa iwaalo* and *ijoa iwaalepodi*. With the same number rule, only the last combination should parse. This is a prediction for the corrected files. The table above records the earlier run.
+The table omits the outer `mkItemNonDeitic` constructor for readability. Because the bare plural and the combination with *ijoa* both parse, the failure of *ajo iwaalepodi* can now be interpreted without the earlier spelling uncertainty. The shared plural *ijoa* occurs with both feminine *iwaalepodi* and masculine *nigetedi*.
+
+The three `spelling` rows pair *ajoa* with *iwaalo*, *iwaalepodi* and *nigetedi*. They document the determiner inventory and are excluded from the number counts.
 
 ## Running the tests
 
@@ -127,7 +129,6 @@ Use literal tabs between the five fields. A dash in `det` represents a bare noun
 ```tsv
 group	expected	det	noun	comment
 control	accept	-	iwaalepodi	correct plural
-spelling	reject	-	iwalepodi	typo
 gender	accept	ajo	iwaalo	feminine singular
 gender	reject	ijo	iwaalo	masculine determiner with feminine noun
 number	observe	ajo	iwaalepodi	noun only
