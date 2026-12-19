@@ -1,0 +1,54 @@
+group	expected	det	noun	comment	required_tree
+ud	accept	ajo	liwatece	ped-gramm-1, ped-gramm-2	Poss_ 
+ud	accept	ica	liGeladi	ped-gramm-8, ped-gramm-10, van-data-30	Poss_ 
+ud	observe	ica	looligi	ped-gramm-11, ped-gramm-12, ped-gramm-13, ped-gramm-14, ped-gramm-15	
+ud	accept	ica	loigi	ped-gramm-17	Poss_ 
+ud	observe	ica	lideGegi	ped-gramm-18	
+ud	accept	ica	liwigo	ped-gramm-19, van-data-31	Poss_ 
+ud	accept	ica	nioladi	ped-gramm-21, ped-gramm-22, ped-gramm-23	Poss_ 
+ud	observe	eliodi	libinienigi	hil-data-7, van-data-10	
+ud	observe	niGijo	liwenigi	hil-data-8	
+ud	observe	naGajo	lomigo	hil-data-10, hil-data-11	
+ud	observe	niGida	lodajo	hil-data-33	
+ud	observe	niGida	liwenigi	van-data-11	
+ud	accept	naGajo	lomiigo	van-data-13, van-data-14	Poss_ 
+ud	accept	niGijoa	lionigipi	van-data-19	Poss_ 
+ud	accept	niGijo	lodaajo	van-data-30	Poss_ 
+ud	observe	ajo	lodowa	van-data-30	
+ud	observe	digoida	liGeladi	van-data-30	
+ud	observe	niGidowa	lotiidi	van-data-40, ped-gramm-55	
+ud	observe	idowa	lotiidi	van-data-41	
+ud	accept	niGidoa	lotiidi	hil-data-41	Poss_ 
+ud	accept	naGada	libiwe	hil-data-62	Poss_ 
+ud	accept	niGidiwa	ligetedi	hil-data-43, hil-data-42	Poss_ 
+ud	accept	idi	Godoigi	hil-data-57, hil-data-59, van-data-64, van-data-66	Poss_ Our 
+ud	observe	niGidi	lionaGa	hil-data-65	
+ud	observe	eliodi	linikeGegi	van-data-25	
+ud	observe	ijo	libinienigi	van-data-43	
+ud	observe	ica	inikeGegi	van-data-52	
+ud	observe	ica	iniKGigi	van-data-61	
+ud	observe	idiwa	leonigipi	van-data-71	
+ud	observe	ijowa	leonigipi	van-data-72	
+gender	reject	ijo	liwatece	mismatched gender	
+root	reject	ajo	watece	determiner with bound root	
+root	reject	-	watece	unprefixed bound root	
+possessed	accept	-	liwatece	possessed noun without determiner	Poss_ 
+constructed	accept	naGajo	liwatece	proximal control	Poss_ 
+gender	reject	niGijo	liwatece	mismatched gender	
+root	reject	naGajo	watece	determiner with bound root	
+gender	reject	aca	liwigo	mismatched gender	
+root	reject	ica	wigo	determiner with bound root	
+root	reject	-	wigo	unprefixed bound root	
+possessed	accept	-	liwigo	possessed noun without determiner	Poss_ 
+gender	reject	niGida	libiwe	mismatched gender	
+root	reject	naGada	biwe	determiner with bound root	
+root	reject	-	biwe	unprefixed bound root	
+possessed	accept	-	libiwe	possessed noun without determiner	Poss_ 
+gender	reject	naGajo	lodaajo	mismatched gender	
+root	reject	niGijo	odaajo	determiner with bound root	
+root	reject	-	odaajo	unprefixed bound root	
+possessed	accept	-	lodaajo	possessed noun without determiner	Poss_ 
+control	accept	-	niwatece	nonpossessed form	mkKind Canoe
+possessed	accept	-	iwatece	first person	Poss_ My Canoe
+control	accept	ajo	niwatece	nonpossessed form	mkKind Canoe
+possessed	accept	ajo	iwatece	first person	Poss_ My Canoe
