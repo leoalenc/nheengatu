@@ -54,6 +54,7 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     In = mkLocYrl ("upé"|"pupé"|"kwara upé") ;
     With = mkLocYrl "irumu" ;
     Near = mkLocYrl "ruakí" NCS ;
+    mkPsorNP np = {s = np.s.dem ++ np.s.head ! NAbs ; n = np.n ; p = P3 ; pf = NSG3} ;
     mkPsor df sk = detYrl df sk ;
     mkPsor_ df pk = detYrl df.s df.n pk ;
     Yes = {s=""};

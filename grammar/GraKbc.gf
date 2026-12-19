@@ -27,7 +27,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     IndLevelState qual = {s = qual.s ; l = Ind} ;
     Mod qual kind = {
       s = table {Sg => qual.s ! Sg ! P3 ++ kind.s ! Sg ; Pl => qual.s ! Pl ! P3 ++ kind.s ! Pl} ;
-      poss = kind.poss ; g = kind.g
+      allowDetPsor = kind.allowDetPsor ; poss = kind.poss ; g = kind.g
     } ;
     Very adj = {s = table {Sg => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Sg ! P3} ; Pl => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Pl ! P3}}} ;
 
@@ -43,6 +43,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
       s = table {Sg => pro.s ++ noun.poss ! Sg ! pro.pf ; Pl => pro.s ++ noun.poss ! Pl ! pro.pf} ;
       g = noun.g
     } ;
+    mkPsorNP np = {s = np.psorS ; n = np.n} ;
     mkPsor num sk = {s = num.s ++ sk.s ! num.n ; n = num.n} ;
     mkPsor_ num pk = {s = num.s ++ pk.s ! num.n ; n = num.n} ;
     mkKind sk = sk ;

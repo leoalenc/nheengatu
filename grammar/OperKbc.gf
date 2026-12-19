@@ -19,12 +19,13 @@ resource OperKbc = open Oper, Prelude in {
     KbcClassifier : Type = {root : Str ; forms : KbcDeixis => Number => KBC_GENDER => Str} ;
 
     KBC_KIND : Type = {
+      allowDetPsor : Str ;
       s : Number => Str ;
       poss : Number => KBC_PFORM => Str ;
       g : KBC_GENDER
     } ;
     KBC_NONDEITIC : Type = {
-      s : Str ; n : Number ; det : Str ; class : KbcClassifier ;
+      s : Str ; n : Number ; det : Str ; psorS : Str ; class : KbcClassifier ;
       poss : Number => KBC_PFORM => Str ;
       g : KBC_GENDER
     } ;
@@ -153,7 +154,7 @@ resource OperKbc = open Oper, Prelude in {
           Sg => paradigm lemma ;
           Pl => paradigm plural
         } ;
-        g = gender
+        allowDetPsor = [] ; g = gender
       } ;
 
     -- General smart noun constructor. Onset is inferred separately for the
@@ -195,7 +196,7 @@ resource OperKbc = open Oper, Prelude in {
           } ;
           Pl => kbcPossessiveFor root
         } ;
-        g = KbcGenderUnknown
+        allowDetPsor = [] ; g = KbcGenderUnknown
       } ;
 
     -- Legacy constructor for nouns whose possessive forms are entered
@@ -214,7 +215,7 @@ resource OperKbc = open Oper, Prelude in {
             KbcP1Pl => "TODO_OUR_PL_NOUN" ; KbcP2Pl => "TODO_YOUR_PL_PL_NOUN" ; KbcP3Pl => p3pl
           }
         } ;
-        g = KbcGenderUnknown
+        allowDetPsor = [] ; g = KbcGenderUnknown
       } ;
 
     kbcPossForm : Number -> Person -> KBC_PFORM = \n,p -> case n of {
@@ -228,8 +229,8 @@ resource OperKbc = open Oper, Prelude in {
     -- Proper names are singular-only in this grammar. `nonExist` prevents
     -- the parser/generator from treating a name as a plural noun.
     properNameKbc : Str -> KBC_KIND =
-      \name -> kbcNoun KbcOptional name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
-        "TODO_NAME_P1_PL" "TODO_NAME_P3_PL" ;
+      \name -> (kbcNoun KbcOptional name nonExist "TODO_NAME_P1_SG" "TODO_NAME_P3_SG"
+        "TODO_NAME_P1_PL" "TODO_NAME_P3_PL") ** {allowDetPsor = nonExist} ;
 
     -- Fixed legacy forms can be represented as a degenerate classifier table.
     kbcFixedClassifier : Str -> KbcClassifier =
@@ -261,13 +262,14 @@ resource OperKbc = open Oper, Prelude in {
 
     kbcDeterminer : Number -> Str -> KBC_KIND -> KBC_NONDEITIC =
       \n,d,k -> {
-        s = d ++ k.s ! n ; n = n ; det = d ; class = kbcFixedClassifier d ;
+        s = d ++ k.s ! n ; n = n ; det = d ; psorS = nonExist ; class = kbcFixedClassifier d ;
         poss = k.poss ; g = k.g
       } ;
 
     kbcClassifierDeterminer : KbcDeixis -> Number -> KbcClassifier -> KBC_KIND -> KBC_NONDEITIC =
       \dx,n,class,k -> {
         s = class.forms ! dx ! n ! k.g ++ k.s ! n ; n = n ;
+        psorS = k.allowDetPsor ++ class.forms ! dx ! n ! k.g ++ k.s ! n ;
         det = class.forms ! dx ! n ! k.g ; class = class ; poss = k.poss ; g = k.g
       } ;
 
@@ -280,7 +282,7 @@ resource OperKbc = open Oper, Prelude in {
     kbcAsKind : KBC_POSSKIND -> KBC_KIND =
       \pk -> {
         s = pk.s ;
-        g = pk.g ;
+        allowDetPsor = [] ; g = pk.g ;
         poss = table {
           Sg => table {
             KbcP1Sg => "TODO_REPOSSESSED_SG" ; KbcP2Sg => "TODO_REPOSSESSED_SG" ;

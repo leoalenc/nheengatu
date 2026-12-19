@@ -59,6 +59,7 @@ concrete GraPor of Lex = open Oper, OperPor in {
     --TheSG kind = let f : Str = chooseThe kind.pos in det Sg f ;
     --TheSG kind = detTheSG kind ;
     -- TODO: consider implementing detThePL for proper names in plural
+    mkPsorNP np = {s = np.s ! Gen ; n = np.n ; p = P3 ; g = np.g} ;
     mkPsor df sk = detPor df sk;
     mkPsor_ df pk = detPor df pk;
     SG = detPor Sg;
