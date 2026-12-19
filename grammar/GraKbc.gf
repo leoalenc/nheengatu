@@ -123,9 +123,20 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Bank = kbcFreeFem "baanco" "baancotedi" ;
     Beak = kbcMissingNoun ;
     Bird = kbcMissingNoun ;
-    Blood = kbcMissingNoun ;
+    Bird_Masc = kbcFreeMasc "ilaaGagi" "ilaaGaxodi" ;
+    Bird_Fem = kbcFreeFem "ilaaGaxo" "ilaaGaxoli" ;
+    Blood = kbcBoundMasc "awodi" "awodi" ; -- Griffiths lists it as masc ou fem; PL not listed in Griffiths (2002)
     Bone = kbcBoundMasc "bitagi" "bitaka" ;
-    Boy = kbcNoun KbcOptional "nigaanigawaanigi" "TODO_BOY_PL" "TODO_BOY_P1" "TODO_BOY_P3" "TODO_BOY_P1_PL" "TODO_BOY_P3_PL" ;
+    -- lioneke (e.g., Young_Woman_2 vs. Maiden) 
+    Young_Woman = kbcFreeFem "nigaanake" "nigaanakeli" ; -- Port.: moça
+    Young_Man = variants {
+        kbcFreeMasc "lioneeGa" "lionekadi" ;
+        kbcFreeMasc "lioneeGa" "lionekadipi"
+    } ; -- Port.: moço, rapaz
+    Boy = kbcFreeMasc "nigaanigi" "nigaanigipi" ; -- Port.: "guri", "criança" (<10 years); women's speech: niga-aanigi
+    Girl = kbcFreeFem "nigaana" "nigaanigipi" ; -- Port.: "guria", "criança" (<10 years), fem. form of nigaanigi; niga-aana is the women's speech form; PL not listed in Griffiths (2002)
+    --Children = kbcFreeMasc "nigaanigipawaanigi" "nigaanigipawaanigi" ; -- Port.: "criançada"; gender and PL not listed in Griffiths (2002)
+    Little_Boy = kbcFreeMasc "nigaanigawaanigi" "nigaanigawaanigi" ; -- Port.: dim. form of nigaanigi; PL not listed in Griffiths (2002); ; collective ("criançada"): nigaanigipawaanigi
     Branch = kbcBoundFem "biwe" "biwedi" ;
     -- Griffiths (2002), s.v. nioxoa: plural nioxoadipi.
     Brother_Of_Woman = kbcBoundMasc "nioxoa" "nioxoadipi" ;
@@ -135,21 +146,22 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Sister_Of_Woman = kbcBoundFem "niwaalo" "niwaalepodi" ;
     Sister_Of_Man = kbcBoundFem "niwaalo" "niwaalepodi" ;
     Canoe = kbcBoundFem "watece" "wateceli" ;
+    -- TODO: add Child_Fem and Child_Masc to the abstract syntax and concrete syntax; add plural forms to the concrete syntax.
     Child = kbcMissingNoun ;
     -- Griffiths (2002), s.v. nigotaǥa: plural nigotadi.
-    City = kbcBoundFem "nigotaGa" "nigotadi" ;
+    City = kbcFreeFem "nigotaGa" "nigotadi" ;
     -- Griffiths (2002), s.v. waaca: plural wacali.
     Coin = kbcFreeFem "beexo" "beexotedi" ;
     Cooked_Food = kbcBoundMasc "ooligi" "oolaGa" ;
     Stored_Food = kbcBoundMasc "boi" "boilidi" ;
     Climb = kbcBoundFem "alaGate" "alaGateli" ;
-    Cow = kbcNoun KbcOptional "waaca" "wacali" "TODO_COW_P1" "TODO_COW_P3" "TODO_COW_P1_PL" "TODO_COW_P3_PL" ;
+    Cow = kbcFreeFem "waaca" "wacali" ;
     -- In the UD treebank, loigi (SG) and loigipodi (PL) have lemma oigi;
     -- both are masculine. Godoigi ('our community') has lemma oiigi and
     -- Number[psor]=Plur. Use oigi as the stem here because it generates the
     -- attested surface forms loigi, Godoigi, and loigipodi. Reconcile the
     -- oiigi lemma assigned to Godoigi with the XFST/Griffiths spelling.
-    Community = kbcBoundMasc "oigi" "oigipodi" ;
+    Community = kbcBoundMasc "oiigi" "oiigiwepodi" ;
     Cultivated_Plot = kbcBoundMasc "ixoGotagi" "ixoGotaka" ;
     Debt = kbcBoundMasc "naalewe" "naaleweli" ;
     Door = kbcMissingNoun ;
@@ -162,7 +174,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Father = kbcBoundMasc "iodi" "iododipi" ; 
     Mother = kbcBoundFem "iodo" "iododipi" ;
     -- Griffiths (2002), s.v. noǥojegi: sg noGojegi, pl noGojedi.
-    Fish = kbcNoun KbcOptional "noGojegi" "noGojedi" "TODO_FISH_P1" "TODO_FISH_P3" "TODO_FISH_P1_PL" "TODO_FISH_P3_PL" ;
+    Fish = kbcFreeMasc "noGojegi" "noGojedi" ;
     -- Griffiths (2002), s.v. weenigi: plural weenaGa.
     Food = kbcBoundMasc "weenigi" "weenaGa" ;
     -- Griffiths (2002): liwenigi liwenadi liwenaǥa masc. n.
@@ -251,12 +263,13 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Tapioca_Cake = kbcNoun KbcOptional "biju" "bejoli" "TODO_CAKE_P1" "TODO_CAKE_P3" "TODO_CAKE_P1_PL" "TODO_CAKE_P3_PL" ;
     Tent = kbcFreeFem "balaacogo" "balaacogoli";
     -- Griffiths (2002), s.v. ǥatodi: plural Gatotitedi.
-    Toucan = kbcNoun KbcOptional "Gatodi" "Gatotitedi" "TODO_TOUCAN_P1" "TODO_TOUCAN_P3" "TODO_TOUCAN_P1_PL" "TODO_TOUCAN_P3_PL" ;
+    Toucan = kbcFreeMasc "Gatodi" "Gatotitedi" ;
     -- Griffiths (2002), s.v. niale: plural nialeli.
-    Tree = kbcNoun KbcOptional "niale" "nialeli" "TODO_TREE_P1" "TODO_TREE_P3" "TODO_TREE_P1_PL" "TODO_TREE_P3_PL" ;
+    Tree = kbcFreeFem "niale" "nialeli" ;
     Walking_Stick = kbcBoundMasc "giilaGadi" "giilaGadi" ; -- PL not listed in Griffiths (2002)
     Wave = kbcFreeMasc "ebeeGa" "ebekadi" ;
     Water = kbcMissingNoun ;
+    Water_Pot = kbcBoundFem "eo" "eoli" ;
     Weakness = kbcBoundMasc "aGamalaGa" "aGamaleGeco" ;
     -- The XFST distinguishes homophonous roots by sense and gender.
     Wife = kbcBoundFem "odawa" "odawadi" ;

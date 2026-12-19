@@ -29,6 +29,8 @@ fun
   Bank : SimpleKind;
   Beak : SimpleKind;
   Bird : SimpleKind;
+  Bird_Masc : SimpleKind;
+  Bird_Fem : SimpleKind;
   Blood : SimpleKind;
   Bone : SimpleKind;
   Bread : SimpleKind;
@@ -135,7 +137,14 @@ fun
   Tent : SimpleKind;
   Toucan : SimpleKind;
   Tree : SimpleKind;
+  Young_Woman : SimpleKind;
+  Young_Man : SimpleKind;
+  Boy : SimpleKind;
+  Girl : SimpleKind;
+  Little_Boy : SimpleKind;
+  Young_Boy : SimpleKind;
   Walking_Stick : SimpleKind;
+  Water_Pot : SimpleKind;
   Wave : SimpleKind;
   Weakness : SimpleKind;
   Wind : SimpleKind;
