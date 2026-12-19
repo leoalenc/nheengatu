@@ -1,0 +1,42 @@
+sent_id	head	possessor	ids	head_lemma	possessor_lemma	surface	standard_forms	normalized	original_input	phrase
+ped-gramm-7	1	2	1,2	iGeladi	maria	liGeladi Maria	_ _	liGeladi Maria	liGeladi Maria	liGeladi Maria
+ped-gramm-11	3	2	1,2,3	ooligi	maria	ica Maria looligi	_ _ _	ica Maria looligi	ica Maria looligi	ica Maria looligi
+ped-gramm-17	2	4	1,2,3,4	oiigi	niganigi	ica loigi ijo niganigi	_ loiigi _ _	ica loiigi ijo niganigi	ica loigi ijo niganigi	ica loiigi ijo niganigi
+ped-gramm-18	2	3	1,2,3	idi	oligi	ica lideGegi loligi	_ _ _	ica lideGegi loligi	ica lideGegi loligi	ica lideGegi loligi
+ped-gramm-21	2	3	1,2,3	ioladi	nixoa	ica nioladi Ganixoa	_ _ _	ica nioladi Ganixoa	ica nioladi Ganixoa	ica nioladi Ganixoa
+ped-gramm-22	2	3	1,2,3	ioladi	nioxoa	ica nioladi nioxoa	_ _ _	ica nioladi nioxoa	ica nioladi nioxoa	ica nioladi nioxoa
+ped-gramm-23	2	3	1,2,3	ioladi	odawa	ica nioladi lodawa	_ _ _	ica nioladi lodawa	ica nioladi lodawa	ica nioladi lodawa
+ped-gramm-26	2	1	1,2,3,4	iGeladi	joão	João liGeladi ane napioi	_ _ _ _	João liGeladi ane napioi	João liGeladi ane napioi	João liGeladi ane napioi
+ped-gramm-27	5	6	3,4,5,6	naigi	niGijo	me ijo naigi naGajo	_ _ _ _	me ijo naigi naGajo	me ijo naigi naGajo	me ijo naigi naGajo
+ped-gramm-45	2	1	1,2	iGeladi	joão	João liGeladi	_ _	João liGeladi	João liGeladi	João liGeladi
+ped-gramm-46	1	2	1,2	iGeladi	joão	liGeladi João	_ _	liGeladi João	liGeladi João	liGeladi João
+hil-data-10	2	3	1,2,3	omigo	pedilo	NaGajo lomigo Pedilo	_ _ _	NaGajo lomigo Pedilo	naGajo lomigo Pedilo	naGajo lomigo Pedilo
+hil-data-11	2	3	1,2,3	lomigo	nigaanigi	NaGajo lomigo niganigawanigi	_ _ nigaanigawaanigi	NaGajo lomigo nigaanigawaanigi	naGajo lomigo niganigawanigi	naGajo lomigo nigaanigawaanigi
+hil-data-33	2	3	1,2,3	odaajo	odawa	NiGida lodajo lodawa	_ lodaajo _	NiGida lodaajo lodawa	niGida lodajo lodawa	niGida lodaajo lodawa
+hil-data-44	3	2	1,2,3	ixagodi	noGojegi	NiGidiwa noGojedi lixagotaGaGa	niGidiwa _ _	niGidiwa noGojedi lixagotaGaGa	niGidiwa noGojedi lixagotaGaGa	niGidiwa noGojedi lixagotaGaGa
+van-data-13	2	3	1,2,3	omiigo	pedro	naGajo lomiigo Pedro	_ lomiigo _	naGajo lomiigo Pedro	naGajo lomiigo Pedro	naGajo lomiigo Pedro
+van-data-14	2	3	1,2,3	omiigo	nigaanigi	naGajo lomiigo nigaanigawaanigi	_ _ _	naGajo lomiigo nigaanigawaanigi	naGajo lomiigo nigaanigawaanigi	naGajo lomiigo nigaanigawaanigi
+van-data-16	6	5	1,2,3,4,5,6	watece	lomigo	niGijo nigaanigawaanigi me anitaGa lomigo niwatece	_ _ _ _ _ _	niGijo nigaanigawaanigi me anitaGa lomigo niwatece	niGijo nigaanigawaanigi me anitaGa lomigo niwatece	niGijo nigaanigawaanigi me anitaGa lomigo niwatece
+van-data-19	2	3	1,2,3	iona	iwaalo	niGijoa lionigipi iwaalo	_ _ _	niGijoa lionigipi iwaalo	niGijoa lionigipi iwaalo	niGijoa lionigipi iwaalo
+van-data-30	2	4	1,2,3,4	odaajo	odawa	niGijo lodaajo ajo lodowa	_ lodaajo _ lodawa	niGijo lodaajo ajo lodawa	niGijo lodaajo ajo lodowa	niGijo lodaajo ajo lodawa
+van-data-40	3	2	1,2,3	otiidi	waaca	niGidowa waca lotiidi	niGidoa waaca _	niGidoa waaca lotiidi	niGidowa waca lotiidi	niGidoa waaca lotiidi
+van-data-41	3	2	1,2,3	otiidi	waaca	idowa waca lotiidi	idoa waaca _	idoa waaca lotiidi	idowa waca lotiidi	idoa waaca lotiidi
+van-data-42	2	3	1,2,3	getegi	iwigo	ijoa nigetedi liwigo	ijoa _ _	ijoa nigetedi liwigo	ijoa nigetedi liwigo	ijoa nigetedi liwigo
+van-data-47	3	2	1,2,3	ixagodi	noGojegi	idiwa noGojedi lixagotaGaGa	_ _ _	idiwa noGojedi lixagotaGaGa	idiwa noGojedi lixagotaGaGa	idiwa noGojedi lixagotaGaGa
+ped-gramm-55	3	2	1,2,3	otiidi	waaca	niGidowa waca lotiidi	niGidoa waaca _	niGidoa waaca lotiidi	niGidowa waca lotiidi	niGidoa waaca lotiidi
+hil-data-41	3	2	1,2,3	otiidi	waaca	NiGidoa waca lotiidi	niGidoa waaca _	niGidoa waaca lotiidi	niGidoa waca lotiidi	niGidoa waaca lotiidi
+hil-data-60	2	3	1,2,3	nelokodi	maria	niGijo nelokodi Maria	_ _ _	niGijo nelokodi Maria	niGijo nelokodi Maria	niGijo nelokodi Maria
+hil-data-62	2	3	1,2,3	ibiwe	niale	NaGada libiwe niale	naGada _ _	naGada libiwe niale	naGada libiwe niale	naGada libiwe niale
+hil-data-64	2	3	1,2,3	lianaGa	maria	Nigijoa lianaGa Maria	_ lionaGa _	Nigijoa lionaGa Maria	nigijoa lianaGa Maria	nigijoa lionaGa Maria
+van-data-31	2	3	1,2,3	iwigo	nigaanigi	ica liwigo niganigawanigi	_ _ nigaanigawaanigi	ica liwigo nigaanigawaanigi	ica liwigo niganigawanigi	ica liwigo nigaanigawaanigi
+van-data-67	2	3	1,2,3	emé	maria	ijo lemé Maria	_ _ _	ijo lemé Maria	ijo lemé Maria	ijo lemé Maria
+hil-data-13	2	3	1,2,3	iona	iwaalo	niGijoa lionaGa iwaalo	_ _ _	niGijoa lionaGa iwaalo	niGijoa lionaGa iwaalo	niGijoa lionaGa iwaalo
+hil-data-43	3	2	1,2,3,4	getegi	okokodi	niGidiwa okokodi ligetedi liwigo	_ okoGokoodi _ _	niGidiwa okoGokoodi ligetedi liwigo	niGidiwa okokodi ligetedi liwigo	niGidiwa okoGokoodi ligetedi liwigo
+hil-data-43	3	4	1,2,3,4	getegi	iwigo	niGidiwa okokodi ligetedi liwigo	_ okoGokoodi _ _	niGidiwa okoGokoodi ligetedi liwigo	niGidiwa okokodi ligetedi liwigo	niGidiwa okoGokoodi ligetedi liwigo
+hil-data-65	2	3	1,2,3	iona	iwaalo	NiGidi lionaGa iwaalo	niGidi _ _	niGidi lionaGa iwaalo	niGidi lionaGa iwaalo	niGidi lionaGa iwaalo
+hil-data-69	3	4	3,4	watece	pedilo	liwatece Pedilo	_ _	liwatece Pedilo	liwatece Pedilo	liwatece Pedilo
+van-data-43	3	2	1,2,3	binie	iwigo	ijo niwigo libinienigi	_ _ _	ijo niwigo libinienigi	ijo niwigo libinienigi	ijo niwigo libinienigi
+van-data-44	2	3	1,2,3	getegi	iwigo	ijoa nigetedi niwigo	_ _ _	ijoa nigetedi niwigo	ijoa nigetedi niwigo	ijoa nigetedi niwigo
+van-data-71	2	3	1,2,3	iona	maria	idiwa leonigipi Maria	_ _ _	idiwa leonigipi Maria	idiwa leonigipi Maria	idiwa leonigipi Maria
+van-data-72	2	3	1,2,3	iona	iwaalo	ijowa leonigipi iwaalo	_ _ _	ijowa leonigipi iwaalo	ijowa leonigipi iwaalo	ijowa leonigipi iwaalo
+hil-data-42	3	2	1,2,3,4,5,6	getegi	okokodi	niGidiwa okokodi ligetedi me idi niwigo	_ _ _ _ _ _	niGidiwa okokodi ligetedi me idi niwigo	niGidiwa okokodi ligetedi me idi niwigo	niGidiwa okokodi ligetedi me idi niwigo
