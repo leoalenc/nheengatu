@@ -1,49 +1,49 @@
-sent_id	det_id	noun_id	det	noun	lemma	feats	order	test_phrase	text
-ped-gramm-1	1	2	ajo	liwatece	watece	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	ajo liwatece	ajo liwatece ja iwaGadi.
-ped-gramm-2	1	2	ajo	liwatece	watece	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	ajo liwatece	ajo liwatece etadi weiigi.
-ped-gramm-8	1	2	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liGeladi	ica liGeladi ipegetege.
-ped-gramm-10	1	2	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liGeladi	ica liGeladi ipegitegi.
-ped-gramm-11	1	3	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	projected	ica looligi	ica Maria looligi alidi.
-ped-gramm-12	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi lidi.
-ped-gramm-13	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi dapico.
-ped-gramm-14	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi ja dapico.
-ped-gramm-15	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi lideGegi.
-ped-gramm-17	1	2	ica	loigi	oigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica loigi	ica loigi ijo niganigi ipegitegi GanigotGa.
-ped-gramm-18	1	2	ica	lideGegi	idi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica lideGegi	ica lideGegi loligi idei liGeladi.
-ped-gramm-19	1	2	ica	liwigo	wigo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liwigo	ica liwigo libinienigi.
-ped-gramm-21	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi Ganixoa.
-ped-gramm-22	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi nioxoa libinienigi.
-ped-gramm-23	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi lodawa libinienigi.
-hil-data-7	2	4	eliodi	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	eliodi libinienigi	Gawenigi eliodi me libinienigi.
-hil-data-8	1	2	NiGijo	liwenigi	liwenigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGijo liwenigi	NiGijo liwenigi libinienigi.
-hil-data-10	1	2	NaGajo	lomigo	omigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomigo	NaGajo lomigo Pedilo idei madi niwatece.
-hil-data-11	1	2	NaGajo	lomigo	lomigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomigo	NaGajo lomigo niganigawanigi madi niwatece.
-hil-data-33	1	2	NiGida	lodajo	odajo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGida lodajo	NiGida lodajo lodawa aidei dineigi.
-van-data-10	2	4	eliodi	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	eliodi libinienigi	Gawenigi eliodi me libinienigi.
-van-data-11	1	2	niGida	liwenigi	wenigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGida liwenigi	niGida liwenigi libinienigi.
-van-data-13	1	2	naGajo	lomiigo	omiigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomiigo	naGajo lomiigo Pedro idei niwatece.
-van-data-14	1	2	naGajo	lomiigo	omiigo	Person[psor]=3	adjacent	naGajo lomiigo	naGajo lomiigo nigaanigawaanigi manitaGa niwatece.
-van-data-19	1	2	niGijoa	lionigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	niGijoa lionigipi	niGijoa lionigipi iwaalo idei minitaGa.
-van-data-30	1	2	niGijo	lodaajo	odaajo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGijo lodaajo	niGijo lodaajo ajo lodowa aGica digoida liGeladi.
-van-data-30	3	4	ajo	lodowa	odawa	Gender=Fem,Masc|Number=Sing|Person[psor]=3	adjacent	ajo lodowa	niGijo lodaajo ajo lodowa aGica digoida liGeladi.
-van-data-30	6	8	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	projected	ica liGeladi	niGijo lodaajo ajo lodowa aGica digoida liGeladi.
-van-data-30	7	8	digoida	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	digoida liGeladi	niGijo lodaajo ajo lodowa aGica digoida liGeladi.
-van-data-40	1	3	niGidowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidowa lotiidi	niGidowa waca lotiidi dapicoGo.
-van-data-41	1	3	idowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	idowa lotiidi	idowa waca lotiidi dapicoGo.
-ped-gramm-55	1	3	niGidowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidowa lotiidi	niGidowa waca lotiidi dapikoGo.
-hil-data-41	1	3	NiGidoa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidoa lotiidi	NiGidoa waca lotiidi dapicoGo.
-hil-data-62	1	2	NaGada	libiwe	ibiwe	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGada libiwe	NaGada libiwe niale ixagodi.
-van-data-31	1	2	ica	liwigo	iwigo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liwigo	ica liwigo niganigawanigi libinienigi.
-hil-data-43	1	3	niGidiwa	ligetedi	getegi	Number=Plur|Person[psor]=3	projected	niGidiwa ligetedi	niGidiwa okokodi ligetedi liwigo libinienaGa.
-hil-data-57	5	6	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoigi	oko aidejonaGa midi Godoigi.
-hil-data-59	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoigi	aidejonaGa midi Godoigi.
-hil-data-65	1	2	NiGidi	lionaGa	iona	Number=Plur|Person[psor]=3	adjacent	niGidi lionaGa	NiGidi lionaGa iwaalo etidi meetaGa.
-van-data-25	2	3	eliodi	linikeGegi	ni	Gender=Masc|Person[psor]=3	adjacent	eliodi linikeGegi	ajo eliodi linikeGegi.
-van-data-43	1	3	ijo	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	ijo libinienigi	ijo niwigo libinienigi ijowa nigetedi.
-van-data-52	3	4	ica	inikeGegi	nike	Gender=Masc|Person[psor]=1	adjacent	ica inikeGegi	ee aGica inikeGegi.
-van-data-61	5	6	ica	iniKGigi	nike	Number[psor]=Sing|Person[psor]=1	adjacent	ica iniKGigi	aGeewi mica iniKGigi.
-van-data-64	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoigi	aGidedonaGa midi Godoigi.
-van-data-66	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoigi	aGidejonaGa midi Godoigi.
-van-data-71	1	2	idiwa	leonigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	idiwa leonigipi	idiwa leonigipi Maria libinienigipi.
-van-data-72	1	2	ijowa	leonigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	ijowa leonigipi	ijowa leonigipi iwaalo idi metaGa.
-hil-data-42	1	3	niGidiwa	ligetedi	getegi	Number=Plur|Person[psor]=3	projected	niGidiwa ligetedi	niGidiwa okokodi ligetedi midi niwigo libinienaGa.
+sent_id	det_id	noun_id	det	noun	lemma	feats	order	test_phrase	text	community_standard_form
+ped-gramm-1	1	2	ajo	liwatece	watece	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	ajo liwatece	ajo liwatece ja iwaGadi.	
+ped-gramm-2	1	2	ajo	liwatece	watece	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	ajo liwatece	ajo liwatece etadi weiigi.	
+ped-gramm-8	1	2	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liGeladi	ica liGeladi ipegetege.	
+ped-gramm-10	1	2	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liGeladi	ica liGeladi ipegitegi.	
+ped-gramm-11	1	3	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	projected	ica looligi	ica Maria looligi alidi.	
+ped-gramm-12	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi lidi.	
+ped-gramm-13	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi dapico.	
+ped-gramm-14	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi ja dapico.	
+ped-gramm-15	1	2	ica	looligi	ooligi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica looligi	ica looligi lideGegi.	
+ped-gramm-17	1	2	ica	loigi	oiigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica loiigi	ica loigi ijo niganigi ipegitegi GanigotGa.	loiigi
+ped-gramm-18	1	2	ica	lideGegi	idi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica lideGegi	ica lideGegi loligi idei liGeladi.	
+ped-gramm-19	1	2	ica	liwigo	wigo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liwigo	ica liwigo libinienigi.	
+ped-gramm-21	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi Ganixoa.	
+ped-gramm-22	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi nioxoa libinienigi.	
+ped-gramm-23	1	2	ica	nioladi	ioladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica nioladi	ica nioladi lodawa libinienigi.	
+hil-data-7	2	4	eliodi	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	eliodi libinienigi	Gawenigi eliodi me libinienigi.	
+hil-data-8	1	2	NiGijo	liwenigi	liwenigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGijo liwenigi	NiGijo liwenigi libinienigi.	
+hil-data-10	1	2	NaGajo	lomigo	omigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomigo	NaGajo lomigo Pedilo idei madi niwatece.	
+hil-data-11	1	2	NaGajo	lomigo	lomigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomigo	NaGajo lomigo niganigawanigi madi niwatece.	
+hil-data-33	1	2	NiGida	lodajo	odajo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGida lodajo	NiGida lodajo lodawa aidei dineigi.	
+van-data-10	2	4	eliodi	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	eliodi libinienigi	Gawenigi eliodi me libinienigi.	
+van-data-11	1	2	niGida	liwenigi	wenigi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGida liwenigi	niGida liwenigi libinienigi.	
+van-data-13	1	2	naGajo	lomiigo	omiigo	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGajo lomiigo	naGajo lomiigo Pedro idei niwatece.	
+van-data-14	1	2	naGajo	lomiigo	omiigo	Person[psor]=3	adjacent	naGajo lomiigo	naGajo lomiigo nigaanigawaanigi manitaGa niwatece.	
+van-data-19	1	2	niGijoa	lionigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	niGijoa lionigipi	niGijoa lionigipi iwaalo idei minitaGa.	
+van-data-30	1	2	niGijo	lodaajo	odaajo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	niGijo lodaajo	niGijo lodaajo ajo lodowa aGica digoida liGeladi.	
+van-data-30	3	4	ajo	lodowa	odawa	Gender=Fem,Masc|Number=Sing|Person[psor]=3	adjacent	ajo lodowa	niGijo lodaajo ajo lodowa aGica digoida liGeladi.	
+van-data-30	6	8	ica	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	projected	ica liGeladi	niGijo lodaajo ajo lodowa aGica digoida liGeladi.	
+van-data-30	7	8	digoida	liGeladi	iGeladi	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	digoida liGeladi	niGijo lodaajo ajo lodowa aGica digoida liGeladi.	
+van-data-40	1	3	niGidowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidowa lotiidi	niGidowa waca lotiidi dapicoGo.	
+van-data-41	1	3	idowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	idowa lotiidi	idowa waca lotiidi dapicoGo.	
+ped-gramm-55	1	3	niGidowa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidowa lotiidi	niGidowa waca lotiidi dapikoGo.	
+hil-data-41	1	3	NiGidoa	lotiidi	otiidi	Number=Plur|Person[psor]=3	projected	niGidoa lotiidi	NiGidoa waca lotiidi dapicoGo.	
+hil-data-62	1	2	NaGada	libiwe	ibiwe	Gender=Fem|Number=Sing|Person[psor]=3	adjacent	naGada libiwe	NaGada libiwe niale ixagodi.	
+van-data-31	1	2	ica	liwigo	iwigo	Gender=Masc|Number=Sing|Person[psor]=3	adjacent	ica liwigo	ica liwigo niganigawanigi libinienigi.	
+hil-data-43	1	3	niGidiwa	ligetedi	getegi	Number=Plur|Person[psor]=3	projected	niGidiwa ligetedi	niGidiwa okokodi ligetedi liwigo libinienaGa.	
+hil-data-57	5	6	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoiigi	oko aidejonaGa midi Godoigi.	Godoiigi
+hil-data-59	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoiigi	aidejonaGa midi Godoigi.	Godoiigi
+hil-data-65	1	2	NiGidi	lionaGa	iona	Number=Plur|Person[psor]=3	adjacent	niGidi lionaGa	NiGidi lionaGa iwaalo etidi meetaGa.	
+van-data-25	2	3	eliodi	linikeGegi	ni	Gender=Masc|Person[psor]=3	adjacent	eliodi linikeGegi	ajo eliodi linikeGegi.	
+van-data-43	1	3	ijo	libinienigi	binie	Degree=Dim|Gender=Masc|Number=Sing|Person[psor]=3	projected	ijo libinienigi	ijo niwigo libinienigi ijowa nigetedi.	
+van-data-52	3	4	ica	inikeGegi	nike	Gender=Masc|Person[psor]=1	adjacent	ica inikeGegi	ee aGica inikeGegi.	
+van-data-61	5	6	ica	iniKGigi	nike	Number[psor]=Sing|Person[psor]=1	adjacent	ica iniKGigi	aGeewi mica iniKGigi.	
+van-data-64	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoiigi	aGidedonaGa midi Godoigi.	Godoiigi
+van-data-66	4	5	idi	Godoigi	oiigi	Gender=Masc|Number=Sing|Number[psor]=Plur|Person[psor]=1	adjacent	idi Godoiigi	aGidejonaGa midi Godoigi.	Godoiigi
+van-data-71	1	2	idiwa	leonigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	idiwa leonigipi	idiwa leonigipi Maria libinienigipi.	
+van-data-72	1	2	ijowa	leonigipi	iona	Gender=Fem,Masc|Number=Plur|Person[psor]=3	adjacent	ijowa leonigipi	ijowa leonigipi iwaalo idi metaGa.	
+hil-data-42	1	3	niGidiwa	ligetedi	getegi	Number=Plur|Person[psor]=3	projected	niGidiwa ligetedi	niGidiwa okokodi ligetedi midi niwigo libinienaGa.	
