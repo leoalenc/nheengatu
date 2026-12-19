@@ -1,7 +1,7 @@
 sent_id	head	possessor	ids	head_lemma	possessor_lemma	surface	standard_forms	normalized	original_input	phrase
 ped-gramm-7	1	2	1,2	iGeladi	maria	liGeladi Maria	_ _	liGeladi Maria	liGeladi Maria	liGeladi Maria
 ped-gramm-11	3	2	1,2,3	ooligi	maria	ica Maria looligi	_ _ _	ica Maria looligi	ica Maria looligi	ica Maria looligi
-ped-gramm-17	2	4	1,2,3,4	oiigi	niganigi	ica loigi ijo niganigi	_ loiigi _ _	ica loiigi ijo niganigi	ica loigi ijo niganigi	ica loiigi ijo niganigi
+ped-gramm-17	2	4	1,2,3,4	oiigi	niganigi	ica loigi ijo niganigi	_ loiigi _ nigaanigi	ica loiigi ijo nigaanigi	ica loigi ijo niganigi	ica loiigi ijo nigaanigi
 ped-gramm-18	2	3	1,2,3	idi	oligi	ica lideGegi loligi	_ _ _	ica lideGegi loligi	ica lideGegi loligi	ica lideGegi loligi
 ped-gramm-21	2	3	1,2,3	ioladi	nixoa	ica nioladi Ganixoa	_ _ _	ica nioladi Ganixoa	ica nioladi Ganixoa	ica nioladi Ganixoa
 ped-gramm-22	2	3	1,2,3	ioladi	nioxoa	ica nioladi nioxoa	_ _ _	ica nioladi nioxoa	ica nioladi nioxoa	ica nioladi nioxoa
