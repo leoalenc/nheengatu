@@ -138,6 +138,7 @@ House = regNounPor "casa" Fem;
 Husband = regNounPor "marido" Masc;
 Joanna = regNounPor "Joana" Fem;
 Knife = regNounPor "faca" Fem;
+Lake = regNounPor "lagoa" Fem ;
 Language = regNounPor "língua" Fem;
 Life = regNounPor "vida" Fem;
 Man = nounPor "homem" "homens" Masc;

@@ -39,7 +39,7 @@ cc -table kbcNounAuto KbcBound "Geladi" "acilodi" KbcMasc
 cc -table kbcBoundMasc "iwigo" "iwicidi"
 cc -table kbcBoundFem "watece" "wateceli"
 cc -table kbcBoundMasc "nioxoa" "nioxoadipi"
-cc -table kbcBoundMasc "naigi" "naicoli"
+cc -table kbcFreeMasc "naigi" "naicoli"
 cc -table kbcBoundFem "odawa" "odawadi"
 cc -table kbcFreeMasc "weiigi" "weiicitedi"
 cc -table kbcFreeFem "afoo" "efoo"
