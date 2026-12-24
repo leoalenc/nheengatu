@@ -101,6 +101,10 @@ resource OperKbc = open Oper, Prelude in {
 
     kbcFreePossessiveFor : Str -> KBC_PFORM => Str =
       \stem -> case stem of {
+        -- Class II: n + n coalesces. The resulting n-initial base already
+        -- has the expected i-, Ga-, zero and Go- forms (Sandalo 1995,
+        -- pp. 56-59 for person marking, consultant analysis for n + n).
+        "n" + rest => kbcPossessiveC stem ;
         "a" + rest => kbcFreePossessiveV stem ;
         "e" + rest => kbcFreePossessiveV stem ;
         "i" + rest => kbcFreePossessiveV stem ;

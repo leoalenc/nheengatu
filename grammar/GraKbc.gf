@@ -213,12 +213,12 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Name = kbcBoundMasc "boonaGadi" "boonaGatedi" ;
     Need = kbcBoundMasc "aGalanigi" "aGalanaGa" ;
     Nest = kbcMissingNoun ;
-    -- Griffiths (2002), s.v. naigi: plural naicoli.
     News = kbcBoundMasc "bodigi" "bodicetedi" ;
     Night = kbcMissingNoun ;
     Oil = kbcMissingNoun ;
     Palm = kbcMissingNoun ;
-    Path = kbcBoundMasc "naigi" "naicoli" ;
+    -- Griffiths (2002), s.v. naigi: plural naicoli.
+    Path = kbcFreeMasc "naigi" "naicoli" ;
     Pedro = properNameKbc "Pedilo" ;
     -- Griffiths (2002:85) gives iwigo/iwicidi; niwigo/niwicidi are not
     -- entered here because the n-/ni- series is deferred. The I-initial
