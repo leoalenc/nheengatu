@@ -1,0 +1,12 @@
+# Generated GF binaries and graphics
+*.gfo
+*.png
+*.pdf
+*.dot
+*.bak
+*.bak.*
+*.errors
+*.*dt.txt
+output.*
+*.tgz
+.~lock.*

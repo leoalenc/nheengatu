@@ -1,0 +1,54 @@
+group	expected	det	noun	comment	required_tree	source_noun
+ud	accept	ajo	liwatece	ped-gramm-1, ped-gramm-2	Poss_ 	liwatece
+ud	accept	ica	liGeladi	ped-gramm-8, ped-gramm-10, van-data-30	Poss_ 	liGeladi
+ud	accept	ica	looligi	ped-gramm-11, ped-gramm-12, ped-gramm-13, ped-gramm-14, ped-gramm-15	Poss_ Her Cooked_Food	looligi
+ud	accept	ica	loiigi	ped-gramm-17	mkItemNonDeitic (ClassifierSG Absent (mkKind_ (Poss_ Her Community)))	loigi
+ud	observe	ica	lideGegi	ped-gramm-18		lideGegi
+ud	accept	ica	liwigo	ped-gramm-19, van-data-31	Poss_ 	liwigo
+ud	accept	ica	nioladi	ped-gramm-21, ped-gramm-22, ped-gramm-23	Poss_ 	nioladi
+ud	observe	eliodi	libinienigi	hil-data-7, van-data-10		libinienigi
+ud	observe	niGijo	liwenigi	hil-data-8		liwenigi
+ud	observe	naGajo	lomigo	hil-data-10, hil-data-11		lomigo
+ud	observe	niGida	lodajo	hil-data-33		lodajo
+ud	observe	niGida	liwenigi	van-data-11		liwenigi
+ud	accept	naGajo	lomiigo	van-data-13, van-data-14	Poss_ 	lomiigo
+ud	accept	niGijoa	lionigipi	van-data-19	Poss_ 	lionigipi
+ud	accept	niGijo	lodaajo	van-data-30	Poss_ 	lodaajo
+ud	observe	ajo	lodowa	van-data-30		lodowa
+ud	observe	digoida	liGeladi	van-data-30		liGeladi
+ud	observe	niGidowa	lotiidi	van-data-40, ped-gramm-55		lotiidi
+ud	observe	idowa	lotiidi	van-data-41		lotiidi
+ud	accept	niGidoa	lotiidi	hil-data-41	Poss_ 	lotiidi
+ud	accept	naGada	libiwe	hil-data-62	Poss_ 	libiwe
+ud	accept	niGidiwa	ligetedi	hil-data-43, hil-data-42	Poss_ 	ligetedi
+ud	accept	idi	Godoiigi	hil-data-57, hil-data-59, van-data-64, van-data-66	mkItemNonDeitic (ClassifierSG Lying (mkKind_ (Poss_ Our Community)))	Godoigi
+ud	observe	niGidi	lionaGa	hil-data-65		lionaGa
+ud	observe	eliodi	linikeGegi	van-data-25		linikeGegi
+ud	observe	ijo	libinienigi	van-data-43		libinienigi
+ud	observe	ica	inikeGegi	van-data-52		inikeGegi
+ud	observe	ica	iniKGigi	van-data-61		iniKGigi
+ud	observe	idiwa	leonigipi	van-data-71		leonigipi
+ud	observe	ijowa	leonigipi	van-data-72		leonigipi
+gender	reject	ijo	liwatece	mismatched gender		
+root	reject	ajo	watece	determiner with bound root		
+root	reject	-	watece	unprefixed bound root		
+possessed	accept	-	liwatece	possessed noun without determiner	Poss_ 	
+constructed	accept	naGajo	liwatece	proximal control	Poss_ 	
+gender	reject	niGijo	liwatece	mismatched gender		
+root	reject	naGajo	watece	determiner with bound root		
+gender	reject	aca	liwigo	mismatched gender		
+root	reject	ica	wigo	determiner with bound root		
+root	reject	-	wigo	unprefixed bound root		
+possessed	accept	-	liwigo	possessed noun without determiner	Poss_ 	
+gender	reject	niGida	libiwe	mismatched gender		
+root	reject	naGada	biwe	determiner with bound root		
+root	reject	-	biwe	unprefixed bound root		
+possessed	accept	-	libiwe	possessed noun without determiner	Poss_ 	
+gender	reject	naGajo	lodaajo	mismatched gender		
+root	reject	niGijo	odaajo	determiner with bound root		
+root	reject	-	odaajo	unprefixed bound root		
+possessed	accept	-	lodaajo	possessed noun without determiner	Poss_ 	
+control	accept	-	niwatece	nonpossessed form	mkKind Canoe	
+possessed	accept	-	iwatece	first person	Poss_ My Canoe	
+control	accept	ajo	niwatece	nonpossessed form	mkKind Canoe	
+possessed	accept	ajo	iwatece	first person	Poss_ My Canoe	

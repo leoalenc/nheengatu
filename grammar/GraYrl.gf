@@ -21,6 +21,7 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     PossPro = POSSPRO ;
     PossKind = POSSKIND ;
     Num = DEF ;
+    Classifier = {s : Str} ;
 
   lin
     Pred pol item st = let f: FORM = item.s ! st.c ! st.l ;  pred: Str = YrlCopula item.n item.p st.l st.c (st.s ! item.n ! item.p) st.v st.nc pol.s in
@@ -29,6 +30,20 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     IndLevelState qual = {s= qual.s; l= Ind; c=qual.c ; v=qual.v;  nc = qual.nc} ;
     mkItemDeitic var = mkItemYrl var;
     mkItemNonDeitic nonvar =  mkItemYrl nonvar ;
+    ProxClassifierSG classifier kind = withClassifier classifier.s (detYrl Sg "kwá" kind) ;
+    ClassifierSG classifier kind = withClassifier classifier.s (detYrl Sg "" kind) ;
+    -- Keep the two placements of -itá paired with the correct noun form.
+    ProxClassifierPL classifier kind = variants {
+      (withClassifier classifier.s (detYrl Sg "kwá-itá" kind)) ** {n = Pl} ;
+      withClassifier classifier.s (detYrl Pl "kwá" kind)
+    } ;
+    ClassifierPL classifier kind = withClassifier classifier.s (detYrl Pl "" kind) ;
+    Standing = {s = []} ;
+    Sitting = {s = []} ;
+    Coming = {s = []} ;
+    Lying = {s = []} ;
+    GoingAway = {s = []} ;
+    Absent = {s = []} ;
     mkKind sk = mkKindYrl sk ;
     mkKind_ pk = mkKindYrl_ pk ;
     mkPropLoc loc = mkPropYrl loc ;
@@ -39,6 +54,7 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
     In = mkLocYrl ("upé"|"pupé"|"kwara upé") ;
     With = mkLocYrl "irumu" ;
     Near = mkLocYrl "ruakí" NCS ;
+    mkPsorNP np = {s = np.s.dem ++ np.s.head ! NAbs ; n = np.n ; p = P3 ; pf = NSG3} ;
     mkPsor df sk = detYrl df sk ;
     mkPsor_ df pk = detYrl df.s df.n pk ;
     Yes = {s=""};
@@ -82,6 +98,7 @@ concrete GraYrl of Lex = open Oper, OperYrl in {
 Alive = adjYrl "rikwé" NCS;
 Ant = regNounYrl "tukandira";
 Antonio = properNameYrl "Antônio";
+John = properNameYrl "João";
 Beak = regNounYrl "tĩ";
 Beautiful = adjYrl "puranga" C1;
 Bird = regNounYrl "wirá";
@@ -146,4 +163,9 @@ Wife = RelPrefNoun "simirikú" ("simirikú"|"ximirikú");
 Woman = regNounYrl "kunhã";
 Word = regNounYrl "nheenga";
 
+
+  oper
+    -- Keep the silent classifier in the parse so GF reconstructs its root.
+    withClassifier : Str -> NONVAR_YRL -> NONVAR_YRL =
+      \marker,np -> np ** {s = np.s ** {dem = marker ++ np.s.dem}} ;
 }

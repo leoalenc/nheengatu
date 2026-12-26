@@ -1,0 +1,13 @@
+import GraPor.gf
+import GraYrl.gf
+import GraKbc.gf
+p -cat=Item -lang=GraKbc "iGeladi"
+p -cat=Item -lang=GraKbc "liGeladi"
+p -cat=Item -lang=GraKbc "liGelatedi"
+p -cat=Item -lang=GraKbc "João liGeladi"
+p -cat=Item -lang=GraKbc "liGeladi João"
+p -cat=Item -lang=GraYrl "suka"
+l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind_ (Poss_ His House))))
+l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind_ (Poss_ Her House))))
+l -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind_ (Poss_ Its House))))
+l -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind_ (Poss_ Their House))))

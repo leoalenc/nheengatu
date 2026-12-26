@@ -8,7 +8,7 @@
 resource OperYrl = open Oper, Prelude in { 
 flags coding=utf8 ;
 param
-    
+    CLASSIFIER_YRL = YrlStanding | YrlSitting | YrlComing | YrlLying | YrlGoingAway | YrlAbsent ;
     Class = C1 | C2 ;
     --Pref = Vow | Cons ;
     Verbal = True | False ;

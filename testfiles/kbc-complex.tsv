@@ -1,0 +1,68 @@
+source	expected	phrase	tree	por	original_inputs
+constructed	accept	Maria liGeladi	Poss (mkPsor SG Maria) (TheSG (mkKind House))	a casa da Maria	
+ped-gramm-7	accept	liGeladi Maria	Poss (mkPsor SG Maria) (TheSG (mkKind House))	a casa da Maria	liGeladi Maria
+ped-gramm-45	accept	João liGeladi	Poss (mkPsor SG John) (TheSG (mkKind House))	a casa do João	João liGeladi
+ped-gramm-46	accept	liGeladi João	Poss (mkPsor SG John) (TheSG (mkKind House))	a casa do João	liGeladi João
+ped-gramm-11	accept	ica Maria looligi	Poss (mkPsor SG Maria) (ClassifierSG Absent (mkKind Cooked_Food))	a comida da Maria	ica Maria looligi
+constructed	accept	ica looligi Maria	Poss (mkPsor SG Maria) (ClassifierSG Absent (mkKind Cooked_Food))	a comida da Maria	
+constructed	accept	nGica Maria looligi	Poss (mkPsor SG Maria) (ProxClassifierSG Absent (mkKind Cooked_Food))	esta comida da Maria	
+constructed	accept	nGica looligi Maria	Poss (mkPsor SG Maria) (ProxClassifierSG Absent (mkKind Cooked_Food))	esta comida da Maria	
+constructed	accept	niGica Maria looligi	Poss (mkPsor SG Maria) (ProxClassifierSG Absent (mkKind Cooked_Food))	esta comida da Maria	
+constructed	accept	niGica looligi Maria	Poss (mkPsor SG Maria) (ProxClassifierSG Absent (mkKind Cooked_Food))	esta comida da Maria	
+constructed	accept	ajo Maria liwatece	Poss (mkPsor SG Maria) (ClassifierSG GoingAway (mkKind Canoe))	a canoa da Maria	
+constructed	accept	ajo liwatece Maria	Poss (mkPsor SG Maria) (ClassifierSG GoingAway (mkKind Canoe))	a canoa da Maria	
+ped-gramm-12	accept	ica looligi	mkItemNonDeitic (ClassifierSG Absent (mkKind_ (Poss_ Her Cooked_Food)))		
+constructed	reject	aca Maria looligi			
+constructed	reject	naGaca Maria looligi			
+constructed	reject	ijo Maria liwatece			
+constructed	reject	ajo Maria watece			
+constructed	reject	ica Maria ooligi			
+constructed	reject	ajo Maria niwatece			
+constructed	reject	ajo Maria iwatece			
+ped-gramm-17	accept	ica loiigi ijo nigaanigi	Poss (mkPsorNP (ClassifierSG GoingAway (mkKind Boy))) (ClassifierSG Absent (mkKind Community))	a comunidade do menino	ica loigi ijo niganigi
+ped-gramm-18	observe	ica lideGegi loligi			ica lideGegi loligi
+ped-gramm-21	observe	ica nioladi Ganixoa			ica nioladi Ganixoa
+ped-gramm-22	accept	ica nioladi nioxoa	Poss (mkPsor_ SG (Poss_ Her Brother_Of_Man)) (ClassifierSG Absent (mkKind Language))		ica nioladi nioxoa
+ped-gramm-23	accept	ica nioladi lodawa	Poss (mkPsor_ SG (Poss_ Her Husband)) (ClassifierSG Absent (mkKind Language))		ica nioladi lodawa
+ped-gramm-26	observe	João liGeladi ane napioi			João liGeladi ane napioi
+ped-gramm-27	observe	me ijo naigi naGajo			me ijo naigi naGajo
+hil-data-10	observe	naGajo lomigo Pedilo			naGajo lomigo Pedilo
+hil-data-11	observe	naGajo lomigo nigaanigawaanigi			naGajo lomigo niganigawanigi
+hil-data-33	accept	niGida lodaajo lodawa	Poss (mkPsor_ SG (Poss_ His Wife)) (ProxClassifierSG Standing (mkKind Knife))		niGida lodajo lodawa
+hil-data-44	observe	niGidiwa noGojedi lixagotaGaGa			niGidiwa noGojedi lixagotaGaGa
+van-data-13	observe	naGajo lomiigo Pedro			naGajo lomiigo Pedro
+van-data-14	accept	naGajo lomiigo nigaanigawaanigi	Poss (mkPsor SG Little_Boy) (ProxClassifierSG GoingAway (mkKind Hook))		naGajo lomiigo nigaanigawaanigi
+van-data-16	observe	niGijo nigaanigawaanigi me anitaGa lomigo niwatece			niGijo nigaanigawaanigi me anitaGa lomigo niwatece
+van-data-19	observe	niGijoa lionigipi iwaalo			niGijoa lionigipi iwaalo
+van-data-30	accept	niGijo lodaajo ajo lodawa	Poss (mkPsorNP (ClassifierSG GoingAway (mkKind_ (Poss_ Her Wife)))) (ProxClassifierSG GoingAway (mkKind Knife))		niGijo lodaajo ajo lodowa
+van-data-40,ped-gramm-55,hil-data-41	accept	niGidoa waaca lotiidi	Poss (mkPsor SG Cow) (ProxClassifierPL Standing (mkKind Milk))		niGidoa waca lotiidi | niGidowa waca lotiidi
+van-data-41	accept	idoa waaca lotiidi	Poss (mkPsor SG Cow) (ClassifierPL Standing (mkKind Milk))		idowa waca lotiidi
+van-data-42	observe	ijoa nigetedi liwigo			ijoa nigetedi liwigo
+van-data-47	observe	idiwa noGojedi lixagotaGaGa			idiwa noGojedi lixagotaGaGa
+hil-data-60	accept	niGijo nelokodi Maria	Poss (mkPsor SG Maria) (ProxClassifierSG GoingAway (mkKind Grandfather))		niGijo nelokodi Maria
+hil-data-62	accept	naGada libiwe niale	Poss (mkPsor SG Tree) (ProxClassifierSG Standing (mkKind Branch))		naGada libiwe niale
+hil-data-64	observe	nigijoa lionaGa Maria			nigijoa lianaGa Maria
+van-data-31	accept	ica liwigo nigaanigawaanigi	Poss (mkPsor SG Little_Boy) (ClassifierSG Absent (mkKind Picture))		ica liwigo niganigawanigi
+van-data-67	observe	ijo lemé Maria			ijo lemé Maria
+hil-data-13	observe	niGijoa lionaGa iwaalo			niGijoa lionaGa iwaalo
+hil-data-43	observe	niGidiwa okoGokoodi ligetedi liwigo			niGidiwa okokodi ligetedi liwigo
+hil-data-65	observe	niGidi lionaGa iwaalo			niGidi lionaGa iwaalo
+hil-data-69	accept	liwatece Pedilo	Poss (mkPsor SG Pedro) (TheSG (mkKind Canoe))		liwatece Pedilo
+van-data-43	observe	ijo niwigo libinienigi			ijo niwigo libinienigi
+van-data-44	observe	ijoa nigetedi niwigo			ijoa nigetedi niwigo
+van-data-71	observe	idiwa leonigipi Maria			idiwa leonigipi Maria
+van-data-72	observe	ijowa leonigipi iwaalo			ijowa leonigipi iwaalo
+hil-data-42	observe	niGidiwa okokodi ligetedi me idi niwigo			niGidiwa okokodi ligetedi me idi niwigo
+constructed	accept	ica liwigo nigaanigi	Poss (mkPsor SG Boy) (ClassifierSG Absent (mkKind Picture))		
+constructed	accept	ica loiigi Maria	Poss (mkPsor SG Maria) (ClassifierSG Absent (mkKind Community))		
+constructed	accept	ica Maria loiigi	Poss (mkPsor SG Maria) (ClassifierSG Absent (mkKind Community))		
+constructed	reject	aca liwigo nigaanigi			
+constructed	reject	aca liwigo nigaanigawaanigi			
+constructed	reject	ica Maria oiigi			
+constructed	accept	ica ijo nigaanigi loiigi	Poss (mkPsorNP (ClassifierSG GoingAway (mkKind Boy))) (ClassifierSG Absent (mkKind Community))	a comunidade do menino	
+constructed	accept	ica loiigi niGijo nigaanigi	Poss (mkPsorNP (ProxClassifierSG GoingAway (mkKind Boy))) (ClassifierSG Absent (mkKind Community))	a comunidade deste menino	
+constructed	accept	ica loiigi ajo iwaalo	Poss (mkPsorNP (ClassifierSG GoingAway (mkKind Woman))) (ClassifierSG Absent (mkKind Community))		
+constructed	accept	ica loiigi ijoa nigaanigipi	Poss (mkPsorNP (ClassifierPL GoingAway (mkKind Boy))) (ClassifierSG Absent (mkKind Community))		
+constructed	accept	ica loiigi nigaanigi	Poss (mkPsor SG Boy) (ClassifierSG Absent (mkKind Community))	a comunidade do menino	
+constructed	reject	ica loiigi ajo nigaanigi			
+constructed	reject	aca loiigi ijo nigaanigi			

@@ -8,7 +8,7 @@
 resource OperPor = open Oper, Prelude in { 
 flags coding=utf8 ;
 param
-
+    CLASSIFIER_POR = PorStanding | PorSitting | PorComing | PorLying | PorGoingAway | PorAbsent ;
     Case = Nom | Acc | Loc | Gen | Com ; 
     Form = Prep | Pron ;
 

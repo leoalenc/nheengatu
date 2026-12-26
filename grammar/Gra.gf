@@ -8,7 +8,7 @@
 abstract Gra = {
   flags startcat = Comment ;
   cat
-    Comment ; Item ; Psor ; Kind ; SimpleKind ; State ; Quality ; Property ; Location ; Deitic ; NonDeitic ; Polarity ; PossPro ; PossKind ; Num ; 
+    Comment ; Item ; Psor ; Kind ; SimpleKind ; State ; Quality ; Property ; Location ; Deitic ; NonDeitic ; Polarity ; PossPro ; PossKind ; Num ; Classifier ; 
   fun
     Pred:Polarity->Item->State->Comment;
     StageLevelState : Property -> State ;
@@ -17,6 +17,7 @@ abstract Gra = {
     Poss : Psor -> NonDeitic -> Item ;
     Poss_ : PossPro -> SimpleKind -> PossKind ;
     mkPsor : Num -> SimpleKind ->  Psor ;
+    mkPsorNP : NonDeitic -> Psor ;
     mkPsor_ : Num -> PossKind -> Psor ;
     mkKind : SimpleKind -> Kind ;
     mkKind_ : PossKind -> Kind ;
