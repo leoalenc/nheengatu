@@ -96,7 +96,7 @@ The three `spelling` rows pair *ajoa* with *iwaalo*, *iwaalepodi* and *nigetedi*
 
 ## Running the tests
 
-Place `test-kbc-np-agreement.py` and `kbc-np-agreement.tsv` together in `testfiles/`, alongside the sibling directory `grammar/`. The runner requires Python 3 and GF 3.12. It compiles a temporary copy of the GF sources.
+Place `test-kbc-np-agreement.py` and `kbc-np-agreement.tsv` together in `testfiles/kbc/`, alongside the sibling directory `grammar/`. The runner requires Python 3 and GF 3.12. It compiles a temporary copy of the GF sources.
 
 ```bash
 cd ~/grammyep/nheengatu/testfiles

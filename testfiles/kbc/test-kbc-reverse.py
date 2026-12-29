@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import shutil
 
-source = Path(__file__).resolve().parents[1] / "grammar"
+source = Path(__file__).resolve().parents[2] / "grammar"
 gf = shutil.which(os.environ.get("GF", "gf"))
 if not gf:
     raise SystemExit("Set GF to the path of the gf executable.")

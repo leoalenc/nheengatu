@@ -1,0 +1,531 @@
+id	file	line	sha256	source	control	violation
+por-p001	GraPor-Pos.txt	1	60e8aba258dec562c79a21773f93697e7a5c5b94b6a2d2681421fc31d1cd18d7	GraPor-Pos.txt:1	-	-
+por-p002	GraPor-Pos.txt	2	1bcd4cee2f1bbcc19f09e879782bce459bdef94976685770436b54d9b9acd0c6	GraPor-Pos.txt:2	-	-
+por-p003	GraPor-Pos.txt	3	f17bfdb11fd2ffac224f7b0e7e7208586294ffc88f0d9697f91c7ee5b5d09a7f	GraPor-Pos.txt:3	-	-
+por-p004	GraPor-Pos.txt	4	b9efae7b1d5fa210396da258ff00c9ef86d7eddadcc4a91bff704934b632a930	GraPor-Pos.txt:4	-	-
+por-p005	GraPor-Pos.txt	5	8d161f721688ea545cabc992c6143c7152b083e9f1b4c05898cbb9adf69ea029	GraPor-Pos.txt:5	-	-
+por-p006	GraPor-Pos.txt	6	668f646c98809154aaeee9ebb6706801a2be51f163fe0a9b72c5ae010103e86c	GraPor-Pos.txt:6	-	-
+por-p007	GraPor-Pos.txt	7	8304f690409068eaa29e2c3298b219c3953d0382284de2030c3578d0f0769ae6	GraPor-Pos.txt:7	-	-
+por-p008	GraPor-Pos.txt	8	45199d55b52087084a29c1e4e570c0cd007bdb1e4344310819e59479249835c7	GraPor-Pos.txt:8	-	-
+por-p009	GraPor-Pos.txt	9	324eb1e7d7576f2339da913b49f13ad1281561ccfee2d582123548b9f4086d41	GraPor-Pos.txt:9	-	-
+por-p010	GraPor-Pos.txt	10	f8080cee1dfa04313a32f1da4029ba68f6c86c9df79f607f9b2fb083f636583e	GraPor-Pos.txt:10	-	-
+por-p011	GraPor-Pos.txt	11	6a1f690f4a9c0fb1a282416acd640b1183f983d039ebc3d802c1a80abb646d75	GraPor-Pos.txt:11	-	-
+por-p012	GraPor-Pos.txt	12	050de298ab1a3c53fa660320ae54adc2c41cf50e102fd45ab9462d7d39bb6bd4	GraPor-Pos.txt:12	-	-
+por-p013	GraPor-Pos.txt	13	80bd0561baf7e129e5c6a1104472c958aca282305a8ed26283d11e9c76438ac2	GraPor-Pos.txt:13	-	-
+por-p014	GraPor-Pos.txt	14	f080818958e24473a96ee45bc48d6db758a91bb9a7d70c4e5b7a88db5b4f936b	GraPor-Pos.txt:14	-	-
+por-p015	GraPor-Pos.txt	15	becacd24fced350394897b8836ac6a76914ab2edd78645a3e04c73a28cef0762	GraPor-Pos.txt:15	-	-
+por-p016	GraPor-Pos.txt	16	9c080f883ade51d083f1d58db588a9f440061e70dd96a23c1dc2afa437589823	GraPor-Pos.txt:16	-	-
+por-p017	GraPor-Pos.txt	17	f98bff902af128756966a384f8ddf960488b5eed3ddffeff4d08cde649f4bc96	GraPor-Pos.txt:17	-	-
+por-p018	GraPor-Pos.txt	18	128f50854afbd2ed29052841e435193faf5bca1ff90ae2721529e95710b9106e	GraPor-Pos.txt:18	-	-
+por-p019	GraPor-Pos.txt	19	e5ee33e5b3b7bd79f8c03700851ba620a97b9eb0f3371b781fdcd1236d78c7f1	GraPor-Pos.txt:19	-	-
+por-p020	GraPor-Pos.txt	20	9d99d297b2a7231ed8fc753810281b19456e83ad6dade04f95ca2ddbf0533e86	GraPor-Pos.txt:20	-	-
+por-p021	GraPor-Pos.txt	21	7ab7d11f079163a2f2dd59ebe3fc65a4ab9c705d819f3af23b93b1fafd9dcfe3	GraPor-Pos.txt:21	-	-
+por-p022	GraPor-Pos.txt	22	7b8053155189f527dede995d94df2b11dbafe35c100eb33c833e29af0f5acebb	GraPor-Pos.txt:22	-	-
+por-p023	GraPor-Pos.txt	23	cb353390016eaebc90b05f5f63d857441c5fb584396a273f2b3b3e3e591a8515	GraPor-Pos.txt:23	-	-
+por-p024	GraPor-Pos.txt	24	febf6ac65035e3150a433c419a214309e362d9aba00c33c1ef90d072d7f5d37a	GraPor-Pos.txt:24	-	-
+por-p025	GraPor-Pos.txt	25	43aa41096ee3d5f3c2cf13450d43df4563a810a6c34608deaba7385ccaff4bcf	GraPor-Pos.txt:25	-	-
+por-p026	GraPor-Pos.txt	26	3ff1dc405c381e247ae930738d6f7b622db2f733a0e9058993e64d7dff238c11	GraPor-Pos.txt:26	-	-
+por-p027	GraPor-Pos.txt	27	f3efdece3a7434c9efd4473c328b30c946d4d2e1e670309a87b4f0ac206157a4	GraPor-Pos.txt:27	-	-
+por-p028	GraPor-Pos.txt	28	8d9789656ed7349932ddd52927d20d14c4123ec03e3cb18d0a9a93f9f4d3d362	GraPor-Pos.txt:28	-	-
+por-p029	GraPor-Pos.txt	29	5c5ce22ce658265e42348e711005458948eda01c309a8b0da403894b53739643	GraPor-Pos.txt:29	-	-
+por-p030	GraPor-Pos.txt	30	97f53a1e1ff300139c03df4d2db964ac853edf60a42553d548d0b37718e262d2	GraPor-Pos.txt:30	-	-
+por-p031	GraPor-Pos.txt	31	73b9300be18aaa048f3fa8a354af732a9b38d9d892131cc04256f38675bb73cb	GraPor-Pos.txt:31	-	-
+por-p032	GraPor-Pos.txt	32	e6ce773176aaba1f1f150fc78e18478e4ec7aa0c4e99087b5aeb345f6dae698e	GraPor-Pos.txt:32	-	-
+por-p033	GraPor-Pos.txt	33	6c75680946ef2975467d608f28b083978c2ff262cdd1a7cdcc2f1d6a748c368c	GraPor-Pos.txt:33	-	-
+por-p034	GraPor-Pos.txt	34	d3f87f309caff2e148fe761bbeee1ff42422e9caf353c3a70f87d0a3bee06722	GraPor-Pos.txt:34	-	-
+por-p035	GraPor-Pos.txt	35	fcaf19b9f92a6f8f097af54fd7ff33b3f50c98a02bebc7a4301e5995cca8d6d7	GraPor-Pos.txt:35	-	-
+por-p036	GraPor-Pos.txt	36	94c8b5bee4b65f4f3c939755020aeec4501ad3db8c9d818bf9ce6847f4fbd7bb	GraPor-Pos.txt:36	-	-
+por-p037	GraPor-Pos.txt	37	3b115cba58e14007686aeaaaf87ea5a373b86557e84da902054e046d428cdec6	GraPor-Pos.txt:37	-	-
+por-p038	GraPor-Pos.txt	38	f607c9bf93c97a0e1ddbe65301e278f3c2e7e9887bce06aa322aa200d17dd4d5	GraPor-Pos.txt:38	-	-
+por-p039	GraPor-Pos.txt	39	6cc8ac912338b9f38414d0787f637320e250256b9b5e4ee05b0d6e95dc7f9af3	GraPor-Pos.txt:39	-	-
+por-p040	GraPor-Pos.txt	40	005edcdf9edd1866cae74d625ef0160c28de8669968761dde6c12c6737fdb3f7	GraPor-Pos.txt:40	-	-
+por-p041	GraPor-Pos.txt	41	dc4f9be97a51bd1ed4c832645029144afae8dd003104345426514b87bc5eeb29	GraPor-Pos.txt:41	-	-
+por-p042	GraPor-Pos.txt	42	6655847438164a0698420cb9319c801fb9a7c78984669fe3f8b6322fa1463785	GraPor-Pos.txt:42	-	-
+por-p043	GraPor-Pos.txt	43	90e047e7ea8f109a0f008e44f90f080c0757eff0cb8472482e62c580c7eec579	GraPor-Pos.txt:43	-	-
+por-p044	GraPor-Pos.txt	44	8708973195062f1c447f40c58c77dc9db947ed16ac6ae1fc7fa3096f71f162db	GraPor-Pos.txt:44	-	-
+por-p045	GraPor-Pos.txt	45	c186114b5500def17d305028d381328717cbc7993384711e0cb3b0710a432618	GraPor-Pos.txt:45	-	-
+por-p046	GraPor-Pos.txt	46	dcb5c646f71a921dfda1968b9cc32930e50ad91be34162b07fb7354f88ddecef	GraPor-Pos.txt:46	-	-
+por-p047	GraPor-Pos.txt	47	54b89c978bd073ae25e6e829b44bec8dd84fca8a338670c742553cdb5e700821	GraPor-Pos.txt:47	-	-
+por-p048	GraPor-Pos.txt	48	d445b287a0cebdadccb3144338f100aa7b43d3432e03d288b5c34b509078e89c	GraPor-Pos.txt:48	-	-
+por-p049	GraPor-Pos.txt	49	a35ee3fa22a6c6e46bea4fdf04fdef041ffc63021ac2d96ab143254f9af4fea5	GraPor-Pos.txt:49	-	-
+por-p050	GraPor-Pos.txt	50	0f7b08799d66fd723f1b51772b0bc14c305a4fc71a541636259eb2c49e52f0f1	GraPor-Pos.txt:50	-	-
+por-p051	GraPor-Pos.txt	51	3077779d71ff7529ae7c113afffbc7c2bc4da83dd267f6ff63406777889c1b77	GraPor-Pos.txt:51	-	-
+por-p052	GraPor-Pos.txt	52	c4f51bd361cf68ba3fb582865e275fa1832620b8b1757407dca89720f6d3e633	GraPor-Pos.txt:52	-	-
+por-p053	GraPor-Pos.txt	53	d09e341acd62ac1ac8ec37b95757633cf0c20ed5ec7e41225d0f73ca1a3c1a8d	GraPor-Pos.txt:53	-	-
+por-p054	GraPor-Pos.txt	54	36caa8ca0a2ccc2d617ea9ffd50d934f1452a5dd9191899c1d43e9e964e35ee9	GraPor-Pos.txt:54	-	-
+por-p055	GraPor-Pos.txt	55	b3a7bc9031a92b9aff596dfb974057a6f834306a61e4d74d2f386f8d25d01656	GraPor-Pos.txt:55	-	-
+por-p056	GraPor-Pos.txt	56	ed3129931cabe6c029881d5f1437c8b97fab1ab9106524d5af5016844ba7e822	GraPor-Pos.txt:56	-	-
+por-p057	GraPor-Pos.txt	57	4685adb8e20e5ee4052efb9586b6914d05e598ef41e97bd220a0908b1d84d829	GraPor-Pos.txt:57	-	-
+por-p058	GraPor-Pos.txt	58	261ff482f42caa697822687cae88cc4ec1ff1afd61a52fa2587e7fc03e4d4173	GraPor-Pos.txt:58	-	-
+por-p059	GraPor-Pos.txt	59	5671760f48d8181459c2184b594f35d95bb14e54fb5828cac067c11bbb8104de	GraPor-Pos.txt:59	-	-
+por-p060	GraPor-Pos.txt	60	b941daff47201929398ff508f2417caaf445351a89eb95702f87e8b6da106318	GraPor-Pos.txt:60	-	-
+por-p061	GraPor-Pos.txt	61	48f7533de912be3e5c5ae9e5b038a190ce3bf25eb3fe34c0148cc520dc19c647	GraPor-Pos.txt:61	-	-
+por-p062	GraPor-Pos.txt	62	5ad8e237ea294bab622a28a60101d201df2da3adca75539a5739de8360f60f31	GraPor-Pos.txt:62	-	-
+por-p063	GraPor-Pos.txt	63	d0685ec3bd45c3d5e5fc9ac0a96651eb940707cd49dcd7e12d2c13c834cb9ea5	GraPor-Pos.txt:63	-	-
+por-p064	GraPor-Pos.txt	64	1929f7dedd7f1fba0a086efb12ceec8173504f68aa47ade74a96215094e096d2	GraPor-Pos.txt:64	-	-
+por-p065	GraPor-Pos.txt	65	705be812362bfbb377e5d87428222b3c674121223600a63e9f0391ba6e5d4d64	GraPor-Pos.txt:65	-	-
+por-p066	GraPor-Pos.txt	66	3af9991f0f3ae90e67ac9688a5b8af4baf1bafe5f5825de6d33b11afc8bca2a0	GraPor-Pos.txt:66	-	-
+por-p067	GraPor-Pos.txt	67	60ca4fd716c2bc73e3d48fab41dabd4b36f9c2d292adda0647e30d399799fe2f	GraPor-Pos.txt:67	-	-
+por-p068	GraPor-Pos.txt	68	c91e762bfe25c78f01a2dad9a06f1f05ea613240b63bf7ff1789ac74e6de8122	GraPor-Pos.txt:68	-	-
+por-p069	GraPor-Pos.txt	69	488e400bae9a2c7cabae798a1a1269402d21f3339a02bf8209fbc2107c7cd13a	GraPor-Pos.txt:69	-	-
+por-p070	GraPor-Pos.txt	70	aebf6c591bc847a8cc029ece9a3ec2cc066ae036d82cf54036432093e6f68db4	GraPor-Pos.txt:70	-	-
+por-p071	GraPor-Pos.txt	71	b833b0273ba40ab77e1d34ff42e65df1139352046cb0e36fcb61d89e4fc73a09	GraPor-Pos.txt:71	-	-
+por-p072	GraPor-Pos.txt	72	0b03e25c937451460c3b16e7c7a3598713db25c1ba1ecf3ad5f78eaa8f296f16	GraPor-Pos.txt:72	-	-
+por-p073	GraPor-Pos.txt	73	adcb255d79399f9905818c5821635a28e013312d765eea0327df035981446146	GraPor-Pos.txt:73	-	-
+por-p074	GraPor-Pos.txt	74	bc839d7a8b8632bbb99aafe3ee4e365719ff4e368fc423aba85d0bffb767ff6b	GraPor-Pos.txt:74	-	-
+por-p075	GraPor-Pos.txt	75	4b6cb688b9a1cd6790cc3508e54bdbb3fa0d8c48ab581ae53b9d2ecac10e2234	GraPor-Pos.txt:75	-	-
+por-p076	GraPor-Pos.txt	76	e2f6f241b34a8c50c79df900c707efe58b970a91a0b8c85e47e22a79636fb653	GraPor-Pos.txt:76	-	-
+por-p077	GraPor-Pos.txt	77	fee793ce4ded0366e53aec8c881134bd63f99be4760e801044d7a3e6c3cf2b86	GraPor-Pos.txt:77	-	-
+por-p078	GraPor-Pos.txt	78	82457ac7771707d3a926fa9d423354bc36f8533696674d60e1d23ccfe101ff84	GraPor-Pos.txt:78	-	-
+por-p079	GraPor-Pos.txt	79	9427ef7ea60495613673878cf218e84bafebda6b6796f3af88f5797cf1f51a41	GraPor-Pos.txt:79	-	-
+por-p080	GraPor-Pos.txt	80	1bf0aae7a9ecbb499a18d20e1acb09e12a4888ecdcf160560c8c28d8500e979a	GraPor-Pos.txt:80	-	-
+por-p081	GraPor-Pos.txt	81	8d30713e3687b1d0bd828d646cc94aa75cf3fa3301249cc27b93c07a19613d06	GraPor-Pos.txt:81	-	-
+por-p082	GraPor-Pos.txt	82	bdd54044289e174fe69eaf895c3fcd1bb211541d39125afe9cdb8529498f803a	GraPor-Pos.txt:82	-	-
+por-p083	GraPor-Pos.txt	83	784327635502669732dc093115aabd32a42f78cabc2410e32783ddcc22bf17e1	GraPor-Pos.txt:83	-	-
+por-p084	GraPor-Pos.txt	84	7e77a8dbdcb87c3165a8100759de35760334f7a17c96c51f574da90f9d107c2b	GraPor-Pos.txt:84	-	-
+por-p085	GraPor-Pos.txt	85	05998c4e17bba644f04caa4f04913b65fd231e57b11e9bd4a8f0f21109d53500	GraPor-Pos.txt:85	-	-
+por-p086	GraPor-Pos.txt	86	12a308f979d01b979b088612c80b0075d96b6c7d346a2b3bb8c4f7c638d82aa3	GraPor-Pos.txt:86	-	-
+por-p087	GraPor-Pos.txt	87	72c1d69753f3b8a6a93b1cd864e9ba004981a375c4dda1233879aa23fd21015f	GraPor-Pos.txt:87	-	-
+por-p088	GraPor-Pos.txt	88	e7285f88fb0851b43a27a58d9b88107a31b50b33d73ece60a244896e71649113	GraPor-Pos.txt:88	-	-
+por-p089	GraPor-Pos.txt	89	ae06ebd4ba2418188bae96e6f974519dfea725ef81606b0e1f1c23449aa41334	GraPor-Pos.txt:89	-	-
+por-p090	GraPor-Pos.txt	90	6e1b90f1e8317cd01e4d6422f1d19f07527d9e02ce8aa57e4c337f0cce4c5dab	GraPor-Pos.txt:90	-	-
+por-p091	GraPor-Pos.txt	91	14d617daf374121b20d10596bed4f2b5815832d298be0de5f30f42f420089e62	GraPor-Pos.txt:91	-	-
+por-p092	GraPor-Pos.txt	92	36d78691f081dd383c7ba40fde7a17e4597829a2f54d7f1fdc6a78531c0bf5e3	GraPor-Pos.txt:92	-	-
+por-p093	GraPor-Pos.txt	93	f2c5bf1223f896d6c84ea2ec6a1e2ea96875a29973fc0b110132d72361f464c0	GraPor-Pos.txt:93	-	-
+por-p094	GraPor-Pos.txt	94	f35770f9f5d783aa30aff8dd449d6df8e1d274c42a276040e7fd4231573e9772	GraPor-Pos.txt:94	-	-
+por-p095	GraPor-Pos.txt	95	db27fce9b0e06e63e9a279090518fb38d71ae6f69972b3ce0de2043cf97b5ca2	GraPor-Pos.txt:95	-	-
+por-p096	GraPor-Pos.txt	96	9968dbfcada8a4b4e049e3d866a1fa68b9b0d1e982f56aec09085efccfd669b7	GraPor-Pos.txt:96	-	-
+por-p097	GraPor-Pos.txt	97	b14032dbc7d9a67fea68a2a95691b354873d87dbca9c7ef2f5385f5cff375d3d	GraPor-Pos.txt:97	-	-
+por-p098	GraPor-Pos.txt	98	1ca61253a5a3f44bd21b47d7ae65e506bc93d793ce477e33714d758aa6fa8170	GraPor-Pos.txt:98	-	-
+por-p099	GraPor-Pos.txt	99	6b7c8ca9990f8d6dad8b601c746be2ea0f6107c29263440c1a0e80b60e8005c1	GraPor-Pos.txt:99	-	-
+por-p100	GraPor-Pos.txt	100	8fcac102ea3887adaa5d8c2a6cc8e8c1fdafa9d8fa378b690a893f6dada27039	GraPor-Pos.txt:100	-	-
+por-p101	GraPor-Pos.txt	101	339821840575cfd3ae977ec8c737f603c898a35842ae8c357f4467c5c8d6629d	GraPor-Pos.txt:101	-	-
+por-p102	GraPor-Pos.txt	102	c8566e8aa47d1546fa1cc832b101a0596d98dea47bfc1644dbea2671239aa697	GraPor-Pos.txt:102	-	-
+por-p103	GraPor-Pos.txt	103	d174ce769ff940842941ba4cf8f4497914c688807ce53bd2d3442d2adc9d24c1	GraPor-Pos.txt:103	-	-
+por-p104	GraPor-Pos.txt	104	0aaa67fde2cbe2ee811f44f0cc93be94bc1f74bdff36495d71d3fd8e2d11ebee	GraPor-Pos.txt:104	-	-
+por-p105	GraPor-Pos.txt	105	775b226741cd070a9c47f0635befdf4b9058ec16384ebc8b8b225e9543b4c695	GraPor-Pos.txt:105	-	-
+por-p106	GraPor-Pos.txt	106	62f4ddc4e2fc32582045f72df2d2d6be44ea4d08087527c69d309888df2320af	GraPor-Pos.txt:106	-	-
+por-p107	GraPor-Pos.txt	107	e2a784592ee8d601e4154e29213199b4b235fecc884110b14f325d70bf7d09cc	GraPor-Pos.txt:107	-	-
+por-p108	GraPor-Pos.txt	108	7c9541353f162e9163e2a78ec8629f4c960137747b9b6f9be71323e106605c62	GraPor-Pos.txt:108	-	-
+por-p109	GraPor-Pos.txt	109	fd4944a76671e97d90fbec6411be30de17c6d9ec0b0b66b82d331096f1024dde	GraPor-Pos.txt:109	-	-
+por-p110	GraPor-Pos.txt	110	ee1a18ff8194ce81ff3d0c94967772a27907e6127b7bd817ac3d75da3299a114	GraPor-Pos.txt:110	-	-
+por-p111	GraPor-Pos.txt	111	6a5ee938a22c13001bc5bd6e84e882dff0ba0a5c9aec6da0cb7a21978e55aac5	GraPor-Pos.txt:111	-	-
+por-p112	GraPor-Pos.txt	112	b77c419a15e4aa499fb77bbb31a0848e812c641630a069a6895cf927ef83e7c8	GraPor-Pos.txt:112	-	-
+por-p113	GraPor-Pos.txt	113	d273ae7b0a4a704dfbdd190900167a27b9996b570e595d4cf5ca84567a6d52e4	GraPor-Pos.txt:113	-	-
+por-p114	GraPor-Pos.txt	114	ae68c4c174b0b396b2231bd4e2f8f8af81d9628164458b53212c8d5c60b6acd8	GraPor-Pos.txt:114	-	-
+por-p115	GraPor-Pos.txt	115	150364159e1308df12e26c1ff76fd9bb0de7d144578e30a32d93732705f9db7d	GraPor-Pos.txt:115	-	-
+por-p116	GraPor-Pos.txt	116	437c51fc858f98f7935503fef3cfff01976a0f7d9b6c96ea7d01f2399d4f2685	GraPor-Pos.txt:116	-	-
+por-p117	GraPor-Pos.txt	117	ebd1d39dc106e199c159cd48ad99675265a1749296835adbead7a6e79560db9b	GraPor-Pos.txt:117	-	-
+por-p118	GraPor-Pos.txt	118	46f29d77c092135da0075268e1f997ea92df0631d7080cf40e8ac4adc5404be1	GraPor-Pos.txt:118	-	-
+por-p119	GraPor-Pos.txt	119	b386a41248b602087fa6dba58617c447b70dc140d90d267e43bdb38de818af61	GraPor-Pos.txt:119	-	-
+por-p120	GraPor-Pos.txt	120	4dd60a973d058c6b0f3b1ccaf9938a49d6cac1843ece665a523fcfece5fc90a6	GraPor-Pos.txt:120	-	-
+por-p121	GraPor-Pos.txt	121	42b66e66c5aa7b67d9922143946133e5eaa994de042a4b1a654612930d615017	GraPor-Pos.txt:121	-	-
+por-p122	GraPor-Pos.txt	122	25620744638cd4e18104c6a2958b7971db21148fbf651a84954c730198c6eb7f	GraPor-Pos.txt:122	-	-
+por-p123	GraPor-Pos.txt	123	c0b7be67dd7307b96491387fccdf0e2ca99f7b9e85f6abde7025fc9096ea189e	GraPor-Pos.txt:123	-	-
+por-p124	GraPor-Pos.txt	124	33dddd8ccc287546261c6712ebcb1ef42e1bb41356a3fa089da340f9e375eb21	GraPor-Pos.txt:124	-	-
+por-p125	GraPor-Pos.txt	125	e744c2695f6e71a17dc2ef206dccb6f76bdbbaa3ef7d5d08d2178398c9b2f717	GraPor-Pos.txt:125	-	-
+por-p126	GraPor-Pos.txt	126	6cbcc66a4df459b4587a68ecd37005b4e35d784bd907550122e60f26f9d3346e	GraPor-Pos.txt:126	-	-
+por-p127	GraPor-Pos.txt	127	9f2b265d7fcb0f32cebaaf873716e07dcce4c0f5661ffa0c6c3a440e85d2b1ee	GraPor-Pos.txt:127	-	-
+por-p128	GraPor-Pos.txt	128	981be6ae71f0385dc30ee218c7d7685df132900384db9f033cc67adff7614fca	GraPor-Pos.txt:128	-	-
+por-p129	GraPor-Pos.txt	129	85f477366816f29a8c1663550273806b422ef05a5a9ee373a95a5a9b89771b6b	GraPor-Pos.txt:129	-	-
+por-p130	GraPor-Pos.txt	130	435554ccdc6db81c41ea61615ae48bbfe9475723e686099abb5e361cf4c44e83	GraPor-Pos.txt:130	-	-
+por-p131	GraPor-Pos.txt	131	db43ef2b7ae36ee33e0a5bb76c59bd0ae39ef30552b3f968a55ee3f7a1034e04	GraPor-Pos.txt:131	-	-
+por-p132	GraPor-Pos.txt	132	31011eaf88eee279ba45646903b490a6ac8c349087b0ea6ed02b4d7909eaae25	GraPor-Pos.txt:132	-	-
+por-p133	GraPor-Pos.txt	133	cfa3e5d16c58e78bbd1b8a30a4cdf3d20af9b567d87702b34c1f39c388773e2a	GraPor-Pos.txt:133	-	-
+por-p134	GraPor-Pos.txt	134	935049f59d9af98a7395d23d64293eb20535bfd4b1dabbfdc6c49d30e50d5da8	GraPor-Pos.txt:134	-	-
+por-p135	GraPor-Pos.txt	135	e5d2a566aca7dc8751f9283daa66cb8102e727f55ae2aa6cb09b1f4e0b79acbd	GraPor-Pos.txt:135	-	-
+por-p136	GraPor-Pos.txt	136	f20816f69e91dc3f29f95332556fedec369712f878e37f2c91829c6882674a12	GraPor-Pos.txt:136	-	-
+por-p137	GraPor-Pos.txt	137	507e2ed2e0398fe879eaf052fb7872fc6c4363725d1c0bb7b60b061f22a3e8de	GraPor-Pos.txt:137	-	-
+por-p138	GraPor-Pos.txt	138	9c11106be439333e66a9cbb8a3240d68ad0de4b4727a4b5a425f606d6d39249b	GraPor-Pos.txt:138	-	-
+por-p139	GraPor-Pos.txt	139	597d9ec855e02759616e83a2eb0604ea1c84a9a588cb85d5a5fa1dddb0f5ff78	GraPor-Pos.txt:139	-	-
+por-p140	GraPor-Pos.txt	140	e661fce548efe979ce995bc6d5420168484dce8225d6d2868d7b93d439509f47	GraPor-Pos.txt:140	-	-
+por-p141	GraPor-Pos.txt	141	6cba2dc1aa0b19e2e7ead0339cf621d08c4cd1149409f02230e4d229b61d9f65	GraPor-Pos.txt:141	-	-
+por-p142	GraPor-Pos.txt	142	f7693ccfda014e00351db9cc38ebfbfb9d19f290e3d10e14d024bae7d071c0e3	GraPor-Pos.txt:142	-	-
+por-p143	GraPor-Pos.txt	143	03b62de20d5aec2d9025f813128c00af7a2241bf3e22140aa6edf9da982ae571	GraPor-Pos.txt:143	-	-
+por-p144	GraPor-Pos.txt	144	bc1038ec9ce4510eaf3a76c641e7ac8b3d64c6a29dc2b2fe6e5576c11b4b4248	GraPor-Pos.txt:144	-	-
+por-p145	GraPor-Pos.txt	145	f6500223b16f486607f320adcdd38f4181adc96629517144ad0e12038ad94e30	GraPor-Pos.txt:145	-	-
+por-p146	GraPor-Pos.txt	146	93b488289c430c30f10a1415509fab29f6c5ba7d296175960df714319777030f	GraPor-Pos.txt:146	-	-
+por-p147	GraPor-Pos.txt	147	1d4efe9712496708f8f1509deeca0b3749071ad0417067773094735f4b222d35	GraPor-Pos.txt:147	-	-
+por-p148	GraPor-Pos.txt	148	e8635c7f9b13638c4b6b3e2fa044bc8241b234e5c763221b91b12b88139913a9	GraPor-Pos.txt:148	-	-
+por-p149	GraPor-Pos.txt	149	a10ab3e6f3ed7c23c5782ed97d6d3b2ff8e03c9079e69260dd10954c1143bbb1	GraPor-Pos.txt:149	-	-
+por-p150	GraPor-Pos.txt	150	e9ab24be56fd22e98a2fef966b4cf16c0604c507acf180597a9a06d886743827	GraPor-Pos.txt:150	-	-
+por-p151	GraPor-Pos.txt	151	577e0988c869b042f4be1f5410ef9b274a38141b4de9b2c7f22a97dcfaa3c500	GraPor-Pos.txt:151	-	-
+por-p152	GraPor-Pos.txt	152	cd23f0a9dfebe41e066a46471f62e5813c76f51dd2bf42d0fb142d267875fb16	GraPor-Pos.txt:152	-	-
+por-p153	GraPor-Pos.txt	153	9afdaf802aaaae3ad9dad4ddad3686ee6669d9d466bacf1619461e6914fb38c0	GraPor-Pos.txt:153	-	-
+por-p154	GraPor-Pos.txt	154	911dd78fe403382c848e40bb3707011fbea5828acc3a4bea64b0ac40c8524952	GraPor-Pos.txt:154	-	-
+por-p155	GraPor-Pos.txt	155	4d546a56a4d50a012acac1b218914eb31738a2454c3e25267ba8300c764f164a	GraPor-Pos.txt:155	-	-
+por-p156	GraPor-Pos.txt	156	9b511b8388f84d49a17f5caee12d4f4919f1102549c3e551e6159aec60495fe2	GraPor-Pos.txt:156	-	-
+por-p157	GraPor-Pos.txt	157	cd3df7cf058398bbd8f4ec9cbcd4cbaecee01c80eb412d55ae438fcf4fa9d9e5	GraPor-Pos.txt:157	-	-
+por-p158	GraPor-Pos.txt	158	c73719deed0e9f97a04ff5100488eb26177dccbadba0c198def343e7f4db8051	GraPor-Pos.txt:158	-	-
+por-p159	GraPor-Pos.txt	159	ac8e3554e25fcc229383d0e0d18a2c7cdffcf6f6d7ed89708f1f1360afc1ed32	GraPor-Pos.txt:159	-	-
+por-p160	GraPor-Pos.txt	160	da2639e831f1e8a9277ad21e9e111b5641b68b038afd620048494e0d2f8d69fa	GraPor-Pos.txt:160	-	-
+por-p161	GraPor-Pos.txt	161	40457b532f2a28b3d12b52fe6e379d693b3e386ec7495857b313f9a8850dc287	GraPor-Pos.txt:161	-	-
+por-p162	GraPor-Pos.txt	162	c7d83cac9811c7646f5286b05a1a512c99378a9dcae63009846e5f0b2adb5d17	GraPor-Pos.txt:162	-	-
+por-p163	GraPor-Pos.txt	163	39a68256d45ce823715fb8d6214b1bb690f17e2adaa933c3838fb3136027e0d7	GraPor-Pos.txt:163	-	-
+por-p164	GraPor-Pos.txt	164	d4855dfcb0d745a3d24956046d348465dbc5876f74dfe6503f1c5028b86f7de4	GraPor-Pos.txt:164	-	-
+por-p165	GraPor-Pos.txt	165	f3072f657e2d2d8da38f3facb830c2fb504e697241986d15d1d834c3285edd11	GraPor-Pos.txt:165	-	-
+por-p166	GraPor-Pos.txt	166	eaa61494199d707b21a31977276889e968b699e4373e2bb367ad00ff57a0f4b2	GraPor-Pos.txt:166	-	-
+por-p167	GraPor-Pos.txt	167	a1376d6c423db5865c6cbaf587b51ebc31e0e1363a0193890cdb2919741d81a4	GraPor-Pos.txt:167	-	-
+por-p168	GraPor-Pos.txt	168	e58c2ecbe20dea5cc250470ebe3c2a92f8d7732ea740daccb764e62b0bc03846	GraPor-Pos.txt:168	-	-
+por-p169	GraPor-Pos.txt	169	1c832060a7bb7c3622123195d4086260f6bda7fe44f3a2290a42defdd1b2666e	GraPor-Pos.txt:169	-	-
+por-p170	GraPor-Pos.txt	170	72b22cd6748d003a6cbac0ba6155ea62c1fe14d8498e4897a3227ceb7a5afd99	GraPor-Pos.txt:170	-	-
+por-p171	GraPor-Pos.txt	171	62e1fb6330ed1b6d9988d7624802a11df9682b89325d73ea10883c65a904bdc1	GraPor-Pos.txt:171	-	-
+por-p172	GraPor-Pos.txt	172	1f6c98be96ba57eef0eeb2059d5808f6adcea8553373fa823328d844cf58528a	GraPor-Pos.txt:172	-	-
+por-p173	GraPor-Pos.txt	173	8271320af2d86d5f80b9045c404e755dd7d909fe975e720969b135b22cf79258	GraPor-Pos.txt:173	-	-
+por-p174	GraPor-Pos.txt	174	58505779d4b01196abf42b4c4e6a0928212ec372c34f7b3fac525510b46ab6bd	GraPor-Pos.txt:174	-	-
+por-p175	GraPor-Pos.txt	175	8bc2d116ec2ecf3894b4a55f29f6c90c914b0abfdb3a687c2f271c5fe606c3b7	GraPor-Pos.txt:175	-	-
+por-p176	GraPor-Pos.txt	176	b389d2e219337b4655441553ae757c4810003a0de7a42c78ed2fe4bcf01f356d	GraPor-Pos.txt:176	-	-
+por-p177	GraPor-Pos.txt	177	1919e0cd635e55a4d170336c3968851aaf332f22ec1d92b4fe8eee6e58e390fd	GraPor-Pos.txt:177	-	-
+por-p178	GraPor-Pos.txt	178	f186c0fd8b42eac11447def0e5bb1c3eac1a245392ce27b7e4c40f9046a6f6d5	GraPor-Pos.txt:178	-	-
+por-p179	GraPor-Pos.txt	179	c7875af6d35f464f94c190a91c22cbbf95d760ce96a7f976c4feb7442cbaac7f	GraPor-Pos.txt:179	-	-
+por-p180	GraPor-Pos.txt	180	ad808bb3ae0ec3650a9461794b475698dfcb793b4ac5b77bdce90ee27984d879	GraPor-Pos.txt:180	-	-
+por-p181	GraPor-Pos.txt	181	b4c71ec9ee686c4f45e3ef94c932dc887907e0b975db1f21db29df108b422fda	GraPor-Pos.txt:181	-	-
+por-p182	GraPor-Pos.txt	182	33fe100d668198b8c2fcadbfdd4c7e05dae216b96e20aee6606dccc1bf576c59	GraPor-Pos.txt:182	-	-
+por-p183	GraPor-Pos.txt	183	0b6f502c1eba424bf2c33f3eb1fc37491048dd05525d4154f0cb73baf770e1b5	GraPor-Pos.txt:183	-	-
+por-p184	GraPor-Pos.txt	184	9f2ecca630b499e313066eeb0c335ad73d15c42f2f04c3cefe36cad7a185f5b2	GraPor-Pos.txt:184	-	-
+por-p185	GraPor-Pos.txt	185	e0e4b845af8608e1fa9400c1293f7ed74077e6062d2b1c031dcaa49e17376094	GraPor-Pos.txt:185	-	-
+por-p186	GraPor-Pos.txt	186	01d97eff9dde8fd7e8d42f0fc38aa5a67f882e5b2e420f3f4c97d6fb91df39bc	GraPor-Pos.txt:186	-	-
+por-p187	GraPor-Pos.txt	187	55218c76ab2521b8c3fecf74cf76a7c53de164c430b53ae357b0884ef1022c7f	GraPor-Pos.txt:187	-	-
+por-p188	GraPor-Pos.txt	188	9066f95c44ca9e0cd4be03aced931888ac2157a8147e626acd6b63359134a424	GraPor-Pos.txt:188	-	-
+por-p189	GraPor-Pos.txt	189	3b87f4501f9e685f5e60a46c23fbf2629a054cf0d40f057e2b5c23a158f02aad	GraPor-Pos.txt:189	-	-
+por-p190	GraPor-Pos.txt	190	7e5d0b281bb7bdf9b539955fef30f4d21aad3a7ecac81854b98b4d723a308491	GraPor-Pos.txt:190	-	-
+por-p191	GraPor-Pos.txt	191	cdaf3a3731f0ef544933dfa89443ab9b7b249b36cc08e5d043212aa63f6e8e08	GraPor-Pos.txt:191	-	-
+por-p192	GraPor-Pos.txt	192	b8ba81a88e659d27bd1a2ea7c879dda7e04c2555d4613257ed3c305811606d48	GraPor-Pos.txt:192	-	-
+por-p193	GraPor-Pos.txt	193	763395d0737b937e054aec7392454f3b988ae826ea9bc4e81769d7143433cced	GraPor-Pos.txt:193	-	-
+por-p194	GraPor-Pos.txt	194	4adcd53b2fda36b16499983ed9e0dea1ca22d559a1cd22af3a22e190f61208a1	GraPor-Pos.txt:194	-	-
+por-p195	GraPor-Pos.txt	195	7c8785dc7998f5f98e79a9bd77c781e11ad0507287859f96a37b0315440c88c7	GraPor-Pos.txt:195	-	-
+por-p196	GraPor-Pos.txt	196	5382e9c50f39a9131ae4c1cdba0809e1325c0b146c304e15f1e98c69a9c8d1ca	GraPor-Pos.txt:196	-	-
+por-p197	GraPor-Pos.txt	197	4ecebd56bb7d2f29ad17084f129a5bbd1dfb227d1c9a6b180e8fd6a0bfff5cef	GraPor-Pos.txt:197	-	-
+por-p198	GraPor-Pos.txt	198	2f23c9c4ac3814ec7e3787cf05616751bff0b4d01f30bd00dfaf82985a4b6e09	GraPor-Pos.txt:198	-	-
+por-p199	GraPor-Pos.txt	199	99b6c3f0484a86c16a1b4fe73ab6e8859e2ec69eb076d1c9b97eb5c64b04e66a	GraPor-Pos.txt:199	-	-
+por-p200	GraPor-Pos.txt	200	fb8fc89f18d6e57bb8bbffa912d4540288033a45c39705031449eabc15e07be6	GraPor-Pos.txt:200	-	-
+por-p201	GraPor-Pos.txt	201	fb02b9be65095c5004b95c730ad9209b294df93305988447b9020e65617e48dc	GraPor-Pos.txt:201	-	-
+por-p202	GraPor-Pos.txt	202	de8319c5d51ce1ccc75e1818eb4fafbea309ecf366aaf1587de2a27efe257e7c	GraPor-Pos.txt:202	-	-
+por-p203	GraPor-Pos.txt	203	24296dcd516c2c4ee1bd86b7bf79725dbac1f3e06d7173b342b587f8c3add5b9	GraPor-Pos.txt:203	-	-
+por-p204	GraPor-Pos.txt	204	1c1df46a8de45d84ba63faecc01692141253c3e46c99d046236a9a073bc9ad73	GraPor-Pos.txt:204	-	-
+por-p205	GraPor-Pos.txt	205	1cf7249279aebd9ac0655e030c98004ac22e62c31114181ad25760fbae1f5385	GraPor-Pos.txt:205	-	-
+por-p206	GraPor-Pos.txt	206	5f333a7a7811574722d49480ccefa73a9a474020da1f030698a553545fd78c54	GraPor-Pos.txt:206	-	-
+por-p207	GraPor-Pos.txt	207	c14c9e0a59d1763d3d6578919137a428bb778bbf1ed8c9c06781d074433be44c	GraPor-Pos.txt:207	-	-
+por-p208	GraPor-Pos.txt	208	81aeda00e612bf1894feb0261adae0a71d4b69449a4379adf51dda4fee5f9ffc	GraPor-Pos.txt:208	-	-
+por-p209	GraPor-Pos.txt	209	9171203a5887cbe3f7b886c448292b2009c724489d19669c1935917d21c305aa	GraPor-Pos.txt:209	-	-
+por-p210	GraPor-Pos.txt	210	1f63fad48d45969b9428fe74a1442e77cd0b0173f403d48231bbba8b7b7da288	GraPor-Pos.txt:210	-	-
+por-p211	GraPor-Pos.txt	211	9e0195dc52c04e41946a6b11b572f601e0e80270bb6ef901d67764c5649bbcc0	GraPor-Pos.txt:211	-	-
+por-p212	GraPor-Pos.txt	212	23841318872a44b572f8ec88e6ee24bfa32d3cc3abc236ab5f83fe3a92d518b8	GraPor-Pos.txt:212	-	-
+por-p213	GraPor-Pos.txt	213	07d09f76812ebf666017cace7c57c611b93df1b79ecb1f6e4c7de539ad8d5cbd	GraPor-Pos.txt:213	-	-
+por-p214	GraPor-Pos.txt	214	643b4758788d5ef438d54d93d1ca96323a0703f2f81120bbfc479daba9dd22e8	GraPor-Pos.txt:214	-	-
+por-p215	GraPor-Pos.txt	215	e038d7fa929057d314744a4f546acd2553b1fe3deb7efd3b917458994b3a9881	GraPor-Pos.txt:215	-	-
+por-p216	GraPor-Pos.txt	216	a7d8f3a5469f297b2d9075c76b93e2c2f231638fe60994d6cab5cdc1c398a80f	GraPor-Pos.txt:216	-	-
+por-p217	GraPor-Pos.txt	217	83ef08aa113161b2352d9ecd0b249ba30ef5ef069e25e05fe0c8f25da95da088	GraPor-Pos.txt:217	-	-
+por-p218	GraPor-Pos.txt	218	63620af99cf921b1b032870ec91438e615358d2503d418ef09ad377419af824f	GraPor-Pos.txt:218	-	-
+por-p219	GraPor-Pos.txt	219	21ce56f02007b044c5361425408ffa9656fdb036ed33e735e0d90ea8c4d3aa9b	GraPor-Pos.txt:219	-	-
+por-p220	GraPor-Pos.txt	220	03181df0514daf4759537b24b7378de6aae9a988d8508b39c2fa55139651bfc5	GraPor-Pos.txt:220	-	-
+por-n001	GraPor-Neg.txt	1	510c729b3a178f1d9a3ee2bd9299a7b555e9216a228d9d051ccd0776e3d98125	constructed	por-p005	verb agreement
+por-n002	GraPor-Neg.txt	2	133719e254052803c8bf1c803f4978efe5d1a4945ba372820166d2dceff8de95	constructed	por-p006	predicative adjective agreement
+por-n003	GraPor-Neg.txt	3	005145b84f56278212a97b6150ec9a3ef97abf2d0f944f8f614d67ab309a5d0b	constructed	por-p103	verb agreement
+por-n004	GraPor-Neg.txt	4	6d669601b60db27c9c121cd75add4ed204c7823bf70629b7d5963640d628dcb1	constructed	por-p105	predicative adjective agreement
+por-n005	GraPor-Neg.txt	5	d8fc9673de65eaacd10920784d8b84a04bff99b3c99508d0ea20bcc287b406ba	constructed	por-p107	predicative adjective agreement
+por-n006	GraPor-Neg.txt	6	090494b620ef76bdf82a207cc8d0a8e2ad8ae64bf2a8d0767759ec18aeb1e88b	constructed	por-p108	predicative adjective agreement
+por-n007	GraPor-Neg.txt	7	b6f4c266beb6cc9152a87242a93ea315c9a4d30729a0b2c09e5dda7bc6a9e5ab	constructed	por-p114	predicative adjective agreement
+por-n008	GraPor-Neg.txt	8	579beee5afa028ef9c6288baa750b67f9a1ff9575c4c4ac9b3be7207b041dddc	constructed	por-p115	predicative adjective agreement
+por-n009	GraPor-Neg.txt	9	6730b32aba28d4417a55d58e9c60d25632b1f82ae202d957dc40245cfe4713ef	constructed	por-p120	verb agreement
+por-n010	GraPor-Neg.txt	10	7d941a4185d692eeec42e6a796667ad4a4c9a9f9d2cf165534a6f1dbdc0e93a5	constructed	por-p157	verb agreement
+por-n011	GraPor-Neg.txt	11	f378bfde57c68620e255cca5141b97cf64d3351bd987fee2db5c5ea85da9f083	constructed	por-p172	verb agreement
+por-n012	GraPor-Neg.txt	12	032c18ea8eb70583ec605e135f7b11f762f14c52102e441755c8a4b506ae1c11	constructed	por-p200	predicative adjective agreement
+yrl-p001	GraYrl-Pos.txt	1	b0e518250bb60aa9f0911689e1c7c43ae93e66dec4501c2256a887abe8059a47	GraYrl-Pos.txt:1	-	-
+yrl-p002	GraYrl-Pos.txt	2	f523cbd206112d899a34cf3e134351de1e5a9a9a1cafc97a7d9c5b8e519a6c6a	GraYrl-Pos.txt:2	-	-
+yrl-p003	GraYrl-Pos.txt	3	cdaa19542666ce2a5934a23d8bfd6dac6c3efa33071463b7b496db3e039a09a3	GraYrl-Pos.txt:3	-	-
+yrl-p004	GraYrl-Pos.txt	4	90f6f59418690e3eb07505d869e62426f18e8065b650e2b15463e7f796343d93	GraYrl-Pos.txt:4	-	-
+yrl-p006	GraYrl-Pos.txt	5	03cdf2aec815cb3d39f04d541e8fb00660d1f1118ffacbc4b2a573969ae60733	GraYrl-Pos.txt:6	-	-
+yrl-p007	GraYrl-Pos.txt	6	63b447196e28cf80ef689b873eefa8dfe73975d966e89a47501389c7f5b84869	GraYrl-Pos.txt:7	-	-
+yrl-p008	GraYrl-Pos.txt	7	399194e2406d526ef61e79848fbbc94f8622dc937fa6a4fd10d183fbf611aeef	GraYrl-Pos.txt:8	-	-
+yrl-p009	GraYrl-Pos.txt	8	eb348b1f63d21ba462587a96a633d4a138e33a03d4672cb41cf20b589a85b7c5	GraYrl-Pos.txt:9	-	-
+yrl-p010	GraYrl-Pos.txt	9	df4cf2bfd271bb940a1ee8fb942e93cac664483d563f19ce4412d424e5240418	GraYrl-Pos.txt:10	-	-
+yrl-p011	GraYrl-Pos.txt	10	31ba1e863d513487865e7cdc34de0891b4853b9fb1d662d68f6afd8d0eef8cc3	GraYrl-Pos.txt:11	-	-
+yrl-p012	GraYrl-Pos.txt	11	00a879ecedf89c95d61ce2037fd9da0e79c804060cdde1e9d8ca84ab24c1d220	GraYrl-Pos.txt:12	-	-
+yrl-p013	GraYrl-Pos.txt	12	71267615f06ad220c8580d61036548a15c672b7920a4b6b5da70e72dc77c790c	GraYrl-Pos.txt:13	-	-
+yrl-p014	GraYrl-Pos.txt	13	48923d7b34d999d9a458eaf2d42b912d03e33f3cbb7bfc42d37213b54540a55f	GraYrl-Pos.txt:14	-	-
+yrl-p015	GraYrl-Pos.txt	14	bee5e3af02a79a30d1abcf6815fd7e565a99f8e9153b82c045b27319119885db	GraYrl-Pos.txt:15	-	-
+yrl-p016	GraYrl-Pos.txt	15	fa18f0df2a2d85353a1bd91c148727650667560a98704ac19138084ca90fd5ca	GraYrl-Pos.txt:16	-	-
+yrl-p017	GraYrl-Pos.txt	16	fed42411cccddc371c55bf176521c7150b9c63f6e7e8214eab47ceb63560d093	GraYrl-Pos.txt:17	-	-
+yrl-p018	GraYrl-Pos.txt	17	a159a3cc6d690892154da782d3c93570e578deca9ccba29580c674faa4b947f8	GraYrl-Pos.txt:18	-	-
+yrl-p019	GraYrl-Pos.txt	18	794b8b1d6a40a9effe99566f72f37723aec45d3c0fbe7042daeef1f516e12f3a	GraYrl-Pos.txt:19	-	-
+yrl-p020	GraYrl-Pos.txt	19	29445b1c170f09469e0544d139b57a30e40bdd6b645f2219c86d8896f40443a1	GraYrl-Pos.txt:20	-	-
+yrl-p021	GraYrl-Pos.txt	20	619674acd29de2638b8606b0da551ce89e451aabd808db777c661ba752b9e0c0	GraYrl-Pos.txt:21	-	-
+yrl-p022	GraYrl-Pos.txt	21	89a1fc73b7c338238751df5dad2a9af4e305e70a4341cc9f10fffef522eba1b5	GraYrl-Pos.txt:22	-	-
+yrl-p023	GraYrl-Pos.txt	22	51c3f398a906b8191466f05efa8df3fa11663f86600b3b7e30cf78a8519f2515	GraYrl-Pos.txt:23	-	-
+yrl-p024	GraYrl-Pos.txt	23	0e1008badc3265b11ac27e3bc0c26a58cccc0440389d213f8bfc9a9318da5632	GraYrl-Pos.txt:24	-	-
+yrl-p025	GraYrl-Pos.txt	24	51362310d524ab5d4f8385720bf427ad1e8895be4fdd1eabfd7d2ce3d01c165a	GraYrl-Pos.txt:25	-	-
+yrl-p026	GraYrl-Pos.txt	25	f09f5256e5067c55b8b0cf29b9c77a28af5eb05ea45b8a842979504293132057	GraYrl-Pos.txt:26	-	-
+yrl-p027	GraYrl-Pos.txt	26	85660bd774601076af719ce2e784bcba419d7ff3f0e9f774f4cdecf90b5f51f6	GraYrl-Pos.txt:27	-	-
+yrl-p028	GraYrl-Pos.txt	27	974cf46ec736dabdb975299a95eefd9b94036d50083bc3ddcf33fdfc3244156f	GraYrl-Pos.txt:28	-	-
+yrl-p029	GraYrl-Pos.txt	28	1c835b3b2d8ef25c3d9b0de84d50f86ea1e1c16be822ba3c5ee90d03af95c993	GraYrl-Pos.txt:29	-	-
+yrl-p030	GraYrl-Pos.txt	29	407a37e836696dc81fd135ee62e9c8e058144b143cfea29e684b7e2b4b588fd5	GraYrl-Pos.txt:30	-	-
+yrl-p031	GraYrl-Pos.txt	30	42827f92cef6b84222b212826084ddace0774489d9ebdbec31c91e0b44d6a15c	GraYrl-Pos.txt:31	-	-
+yrl-p032	GraYrl-Pos.txt	31	99d103ab56352f0c08e477f48b5b8a1a6e50292786183166f23670a391cf03ac	GraYrl-Pos.txt:32	-	-
+yrl-p033	GraYrl-Pos.txt	32	9a603dbf02a15aec7a641a0d5a4ac2f16af4f50838bb13cea6dba3c63f49c144	GraYrl-Pos.txt:33	-	-
+yrl-p034	GraYrl-Pos.txt	33	91cbd4df0a92a45bf70a86e11da176ee717defc0e7614a6f473a3b57809825b8	GraYrl-Pos.txt:34	-	-
+yrl-p035	GraYrl-Pos.txt	34	4164f73e62de0e73bf28df986618b2bc29b952e62f5579347c0c37129b4d2c4c	GraYrl-Pos.txt:35	-	-
+yrl-p036	GraYrl-Pos.txt	35	711cc1160ae8e32066b5bf9ef60b87381bbc21aee72f3618751d7845676661f9	GraYrl-Pos.txt:36	-	-
+yrl-p037	GraYrl-Pos.txt	36	991c402a849a77feecdadbf27d30eab05fdbd9fbf9e9888886bf3e774d8d24a5	GraYrl-Pos.txt:37	-	-
+yrl-p038	GraYrl-Pos.txt	37	438645843c5c811ce34a55870507666f64e2c9127b3f8d885707721518b7dacf	GraYrl-Pos.txt:38	-	-
+yrl-p039	GraYrl-Pos.txt	38	5929f33deaaa0739d635016bffa6f85e61d5b5531b5df2fbf484e6051fdbef79	GraYrl-Pos.txt:39	-	-
+yrl-p040	GraYrl-Pos.txt	39	7805a1b6ff09af208894c6d83612411ac3b3c76bbd0d485052effafe1c6a8a31	GraYrl-Pos.txt:40	-	-
+yrl-p041	GraYrl-Pos.txt	40	cac7045ea93cb4905a8813a0e9ba798c4530643f44234fda389b3b9bf423d9c2	GraYrl-Pos.txt:41	-	-
+yrl-p042	GraYrl-Pos.txt	41	6f7af6ce3422c8b82fb6c06123f2e4cf4b3c79add1b76f547ff40938f145db4b	GraYrl-Pos.txt:42	-	-
+yrl-p043	GraYrl-Pos.txt	42	e2d07ceeb3d1fb555ab2aa49374a081ed4ca7b6dc864567e88a47625bec16bdf	GraYrl-Pos.txt:43	-	-
+yrl-p044	GraYrl-Pos.txt	43	d64f9c95cf977207b0169e5e4f3728f6a9b88dca34a2d16cffd0c51be95ea687	GraYrl-Pos.txt:44	-	-
+yrl-p045	GraYrl-Pos.txt	44	eed4941aa47cd9cffa62b0bf7ff238ecaad36580cc0cc800cced641684148ca2	GraYrl-Pos.txt:45	-	-
+yrl-p046	GraYrl-Pos.txt	45	df1db69b99039f97386aa5ce3848e712520ec40c28ad68784c97189f5d7af5e6	GraYrl-Pos.txt:46	-	-
+yrl-p047	GraYrl-Pos.txt	46	e81566ffb461b1a9b454e73305fe4419b1783a9145e4164c9811c6fbc3b1c339	GraYrl-Pos.txt:47	-	-
+yrl-p048	GraYrl-Pos.txt	47	7feb900647fba77882cdea000003339ef787975de41f3374fe368b07e5352ef8	GraYrl-Pos.txt:48	-	-
+yrl-p049	GraYrl-Pos.txt	48	7b025ac9037563f1000d9895f8f2553c5566e2a16bbd6dfc37727460b3832d8b	GraYrl-Pos.txt:49	-	-
+yrl-p050	GraYrl-Pos.txt	49	54957d6cbf2b8af5313fcc70d8cc076cfff4274bbc9f0fb93fbcb3056f1cd733	GraYrl-Pos.txt:50	-	-
+yrl-p051	GraYrl-Pos.txt	50	db0b1c7f7aa1e08472cdf773217ad4ad1547e196bcc2829c688e4e9a8fc7c20d	GraYrl-Pos.txt:51	-	-
+yrl-p052	GraYrl-Pos.txt	51	aa5ef302ebac8c7b151dcb90bfb5e8030ced05f9b4e0579348056a6a299037af	GraYrl-Pos.txt:52	-	-
+yrl-p053	GraYrl-Pos.txt	52	af68080994df8377a20a6d48370dc24dd05de6e6605c35bb36be63e30080d06c	GraYrl-Pos.txt:53	-	-
+yrl-p054	GraYrl-Pos.txt	53	f237906db7064e152d76bf8ffeb092716055ee1970381e970b1daeb80fcf1dff	GraYrl-Pos.txt:54	-	-
+yrl-p055	GraYrl-Pos.txt	54	0eea283bc46a6f7270ceb37c3f3d6f2ec4accf4e863ce355583d8d25daf12ce8	GraYrl-Pos.txt:55	-	-
+yrl-p056	GraYrl-Pos.txt	55	552851bafcf36e54e83e8877d48907a421e9a53767098ebccfff872db0a4032a	GraYrl-Pos.txt:56	-	-
+yrl-p057	GraYrl-Pos.txt	56	bcf5a76e63190a3a6d567ea39aa8a8315c80cef920848044a9256eebde1b6a47	GraYrl-Pos.txt:57	-	-
+yrl-p058	GraYrl-Pos.txt	57	ad20f38a3306f77f80c580e0816d0ef48dc5ca427840ee0867f086560bfcfce2	GraYrl-Pos.txt:58	-	-
+yrl-p059	GraYrl-Pos.txt	58	b298c63dc3585c0f33212808b99858369a17fbf961358d88509ed8989d37e20a	GraYrl-Pos.txt:59	-	-
+yrl-p060	GraYrl-Pos.txt	59	2f259edfcb4a0681b39212393a74c5f15e37942d05294af4210fd74db24101b1	GraYrl-Pos.txt:60	-	-
+yrl-p061	GraYrl-Pos.txt	60	fb37840fb04e10de80fcff6f882fcfcc4f711f9ade7531290aaf3f4127577361	GraYrl-Pos.txt:61	-	-
+yrl-p062	GraYrl-Pos.txt	61	a72bf9d77e9e0a7ed407033a2716adf3b67529e615be55de3883756c4a198965	GraYrl-Pos.txt:62	-	-
+yrl-p063	GraYrl-Pos.txt	62	d46bf8cdd80f206033bcde49c489b15c5ca85515d24ac850dd92a78bd85e8565	GraYrl-Pos.txt:63	-	-
+yrl-p064	GraYrl-Pos.txt	63	ac413ad880b77fdcdadae4191cd1f1040930009a09461cb36d672375c527b5be	GraYrl-Pos.txt:64	-	-
+yrl-p065	GraYrl-Pos.txt	64	692c5538a4f8a8b9f2b78a095638a9b501f780b9576207d366213c98d2248cf1	GraYrl-Pos.txt:65	-	-
+yrl-p066	GraYrl-Pos.txt	65	879409be241d274ba1d0cf900d4beae1f74c43e1161b82e97dc824fd8d313b9e	GraYrl-Pos.txt:66	-	-
+yrl-p067	GraYrl-Pos.txt	66	ead7da84b9452e047549b818da55ade1476f40f9c538b06eb1f4a4e1a2bf05fa	GraYrl-Pos.txt:67	-	-
+yrl-p068	GraYrl-Pos.txt	67	b168a52f26896d6ff1673e16b6a23c9c23e3f46655b6b0075acc7cd4753aed3f	GraYrl-Pos.txt:68	-	-
+yrl-p069	GraYrl-Pos.txt	68	003540871132e573313264447285c81f1ed4fe72b2d69e64a1678b84e9448007	GraYrl-Pos.txt:69	-	-
+yrl-p070	GraYrl-Pos.txt	69	84cdc5f10ccf0ec22277103da87ee35da1452a7a7be9df3a298c6202dae211f8	GraYrl-Pos.txt:70	-	-
+yrl-p071	GraYrl-Pos.txt	70	f854b3d9936384ec52532a8eb45a46fbce8dad736ed4a84c8fd92b3fc2f726b3	GraYrl-Pos.txt:71	-	-
+yrl-p072	GraYrl-Pos.txt	71	d01f4a1fd5599602b5b155d83f3f5a392538267e35c6141a77acc52c9baa971d	GraYrl-Pos.txt:72	-	-
+yrl-p073	GraYrl-Pos.txt	72	405489f7f0f6e5e301af819f38bae1614b95c878020252291c197d90d9057371	GraYrl-Pos.txt:73	-	-
+yrl-p074	GraYrl-Pos.txt	73	389b555edc57049766566a08a8cbf3b8d1c440e3c098500d1ffd684eb0904b35	GraYrl-Pos.txt:74	-	-
+yrl-p075	GraYrl-Pos.txt	74	2f83a36422fe069d0f8dcd00b10a2a472beb8a9799cb6a80bfdb308516bba1d6	GraYrl-Pos.txt:75	-	-
+yrl-p076	GraYrl-Pos.txt	75	02424d505a2960d2aa4d610aa327b3ad15327cef02d354ab3ffeb2f9670b8eee	GraYrl-Pos.txt:76	-	-
+yrl-p077	GraYrl-Pos.txt	76	e7f686f70260b05334ffd8179f39d9067bddfe5fd5822a24f1499d06c1842727	GraYrl-Pos.txt:77	-	-
+yrl-p078	GraYrl-Pos.txt	77	e5c19720459be7ec2ffda969b880be22108067e38dd1010d9ae7cd71b43c105d	GraYrl-Pos.txt:78	-	-
+yrl-p079	GraYrl-Pos.txt	78	59c8d7d6d7a812aed2468c2d7bd9242865423438af14825bc065ac8cb901106d	GraYrl-Pos.txt:79	-	-
+yrl-p080	GraYrl-Pos.txt	79	a952e50edc369c4139bf8e3857c60ec0d90455519242cc9b7ba486a8259c88ee	GraYrl-Pos.txt:80	-	-
+yrl-p081	GraYrl-Pos.txt	80	d14a7d1cae1aa247b4c436eed1376868c934199ad6321f246e8ad11a2ce0b93f	GraYrl-Pos.txt:81	-	-
+yrl-p082	GraYrl-Pos.txt	81	0709ee114dc19cd7663e2becc48e2a7d485ce009387360e2cf1c9741f12d6096	GraYrl-Pos.txt:82	-	-
+yrl-p083	GraYrl-Pos.txt	82	59a93686cbafc60a541e02eef4ea5b6f98d0454fb05cee2ed3bea8ad8833f2b0	GraYrl-Pos.txt:83	-	-
+yrl-p084	GraYrl-Pos.txt	83	b06f65e947b8c21d820983ffc74befaea0b57481bef991c0a03d5c8790b5feff	GraYrl-Pos.txt:84	-	-
+yrl-p085	GraYrl-Pos.txt	84	03293fc6cb1f74e3c4238353a1df94ab24af97e8554a00021f944fab26e97f10	GraYrl-Pos.txt:85	-	-
+yrl-p086	GraYrl-Pos.txt	85	a8ad6cde9f734a376c4405d54d25ab3ca105f34d57cb449e5e92b852133faf2c	GraYrl-Pos.txt:86	-	-
+yrl-p087	GraYrl-Pos.txt	86	dce0a00009dc5bf436aa8870e0e3a93bf6b22e973f4c834ad422c0466fa1065c	GraYrl-Pos.txt:87	-	-
+yrl-p088	GraYrl-Pos.txt	87	269694d353996e40a18839f8851b05e2525baf7160ef0da3f93da6a134d29869	GraYrl-Pos.txt:88	-	-
+yrl-p089	GraYrl-Pos.txt	88	a53fc5a2fb207d6abb6a2502a8375d25217568202014ef4782e4c7d767498177	GraYrl-Pos.txt:89	-	-
+yrl-p090	GraYrl-Pos.txt	89	0caffa04fab10bb70158f7e3e469a770189e8ca16be25a57a64b4c3de882314a	GraYrl-Pos.txt:90	-	-
+yrl-p091	GraYrl-Pos.txt	90	83cde8758b7a66b8f67d2be4c1b9e38f34e79530b5adc3aa0613a544bdfdd3ae	GraYrl-Pos.txt:91	-	-
+yrl-p092	GraYrl-Pos.txt	91	dffd05aec7c6d02186816cecc692488456bb88b878c4c53d4f51a239317617cd	GraYrl-Pos.txt:92	-	-
+yrl-p093	GraYrl-Pos.txt	92	ff99320b1c05b9cde47f75350bf5788e363910737350735dfacd6cad2cce3a31	GraYrl-Pos.txt:93	-	-
+yrl-p094	GraYrl-Pos.txt	93	84d6d019c2ef5dcc64c05fc42ae90396e84dd28b51ac575b8706871e4a8f49f4	GraYrl-Pos.txt:94	-	-
+yrl-p095	GraYrl-Pos.txt	94	5cf306fe30cdafba5dc5c39a57dbfeb91692b3a1b6ac6fc6d4705a1cadaaeed9	GraYrl-Pos.txt:95	-	-
+yrl-p096	GraYrl-Pos.txt	95	0b98929ebcab77c907105374e9e6ba434508a66806aecd0c29575663943ddec4	GraYrl-Pos.txt:96	-	-
+yrl-p097	GraYrl-Pos.txt	96	14c88e82da622fbf2d6078d6babe1b4dade1993348f1866a79650701e42750d8	GraYrl-Pos.txt:97	-	-
+yrl-p098	GraYrl-Pos.txt	97	ba27939cbccff1ba45941202c7ccf9aa427a67dbedf7469f07473edd4b59a65d	GraYrl-Pos.txt:98	-	-
+yrl-p099	GraYrl-Pos.txt	98	8fc068b8c42063fa6cd691ac19c6e04d2186e6dc83c71afec05ff1b7d2b1268c	GraYrl-Pos.txt:99	-	-
+yrl-p100	GraYrl-Pos.txt	99	d190f887066681380e491954dc5bf5e7ab611b35be9a4bd307afccdcfaeda74f	GraYrl-Pos.txt:100	-	-
+yrl-p101	GraYrl-Pos.txt	100	f202010720408dea713cf1f618426243752139fa925fad9d8666bb64a9ceff8e	GraYrl-Pos.txt:101	-	-
+yrl-p102	GraYrl-Pos.txt	101	709fccf97eda4dd452b746bcbdfaf210ccb2da104ed87c6dcccee4777896ef5d	GraYrl-Pos.txt:102	-	-
+yrl-p103	GraYrl-Pos.txt	102	93ef4027740bc6bd9c6734338797fa925c6eeb65430810f833c7bd634495ea8a	GraYrl-Pos.txt:103	-	-
+yrl-p104	GraYrl-Pos.txt	103	7d222d9ce03270f0244a80115e508f442f460c02e0f04402966a2b5a9bd42f2a	GraYrl-Pos.txt:104	-	-
+yrl-p105	GraYrl-Pos.txt	104	887725b844a8993d1141713b82cb6185cfe6ad491a7067a6931d50c6a360c9e2	GraYrl-Pos.txt:105	-	-
+yrl-p106	GraYrl-Pos.txt	105	d95860e968b9ef1aaef6f4527cb18aa565d09ca4f9bd4f56918d2da1fbedb3dd	GraYrl-Pos.txt:106	-	-
+yrl-p107	GraYrl-Pos.txt	106	f774400403207423e08c6683b83886dacac49cef2883f5c6a15cee6c54eee2bf	GraYrl-Pos.txt:107	-	-
+yrl-p108	GraYrl-Pos.txt	107	949027c2a9a879c61e7d934b847fdeb6130aeea8a194e3c54abc39bddbba1484	GraYrl-Pos.txt:108	-	-
+yrl-p109	GraYrl-Pos.txt	108	98aca48227d3682c7bcbedd4a9885523dc88026c1543618e3535bfb7fab3a923	GraYrl-Pos.txt:109	-	-
+yrl-p110	GraYrl-Pos.txt	109	43f96a2bd0b0a40fa2e0ff8f942777a1b8eecd3b9d4ec0cdccbb18a05b27d252	GraYrl-Pos.txt:110	-	-
+yrl-p111	GraYrl-Pos.txt	110	a07417e76f9cecb77f26b7dba5811edf4d2414b1c3ec63dbba9cf2c48d5e0b4c	GraYrl-Pos.txt:111	-	-
+yrl-p112	GraYrl-Pos.txt	111	991f8a76d317176834280e62a681beaaaba41b5544defc74e4e661a668f0bfcf	GraYrl-Pos.txt:112	-	-
+yrl-p113	GraYrl-Pos.txt	112	adceb98184f0feec2d87d62fedf809a8f004ec5cdab939c98d011de96bdb5c63	GraYrl-Pos.txt:113	-	-
+yrl-p114	GraYrl-Pos.txt	113	c225e7eaa985beca41a1ea129f88a50c8ede9973505968ded6b939698d6269d7	GraYrl-Pos.txt:114	-	-
+yrl-p115	GraYrl-Pos.txt	114	9f66d9bfa18e5a887683ee93e45ecb5adf2953f6d45bd0f4216d293cf4835952	GraYrl-Pos.txt:115	-	-
+yrl-p116	GraYrl-Pos.txt	115	c1963012f9508268ab950671a426e4d1f22120d71e815b765a970bf2e2f4159b	GraYrl-Pos.txt:116	-	-
+yrl-p117	GraYrl-Pos.txt	116	d956be42c33e93da3a94b073284e57eb10065100226423b32974b7552777fb03	GraYrl-Pos.txt:117	-	-
+yrl-p118	GraYrl-Pos.txt	117	85e4d80bbe2745830db1e2887fbab2689230a348eee29816acd213056c05dd91	GraYrl-Pos.txt:118	-	-
+yrl-p120	GraYrl-Pos.txt	118	f7a6ec20e4a43a6bf1395b46c54147c9d6c6e3ee84b3cabdb99ebb68ad5abd14	GraYrl-Pos.txt:120	-	-
+yrl-p121	GraYrl-Pos.txt	119	f1cb89b739267ab4a470092953bd6372a47a451ed2b827c9a4e7ef91d791b5a4	GraYrl-Pos.txt:121	-	-
+yrl-p122	GraYrl-Pos.txt	120	e2056e85ad2332c6d04c52d8780649ae21196c4748d22935ec440c34216317a0	GraYrl-Pos.txt:122	-	-
+yrl-p123	GraYrl-Pos.txt	121	9a9a2bbfc6d4e5e506cf68175883d82b087eb35bf0c5721e343aaf2636000b4e	GraYrl-Pos.txt:123	-	-
+yrl-p124	GraYrl-Pos.txt	122	be4e44de0252560a1065a7d40e7325483cf6122312afd3f0abdc9e0e17f81cea	GraYrl-Pos.txt:124	-	-
+yrl-p125	GraYrl-Pos.txt	123	e4922675acbeefb96aea1dbb1358d5bf84f4c9b8c104782d8a34860d721ff734	GraYrl-Pos.txt:125	-	-
+yrl-p126	GraYrl-Pos.txt	124	e24c27946f8fc2f508b828d969e0ab6cc8fc7aadbb4c0ac42ddb28c4269d3979	GraYrl-Pos.txt:126	-	-
+yrl-p127	GraYrl-Pos.txt	125	a3af3238b67e476da121e29356ce122b41b50075e0304f443798ed9a25c24fb4	GraYrl-Pos.txt:127	-	-
+yrl-p128	GraYrl-Pos.txt	126	66a4a06f60daab1f01b91774566001f721444c7b677d42c97b3bbaf93d98d3bd	GraYrl-Pos.txt:128	-	-
+yrl-p129	GraYrl-Pos.txt	127	a4457fd2cfc2a1eb543bd1029ba1bfb0fb840fc09a29d6cfdffc8dce005fe65e	GraYrl-Pos.txt:129	-	-
+yrl-p130	GraYrl-Pos.txt	128	a591667c663dbce0132f83cd0d5897599f3ac63756c011b5885b3429e8b687a0	GraYrl-Pos.txt:130	-	-
+yrl-p131	GraYrl-Pos.txt	129	2422824b15544c0cdbe2bcb471bd7c034d611b16565db30059eba514e13f2bc7	GraYrl-Pos.txt:131	-	-
+yrl-p132	GraYrl-Pos.txt	130	af2409b57fa405b9e8cac36b6236e662c5046ed6bbe71ea15ca4c9ea05819bb5	GraYrl-Pos.txt:132	-	-
+yrl-p133	GraYrl-Pos.txt	131	b5ee1283f9ee4f86aab88e6e6ea89b2dbffc86df8aa921d0ddb38c01283688db	GraYrl-Pos.txt:133	-	-
+yrl-n001	GraYrl-Neg.txt	1	3df3b004fced8f5da4b47f7f99f2ba661331c7611d33d1675eaa52b7f16b1496	GraYrl-Neg.txt:1	yrl-p063	incomplete predication
+yrl-n002	GraYrl-Neg.txt	2	510a8ce2321e8af284f85f2922cba0a20d009b90b3f111309bac5f2fe864419c	GraYrl-Neg.txt:2	yrl-p007	pronoun selection
+yrl-n003	GraYrl-Neg.txt	3	5f6c60c1395051488d760eb654cbe7c053b2f6d8d2a50ef6f54d70d48741650f	GraYrl-Neg.txt:3	yrl-p056	dependent vs independent form
+yrl-n004	GraYrl-Neg.txt	4	b71edd038f1a6a3c3bc7feb8e3da81fadf68e16a12c4bd658862da8daa317446	GraYrl-Neg.txt:4	yrl-p012	dependent vs independent form
+yrl-n005	GraYrl-Neg.txt	5	1c2b682381d9da319addd32de7b511631e52188cf8f1eddad6a2c6e3a08086cb	GraYrl-Neg.txt:5	yrl-p027	postposition and relational prefix
+yrl-n006	GraYrl-Neg.txt	6	d3dbd5eb06ee55b6ea153cdba1d1bee8b4dca0666a050c37dd31d726419ba4f1	GraYrl-Neg.txt:6	yrl-p019	possessor marking
+yrl-n007	GraYrl-Neg.txt	7	2c8f5dc04578c8e1eff22462ec79eaab2ed26f208a801c757193808933f50c6d	GraYrl-Neg.txt:7	yrl-p116	possessor marking
+yrl-n008	GraYrl-Neg.txt	8	a58abda1c99cb69139d4e0a77e68ac8e6f7161b052e2b9df99612c005549b5d7	GraYrl-Neg.txt:8	yrl-p036	incomplete predication
+yrl-n009	GraYrl-Neg.txt	9	e7c382afc65e256bc0c1ae939c423466e9b5858776477a852e3e74eadeae7824	GraYrl-Neg.txt:9	yrl-p082	incomplete predication
+yrl-n010	GraYrl-Neg.txt	10	70d28f32aaa44298ad663d3b0d591f61c17c74985d2f978dd97b845c1f3035fc	GraYrl-Neg.txt:10	yrl-p038	incomplete predication
+yrl-n011	GraYrl-Neg.txt	11	d6fbcc3982604ea349649ad019e7424ef942c886d727b37707a6e5bb2e960677	GraYrl-Neg.txt:11	yrl-p091	copula agreement
+yrl-n012	GraYrl-Neg.txt	12	a99ceeffa747cf2f72c55883ba5426972b868ec8f5ec35a4eba3ad2de55a3c6d	GraYrl-Neg.txt:12	yrl-p116	incomplete predication
+yrl-n013	GraYrl-Neg.txt	13	514db6e56cb6e286b3f969752a861a4b8c80191bad5d142797103f354e032768	GraYrl-Neg.txt:13	yrl-p128	postposition and relational prefix
+yrl-n014	GraYrl-Neg.txt	14	6b26598bc44126e8d4a49773bb176e66a3fbf78d1b55f11a75b1497e806b2652	GraYrl-Neg.txt:14	yrl-p063	person or number agreement
+yrl-n015	GraYrl-Neg.txt	15	2acc3351f54f0b07b0918db7dd51c2bef0b5034dcca8ef48178c906a79ac2c4e	GraYrl-Neg.txt:15	yrl-p063	copula or constituent order
+yrl-n016	GraYrl-Neg.txt	16	747d2fd693888a48e0e6369557f4f14739ea8b4bda024a03bf22491408577e76	GraYrl-Neg.txt:16	yrl-p065	dependent vs independent form
+yrl-n017	GraYrl-Neg.txt	17	6c43161ee0df8f0eef45cc82e1d7a7490c9add56a2012a8729789ac483020cad	GraYrl-Neg.txt:17	yrl-p066	dependent vs independent form
+yrl-n018	GraYrl-Neg.txt	18	88972ac5241136a87ef8a5b86e2292af704690a76375223fe1973fa061935fd1	GraYrl-Neg.txt:18	yrl-p085	demonstrative placement and predication
+yrl-n019	GraYrl-Neg.txt	19	273ccaa1773a83dcd6ad5279e27fe26ec5aac499fdc624cd73000719b0431e64	GraYrl-Neg.txt:19	yrl-p009	postposition without complement
+yrl-n020	GraYrl-Neg.txt	20	03346fc482cb3e406642190ac6b975bc9798bed38c8bb0c8b197a13fd4e59225	GraYrl-Neg.txt:20	yrl-p010	person or number agreement
+yrl-n021	GraYrl-Neg.txt	21	9a84d7339295cb9d4dc37aa401b08889c60fd3d32f62db493392bdb3bd9ff883	GraYrl-Neg.txt:21	yrl-p011	person or number agreement
+yrl-n022	GraYrl-Neg.txt	22	8190c657e105bdb204dfb5c41bf0e85108bb0d09e27bb500a149dcc0d3fd131e	GraYrl-Neg.txt:22	yrl-p004	dependent vs independent form
+yrl-n023	GraYrl-Neg.txt	23	4169369e581fec1425a0d7db55f34b8ac0905667832cefb8316a5f4dd153ecc7	GraYrl-Neg.txt:23	yrl-p001	dependent vs independent form
+yrl-n024	GraYrl-Neg.txt	24	f66f94aaf4a8a5844e1f1319c7101dc1f27d5beb58db8eee759bf735d4418fad	GraYrl-Neg.txt:24	yrl-p004	dependent vs independent form
+yrl-n025	GraYrl-Neg.txt	25	cacc502628a7d869696a2635cb4720e40f24da713563ed7017ec7908dba1c955	GraYrl-Neg.txt:25	yrl-p006	person or number agreement
+yrl-n026	GraYrl-Neg.txt	26	8b7d55dab2c004db95a1fb0a32b461289fadffa6181cde88fba9d7b98fdec383	GraYrl-Neg.txt:26	yrl-p006	person or number agreement
+yrl-n027	GraYrl-Neg.txt	27	230f561878963ce38d0d974c84cfb078d4315cddd7d3841c21647db183c1b18f	GraYrl-Neg.txt:27	yrl-p006	person or number agreement
+yrl-n028	GraYrl-Neg.txt	28	7f672d6fb24eb3f9b6bf639941d7c53c3c46bb899055fdd24123a84350ba5153	GraYrl-Neg.txt:28	yrl-p006	person or number agreement
+yrl-n029	GraYrl-Neg.txt	29	8c7f487824dc5acf29c5ca1b5ff73863368d2c06ce8346e7b56d0da92d2a3943	GraYrl-Neg.txt:29	yrl-p006	negation and agreement
+yrl-n030	GraYrl-Neg.txt	30	5f29b7d13f803344b0c03952315a9ef1456a1508fed06c710ae2b4a44c1bd960	GraYrl-Neg.txt:30	yrl-p006	negation and agreement
+yrl-n031	GraYrl-Neg.txt	31	e71fd3d1b54c9b13d751e37aea4f9fe92a3a02000ea44630556b85a5fe7fc350	GraYrl-Neg.txt:31	yrl-p006	negation and agreement
+yrl-n032	GraYrl-Neg.txt	32	609c4062138afcbc5a3b0e5a43d1f482a2ed1e1e1b50db91f33fed701ce13000	GraYrl-Neg.txt:32	yrl-p024	person agreement
+yrl-n033	GraYrl-Neg.txt	33	a0141d29f4c3495913bb8348bc26e981ab3a3fbdc9b5711bec2fd68ba9a8053c	GraYrl-Neg.txt:33	yrl-p092	dependent vs independent form
+yrl-n034	GraYrl-Neg.txt	34	8c11352e3e5ef8a2fed77bce98c02fa31ff7b17fab4431ae36a455b82d0ac58d	GraYrl-Neg.txt:34	yrl-p124	possessive marking and predicate context
+yrl-n035	GraYrl-Neg.txt	35	3347b8c31bd649c041a6b79ebbe3731f0cbd55ba4e8560e680cf21cf14fad1a9	GraYrl-Neg.txt:35	yrl-p098	possessive prefix
+yrl-n036	GraYrl-Neg.txt	36	d6ae6a39c8dedd42ce241ecb6ca57e72e799a4a85660894a7e350d1af20e1983	GraYrl-Neg.txt:36	yrl-p092	dependent vs independent form
+yrl-n037	GraYrl-Neg.txt	37	19ef8d6990045673b4debe03055dfdf3c777be5afcfbb9ad04596bc165c97ac9	GraYrl-Neg.txt:37	yrl-p124	dependent vs independent form
+yrl-n038	GraYrl-Neg.txt	38	731d146b59ff792ac2cd7c4b99fafee4631ad782a387dd5c0409d54000823c9d	GraYrl-Neg.txt:38	yrl-p098	possessive prefix
+yrl-n039	GraYrl-Neg.txt	39	659d9e9201836f147baf9e970024ce48c85f9a4170ab0f0ec8bf4185133f4feb	GraYrl-Neg.txt:39	yrl-p132	postposition and pronoun
+yrl-n040	GraYrl-Neg.txt	40	bce3fd96dd0b8e0d74d9d69e6db088bd3db33d1db3e08949e011883b63b58774	GraYrl-Neg.txt:40	yrl-p017	copula agreement
+yrl-n041	GraYrl-Neg.txt	41	c15e0118b9341d6d8042ac99b8e5d2b84a7982a228c00806c295427c205c00aa	GraYrl-Neg.txt:41	yrl-p015	copula or constituent order
+yrl-n042	GraYrl-Neg.txt	42	8429ab0a9f4b2582174cf895568578c20b292666bbe5420820bab635c357c889	GraYrl-Neg.txt:42	yrl-p008	copula position
+yrl-n043	GraYrl-Neg.txt	43	41cdb3ae7df02bf463af87b8d631bbfb2c7195b3939056888cf3c88137610f31	GraYrl-Neg.txt:43	yrl-p020	dependent vs independent form
+yrl-n044	GraYrl-Neg.txt	44	047a8a675624d66bacefa1287d1005c33400d6f46bc23e832672861a670ba85f	GraYrl-Neg.txt:44	yrl-p020	dependent vs independent form
+yrl-n045	GraYrl-Neg.txt	45	924addbc992363120aefb910e1e29013ddd9e513cda58e41719866466535a662	GraYrl-Neg.txt:45	yrl-p020	dependent vs independent form
+yrl-n046	GraYrl-Neg.txt	46	cca2a0c7582481d877b58dcbbc194b4f045caa627636be7e891bafc1077154be	GraYrl-Neg.txt:46	yrl-p021	person or number agreement
+yrl-n047	GraYrl-Neg.txt	47	0c50c997fefb15a39824d5cbcdbe2a19c21281dcaaaad49870db0b2299d45d6e	GraYrl-Neg.txt:47	yrl-p027	postposition and pronoun
+yrl-n048	GraYrl-Neg.txt	48	4ba5529b3781ef701aeddbea156035b72c041a218087c2208d95204996e91814	GraYrl-Neg.txt:48	yrl-p026	postposition and relational prefix
+yrl-n049	GraYrl-Neg.txt	49	87d94c6826d1c7e969a002c0d162b757dcf96d289559fd3b5e2a94b027295e60	GraYrl-Neg.txt:49	yrl-p026	postposition and relational prefix
+yrl-n050	GraYrl-Neg.txt	50	1c237eace53b70c58446e78e3b5018e0a79d1b9c12f25d7fcc31e1d559814e5f	GraYrl-Neg.txt:50	yrl-p027	postposition and relational prefix
+yrl-n051	GraYrl-Neg.txt	51	c44cf5f63886df1486b82d05933137032e7ff263ae28ca878bb896564f68b78c	GraYrl-Neg.txt:51	yrl-p027	postposition or possession
+yrl-n052	GraYrl-Neg.txt	52	4a54efc58de8208867caf29c2dcd267135771ec733955f0a652b86f26105fd92	GraYrl-Neg.txt:52	yrl-p027	postposition or possession
+yrl-n053	GraYrl-Neg.txt	53	7386594eea1d214de99030a99d273cd425e6d6e1b61fc0bbc12fc3d267e1649d	GraYrl-Neg.txt:53	yrl-p026	postposition and pronoun
+yrl-n054	GraYrl-Neg.txt	54	67d6e0459b2d767edb1aeda1196b718ac8f8eaaff4561ba31d12be0562307fce	GraYrl-Neg.txt:54	yrl-p026	postposition and relational prefix
+yrl-n055	GraYrl-Neg.txt	55	3e90b3644a02444695dd1fa7bde32eba37a4f3231cd44dfdc4d3814575fe8504	GraYrl-Neg.txt:55	yrl-p032	negative marker before unmarked dependent form
+yrl-n056	GraYrl-Neg.txt	56	4fbd8e6a98b25d92aa6b455701a3ee57bb46c9b7117810f5f90c611a18975e9e	GraYrl-Neg.txt:56	yrl-p033	negative marker before unmarked dependent form
+yrl-n057	GraYrl-Neg.txt	57	fd3c8c4676c3787e067050bd4dde75a996f0c7ddacd504729ec34e05b9731b31	GraYrl-Neg.txt:57	yrl-p034	negative marker before unmarked dependent form
+yrl-n058	GraYrl-Neg.txt	58	7cd1dea7a583abb5cb2272cc4924d61e12cd7582111ad067f550d09b11009b6b	GraYrl-Neg.txt:58	yrl-p035	negative marker before unmarked dependent form
+yrl-n059	GraYrl-Neg.txt	59	e995cd608aa0efcfeecfef4bbff2dc253d3349f9f0acec163fa819efb0314572	GraYrl-Neg.txt:59	yrl-p032	negative marker and predicate form
+yrl-n060	GraYrl-Neg.txt	60	237cda6e891046e92254b1129a399f1e27705f7bd8b0a54081bf1fc56e3930ac	GraYrl-Neg.txt:60	yrl-p033	negative marker and predicate form
+yrl-n061	GraYrl-Neg.txt	61	c3cad6f895d394b05c60c48be715cfe49ebf05294a22bf6a6c0a7f821b355919	GraYrl-Neg.txt:61	yrl-p034	negative marker and predicate form
+yrl-n062	GraYrl-Neg.txt	62	c813a9bec8370991dfea7246ffb3f3ee9f7bef24e91ed9e1d3a9ca3eda886df1	GraYrl-Neg.txt:62	yrl-p035	negative marker and predicate form
+yrl-n063	GraYrl-Neg.txt	63	63f40f983df8e2b99cb1265dc39cbda690f52a765e5a95f1e6ea41db12006616	GraYrl-Neg.txt:63	yrl-p027	postposition and relational prefix
+yrl-n064	GraYrl-Neg.txt	64	7d27b3496c8a3fe708768f68aeba1b5e69e93a32ac77ea6e33efcd1dbe794e37	GraYrl-Neg.txt:64	yrl-p027	postposition and relational prefix
+yrl-n065	GraYrl-Neg.txt	65	2750961a57737b5f957be2406b76fdc93ab93023a70fef5f7414cc9073edd0bf	GraYrl-Neg.txt:65	yrl-p032	negation placement or form
+yrl-n066	GraYrl-Neg.txt	66	0ba42d38b929aab1c246f0c05f130139c835744b90e0d66aa9b285b46a24dc7f	GraYrl-Neg.txt:66	yrl-p033	negation placement or form
+yrl-n067	GraYrl-Neg.txt	67	0d4e6049f2092c0ccc6d32e854d2a888dbed4e77acb63baffce3db1548b328fe	GraYrl-Neg.txt:67	yrl-p034	negation placement or form
+yrl-n068	GraYrl-Neg.txt	68	6f58ffc0dd98c25c7294d1ca621ef9bd6f68d3af75fce1e963de9dd3ed4702b3	GraYrl-Neg.txt:68	yrl-p035	negation placement or form
+yrl-n069	GraYrl-Neg.txt	69	365b6c0936cfbd8c2948c0c83b54e461a27c3f50caf2f6b739185ccc98268df8	GraYrl-Neg.txt:69	yrl-p029	dependent vs independent form
+yrl-n070	GraYrl-Neg.txt	70	c7b68e40094988fbcce12dfdf9ec8d8a28c4e025b888bfa0a8a1b8da30dd0dd1	GraYrl-Neg.txt:70	yrl-p030	dependent vs independent form
+yrl-n071	GraYrl-Neg.txt	71	df9424ecf496f1c5a61236863407eceffc5379c2fbf71a44b5daa37107fcf17c	GraYrl-Neg.txt:71	yrl-p027	locative complement or copula
+yrl-n072	GraYrl-Neg.txt	72	7f7844f54d438d72a8bea2f18746ee8048c88794777e19cfd5e41b4ffc789a22	GraYrl-Neg.txt:72	yrl-p027	locative complement or copula
+yrl-n073	GraYrl-Neg.txt	73	f4d83283579abd55cc2b17d38c6660edcf1dfdf229410a9403ced43f4d4a725c	GraYrl-Neg.txt:73	yrl-p027	locative complement or copula
+yrl-n074	GraYrl-Neg.txt	74	40f5bbfb464e3f24bc5c69c1bc866c7aa5034ae841cea5fddc21e32cb5aed5ed	GraYrl-Neg.txt:74	yrl-p031	postposition without complement
+yrl-n075	GraYrl-Neg.txt	75	d3f28e62d9467b61aadda343c319102f167657b6ea7945ec1c8ce006cf36f291	GraYrl-Neg.txt:75	yrl-p033	person or number agreement
+yrl-n078	GraYrl-Neg.txt	76	ac14fd8e4b225468ff6c56d6c2662fe0faafd515e70ca0291e579ccdf2280a9d	GraYrl-Neg.txt:78	yrl-p033	negation and agreement
+yrl-n079	GraYrl-Neg.txt	77	b9166ca546864c93388808521fbc4ce4f5633abd3d8c1de4fadb944ba0850f0d	GraYrl-Neg.txt:79	yrl-p033	negation and agreement
+yrl-n080	GraYrl-Neg.txt	78	6cced9128d4c796021a48d2f2031d0441551d427f9dd4ce12b1537edcd16feb6	GraYrl-Neg.txt:80	yrl-p039	predicate person marking
+yrl-n081	GraYrl-Neg.txt	79	b24898a1bdad18b9d41713e5535a02c6ea72852606f26dbb63b6674cb246886a	GraYrl-Neg.txt:81	yrl-p039	predicate person marking
+yrl-n082	GraYrl-Neg.txt	80	823d06cdbffd94eb336abe98af35edb65c5f9a9e84387635bad9783ff05f061e	GraYrl-Neg.txt:82	yrl-p037	copula or constituent order
+yrl-n083	GraYrl-Neg.txt	81	e46d8e1db572f9b4f456e572b5dda152501007aba17aff7495e93def3be206f0	GraYrl-Neg.txt:83	yrl-p037	copula or constituent order
+yrl-n084	GraYrl-Neg.txt	82	37ed82e3488085a36f51a8e1d67a7727655f160421c3cdea41c6752d4b1fae2b	GraYrl-Neg.txt:84	yrl-p039	dependent vs independent form
+yrl-n085	GraYrl-Neg.txt	83	208c6fa72a475459436bb6599afafbf740b5fbec605e05199a6b4ad8203922f2	GraYrl-Neg.txt:85	yrl-p039	dependent vs independent form
+yrl-n086	GraYrl-Neg.txt	84	861de7815a0901688bf3bd4c910790e1221374a65df2901f07168f23e5868589	GraYrl-Neg.txt:86	yrl-p039	person or number agreement
+yrl-n087	GraYrl-Neg.txt	85	e625ff873fbe745f0be4e15d7f5d2b17b669c1cbf8b24ac83e5ede426eb85ab9	GraYrl-Neg.txt:87	yrl-p041	person or number agreement
+yrl-n088	GraYrl-Neg.txt	86	5ecdb284a768d14ba67d5f0e8338c42bcbab54a5e4703937b5b752d31eab1988	GraYrl-Neg.txt:88	yrl-p044	person or number agreement
+yrl-n089	GraYrl-Neg.txt	87	2cc8a6b499499ba69fd990c1aee24d9e7e47f7ae1a28dbaee45183c7e0b117f5	GraYrl-Neg.txt:89	yrl-p044	person or number agreement
+yrl-n090	GraYrl-Neg.txt	88	3f57359265c4e9fa8b4ff82196fbb60f7aee2de61c399d260f9e8b098546be5f	GraYrl-Neg.txt:90	yrl-p041	missing person marker
+yrl-n091	GraYrl-Neg.txt	89	6e679adcfb09140bd8b616c86397b3a5b6e78fc141c425a6af723662b6124fde	GraYrl-Neg.txt:91	yrl-p044	missing person marker
+yrl-n092	GraYrl-Neg.txt	90	298dd4f9faadecd1ccd24d5ba138f0b3a900ef88ac5c0537d5deb74d32c173eb	GraYrl-Neg.txt:92	yrl-p042	missing person marker
+yrl-n093	GraYrl-Neg.txt	91	868239d27c5dae3bac30dc684e5a2ea409ab8b2aa863c392b3614d925ff7ee7d	GraYrl-Neg.txt:93	yrl-p041	person or number agreement
+yrl-n094	GraYrl-Neg.txt	92	d7f426fd61e22fc21e46ad4d5fdc726a43f6938bb486f75608a08f39fdbccc57	GraYrl-Neg.txt:94	yrl-p044	copula or constituent order
+yrl-n095	GraYrl-Neg.txt	93	bc9d339a1296da644d53aca7af6020bbe8c4a6416131b676217b26a9a7ece250	GraYrl-Neg.txt:95	yrl-p043	copula or constituent order
+yrl-n096	GraYrl-Neg.txt	94	cfda93ead1d900a140f06086271d07937fdcde6e99f8d09f3a909beab822263f	GraYrl-Neg.txt:96	yrl-p044	copula or constituent order
+yrl-n097	GraYrl-Neg.txt	95	0ecc6f51db6aebcc3026fc318d26a9c49f61be8b0d24a1867d6890109dfd7382	GraYrl-Neg.txt:97	yrl-p049	person or number agreement
+yrl-n098	GraYrl-Neg.txt	96	e3234a0bdf33a86e6ee12b587c39736c2234f762e79165168083628c393d35f0	GraYrl-Neg.txt:98	yrl-p051	person or number agreement
+yrl-n099	GraYrl-Neg.txt	97	00340dde8e211c514431fb6fe9b2989b705b35496f9de17c57db47f9e1d0df29	GraYrl-Neg.txt:99	yrl-p049	person or number agreement
+yrl-n100	GraYrl-Neg.txt	98	a6b1086874859eaa021d2d175094d6554684dc491776f664bf4c4e9675eabc12	GraYrl-Neg.txt:100	yrl-p051	person or number agreement
+yrl-n101	GraYrl-Neg.txt	99	3a4a48faaca0c9d01501eeb0f7e8b3d8bedbf00a67e01d978ca1d96cbb2c8118	GraYrl-Neg.txt:101	yrl-p050	person or number agreement
+yrl-n102	GraYrl-Neg.txt	100	bf2188c65baf15e44b75a116e6367f74e0e9750805c6b3183a03587d881ed549	GraYrl-Neg.txt:102	yrl-p052	person or number agreement
+yrl-n103	GraYrl-Neg.txt	101	9360778dcdd34fd3517e74381d83c1d2b96370719d9bba7f5f2490267d775706	GraYrl-Neg.txt:103	yrl-p050	missing person marker
+yrl-n104	GraYrl-Neg.txt	102	d41ea5366d83f0be9d8091f70b3d2fac04c800fadb8daa5a957d27adc9af96ec	GraYrl-Neg.txt:104	yrl-p052	missing person marker
+yrl-n105	GraYrl-Neg.txt	103	41f29ef307430efb7d43e19a7af3e585a9c1561e1666f17d7c1573a5b4c50988	GraYrl-Neg.txt:105	yrl-p054	relational form in possessive construction
+yrl-n106	GraYrl-Neg.txt	104	97563c8513edfa66b1c2c650ba0278ea54e238e1703faf3e434177f6d38cc55b	GraYrl-Neg.txt:106	yrl-p055	relational form in possessive construction
+yrl-n107	GraYrl-Neg.txt	105	5fabdd160f9f1685e66f51aa52202a2c0cc492e8cf3996c35425b1b82b5d91c4	GraYrl-Neg.txt:107	yrl-p054	relational form in possessive construction
+yrl-n108	GraYrl-Neg.txt	106	7da9cd1f7e1381a86bc43c44de9947e334bc3d2da743b18b9bebee66b3769e71	GraYrl-Neg.txt:108	yrl-p055	relational form in possessive construction
+yrl-n109	GraYrl-Neg.txt	107	cedb08831df31192c75bd09397d3ab0d898dc9c9dc3df4b8f1d400580313bee1	GraYrl-Neg.txt:109	yrl-p078	person or number agreement
+yrl-n110	GraYrl-Neg.txt	108	6c1d18f2324c6f7695b4ebf701a9005f7cb4563fa5bd040864ae4a485c36ce22	GraYrl-Neg.txt:110	yrl-p077	dependent vs independent form
+yrl-n111	GraYrl-Neg.txt	109	ce9604a982a4cef6a761461525453c9a98a8a13c8c68daf3c7cabb6b0aa8def7	GraYrl-Neg.txt:111	yrl-p078	dependent vs independent form
+yrl-n112	GraYrl-Neg.txt	110	c67f65e2069d714f9c4621a3496285b51694064b85a219e1fca6c805f7ed97ea	GraYrl-Neg.txt:112	yrl-p079	postposition and relational prefix
+yrl-n113	GraYrl-Neg.txt	111	d91cb38115ce645cd8bc0c6a34ab87631d1b630380cab64266028eebcaff81d6	GraYrl-Neg.txt:113	yrl-p082	person or number agreement
+yrl-n114	GraYrl-Neg.txt	112	c8d0ff7312daff98e23c5a51be8f3ac725c3efb717748a90c05689d94862d648	GraYrl-Neg.txt:114	yrl-p082	copula or constituent order
+yrl-n115	GraYrl-Neg.txt	113	11f98428df544c474b2474a83dbcda05fb87834ec1b26b8efa04786d09e21860	GraYrl-Neg.txt:115	yrl-p082	copula or constituent order
+yrl-n116	GraYrl-Neg.txt	114	77e4c5190a801b5199e6c50e3c535dd238acac5fb08d87d83e0a8892f2a0d756	GraYrl-Neg.txt:116	yrl-p126	negative marker and predicate form
+yrl-n117	GraYrl-Neg.txt	115	3661aa940059a49d901731ba7e3e9f987e2edf87b6286a395434a79fdc3e7f5d	GraYrl-Neg.txt:117	yrl-p086	person or number agreement
+yrl-n118	GraYrl-Neg.txt	116	023336e4e347576959f476e91fda1c284a9bcb47d1b99f9af30c23e0c4364f84	GraYrl-Neg.txt:118	yrl-p087	dependent vs independent form
+yrl-n119	GraYrl-Neg.txt	117	60fe2cd3b725187369e7a3a12ee5d12fa0835c1fb6180745a869af3797076413	GraYrl-Neg.txt:119	yrl-p088	dependent vs independent form
+yrl-n120	GraYrl-Neg.txt	118	10e66802991fddd76445f9635c5771560c237b87227b0a238103a68bc205785a	GraYrl-Neg.txt:120	yrl-p123	dependent vs independent form
+yrl-n121	GraYrl-Neg.txt	119	4f270c8700d39639c2fb6d6e34314cc4cdb1c93c51eba639e69e0086d8d19c29	GraYrl-Neg.txt:121	yrl-p124	dependent vs independent form
+yrl-n122	GraYrl-Neg.txt	120	743e1d22595d2a3539234e10036315d345c517c8cd1a2f3ef2c758fa1d3f0f4c	GraYrl-Neg.txt:122	yrl-p102	dependent vs independent form
+yrl-n123	GraYrl-Neg.txt	121	ca3a0f15c2de850d11aec553bb95ce7d7b2e3ec52b6c3fda9b6053996e84d26b	GraYrl-Neg.txt:123	yrl-p102	dependent vs independent form
+yrl-n124	GraYrl-Neg.txt	122	1eda06db52015242821267abccf3da3107e637235d71e06605a7d3f30ce2935a	GraYrl-Neg.txt:124	yrl-p111	dependent vs independent form
+yrl-n125	GraYrl-Neg.txt	123	6397077aba28ef5af837f5af46257b951a742e7bf0541e95da16e4dd3a6f7868	GraYrl-Neg.txt:125	yrl-p118	dependent predicate without person marker
+yrl-n126	GraYrl-Neg.txt	124	dfe467c4bace6848f791094387fbf8a4c068737e9d18010866b0a99b084315ad	GraYrl-Neg.txt:126	yrl-p120	dependent predicate without person marker
+yrl-n127	GraYrl-Neg.txt	125	5e6a9e21cd2b856b19a5ce453c890fb352a53d078b5e668ff597962fc85ff873	GraYrl-Neg.txt:127	yrl-p121	dependent predicate without person marker
+yrl-n128	GraYrl-Neg.txt	126	544e95db51af8a1087102593c54ed64c8cb924930884bf755ceab6c61ea250d2	GraYrl-Neg.txt:128	yrl-p102	postposition and relational prefix
+yrl-n129	GraYrl-Neg.txt	127	e72040a6578fd73294cad100f28bb571e36e237d6fdad2b434ca6fda438dd798	GraYrl-Neg.txt:129	yrl-p102	postposition and relational prefix
+yrl-n130	GraYrl-Neg.txt	128	daf16ad73da4a820fa6c238e152ade81bef0100debe79dc934f9515f0c9640fb	GraYrl-Neg.txt:130	yrl-p094	postposition and relational prefix
+yrl-n131	GraYrl-Neg.txt	129	e72a3cac7baa52e9c58f745a045e641d0c545fdb3d0babc89c1d50a78c6ea9b9	GraYrl-Neg.txt:131	yrl-p094	postposition and relational prefix
+yrl-n132	GraYrl-Neg.txt	130	7ec155b7b65e0e2e4d8dbe54de0bf0b46b3202ab5ff39a3a657b55ba538f6159	GraYrl-Neg.txt:132	yrl-p095	postposition and relational prefix
+yrl-n133	GraYrl-Neg.txt	131	c20818d3f52ff5eb18950b82634ffad86bb5800d9324aad96e4ac0438265424e	GraYrl-Neg.txt:133	yrl-p096	postposition and relational prefix
+yrl-n134	GraYrl-Neg.txt	132	14c73e666d88c641455b299b6ca95f5712e28b0a0848d213f9430a980cc10df3	GraYrl-Neg.txt:134	yrl-p098	possessor marking
+yrl-n135	GraYrl-Neg.txt	133	5940a9e2077d5bd93f7fa822486f8fce73ea4396a4a6056d83e1775f1df85509	GraYrl-Neg.txt:135	yrl-p099	postposition and relational prefix
+yrl-n136	GraYrl-Neg.txt	134	62c7e97efc5dcf3f0ab17746cf8fe50add3a9046dc5c58607edb5d0a3cfff8f4	GraYrl-Neg.txt:136	yrl-p104	postposition and relational prefix
+yrl-n137	GraYrl-Neg.txt	135	f8b83572516d570daa172017be971db11f925370e70e5c4bf745e69a573a51af	GraYrl-Neg.txt:137	yrl-p102	postposition and relational prefix
+yrl-n138	GraYrl-Neg.txt	136	d7f0f474af726caea74e9c2b7e86ccec41126088de1b910575c63c31c8e83696	GraYrl-Neg.txt:138	yrl-p103	postposition and relational prefix
+yrl-n139	GraYrl-Neg.txt	137	565330821d6137ff601f806e9b6f8407c0e08975f28f3ed2d616927164455c68	GraYrl-Neg.txt:139	yrl-p093	unidentified s
+yrl-n141	GraYrl-Neg.txt	138	0852cd44e0fa4c4e6740fcdc3de6b5f9ded40628f9c1209d648a597fc7e1dee5	GraYrl-Neg.txt:141	yrl-p108	postposition and relational prefix
+yrl-n142	GraYrl-Neg.txt	139	030d9025424ce4d61cb5ac3c9e33b64317ad7f5bb1747f7a71b69841d477bca9	GraYrl-Neg.txt:142	yrl-p111	postposition and relational prefix
+yrl-n143	GraYrl-Neg.txt	140	e0e48541a59738ef48e19d6f806c1ea47e3626e350c609a32c115fdf1e346d35	GraYrl-Neg.txt:143	yrl-p113	person or number agreement
+yrl-n144	GraYrl-Neg.txt	141	22de9ba7312ad5c654bac75553ababc3b327a4b21fc54574a953bb952d7c35b7	GraYrl-Neg.txt:144	yrl-p092	dependent vs independent form
+yrl-n145	GraYrl-Neg.txt	142	ce4e60b9495edc29e1dcdff7c7e84af8e7152c1540fbf00682ed118ac5622ee7	GraYrl-Neg.txt:145	yrl-p102	possessor marking
+yrl-n146	GraYrl-Neg.txt	143	b64eaf3576fbbc4803912b169df7fd76660f29f951e668dffee5c41bdc83ab57	GraYrl-Neg.txt:146	yrl-p093	possessor marking
+yrl-n147	GraYrl-Neg.txt	144	04abb757acef2dc0eb3358a637dbebe909155ba79f0e5c1b76f3eb5a2d3d9c75	GraYrl-Neg.txt:147	yrl-p094	possessor marking
+yrl-n148	GraYrl-Neg.txt	145	65c42379dfd8f23bc13140c5a11be1b2a77ea4072883ec4796f08edc2e9c0261	GraYrl-Neg.txt:148	yrl-p097	possessor marking
+yrl-n149	GraYrl-Neg.txt	146	170b79508a34c8e512973195f4778660f4ad54079f7b94b70041bc7c441900c4	GraYrl-Neg.txt:149	yrl-p096	possessor marking
+yrl-n150	GraYrl-Neg.txt	147	28b94495e377987a24387f17d8dfd72e1a42f610c4cd2c34c186b6a019666a64	GraYrl-Neg.txt:150	yrl-p097	possessor marking
+yrl-n151	GraYrl-Neg.txt	148	e7151f31126930a484aa257bfc7a363808e016ea14fa8592c6a00025b068721b	GraYrl-Neg.txt:151	yrl-p097	possessor marking
+yrl-n152	GraYrl-Neg.txt	149	9296ede32cfb1edd938e2446ae12f4fe525e18e4467e587f6a22d4f2c901adf8	GraYrl-Neg.txt:152	yrl-p105	possessor marking
+yrl-n153	GraYrl-Neg.txt	150	0f2f11533a858a4d66a1c466e71897367c8ee9473de532346bd831dd6fdecfd5	GraYrl-Neg.txt:153	yrl-p101	possessor marking
+yrl-n154	GraYrl-Neg.txt	151	d0f360ba7567bb8a9ac2549cdcb806ba1ea0f1498cfdf8b6896d078489c6e064	GraYrl-Neg.txt:154	yrl-p102	possessor marking
+yrl-n155	GraYrl-Neg.txt	152	b2c15029d6b7365bae460c65a961e62d105b124990c46dd2de922618482a3121	GraYrl-Neg.txt:155	yrl-p102	possessor marking
+yrl-n156	GraYrl-Neg.txt	153	e2328c54e19d57bab82fae8ba026545d70fd83e489020f5f0e70f7b3626441ca	GraYrl-Neg.txt:156	yrl-p107	possessor marking
+yrl-n157	GraYrl-Neg.txt	154	4931dcf5c1fabbee8a7d7c78e8b1c22e8a5c2086a2aa1493bbed83308a088997	GraYrl-Neg.txt:157	yrl-p108	possessor marking
+yrl-n158	GraYrl-Neg.txt	155	62da999feda0cadefa16ef42a4f7c7cf62131704bcd6a87a993033d078943ea3	GraYrl-Neg.txt:158	yrl-p112	dependent vs independent form
+yrl-n159	GraYrl-Neg.txt	156	9542e6558873208c442836d8d4c6c2b91ee93fb3962c4045ac4dfd9c63f3da91	GraYrl-Neg.txt:159	yrl-p113	dependent vs independent form
+yrl-n160	GraYrl-Neg.txt	157	f6a72adb119de0e271807b0a12f9ac4c6b74d0b580bdd93565362cd99f761db3	GraYrl-Neg.txt:160	yrl-p092	dependent vs independent form
+yrl-n161	GraYrl-Neg.txt	158	4fa8ac9f8efd63bd56ebc3d70353fd2c1734ddc3a4ff2e49dc8ffeb95f45c73e	GraYrl-Neg.txt:161	yrl-p093	dependent vs independent form
+yrl-n162	GraYrl-Neg.txt	159	07b14646ab9f0e337324f7a793bd7cabecea0d00bfb430110548e974720bc637	GraYrl-Neg.txt:162	yrl-p100	possessive and relational prefixes
+yrl-n163	GraYrl-Neg.txt	160	16af1ba2f37ea2ee9f8ebd891f7c1f435f4ae72dc3a324a45d5877d7feab7653	GraYrl-Neg.txt:163	yrl-p104	possessive and relational prefixes
+yrl-n164	GraYrl-Neg.txt	161	600d119398389b4908a25d6df7a0100bb7989ffe8d071499a1bed22ea7eba204	GraYrl-Neg.txt:164	yrl-p105	dependent vs independent form
+yrl-n165	GraYrl-Neg.txt	162	601f3788feb5adf22d3ecadc9f8fcd842299dfacb09ae571335212651b09c5f6	GraYrl-Neg.txt:165	yrl-p106	dependent vs independent form
+yrl-n166	GraYrl-Neg.txt	163	e305b1075cd9a68f6364c282d0dd99825c3ec28730d6503896d852d2ed80e65e	GraYrl-Neg.txt:166	yrl-p092	dependent vs independent form
+yrl-n167	GraYrl-Neg.txt	164	081d93365c0b811e22e8184443f947a8bd98d40c172e96eda4fd147e024be8a8	GraYrl-Neg.txt:167	yrl-p114	postposition and relational prefix
+yrl-n168	GraYrl-Neg.txt	165	bf40ee38768b68ed81f27841381d39840a3e00b2449c129eb8a005982ae39be0	GraYrl-Neg.txt:168	yrl-p117	postposition and relational prefix
+yrl-n169	GraYrl-Neg.txt	166	bfd4c2007b6df6cfe925a8c28f75ed6d096c09c85bf94b025554c0d2a12187d3	GraYrl-Neg.txt:169	yrl-p122	postposition and relational prefix
+yrl-n170	GraYrl-Neg.txt	167	413eaa86543200339c06de305fdccf286a11051555d675a56971e53a673c79d1	GraYrl-Neg.txt:170	yrl-p126	dependent vs independent form

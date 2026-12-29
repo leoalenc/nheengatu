@@ -18,7 +18,7 @@ The patch changes five GF modules only. Copy the testfiles separately. The snaps
 From the extracted directory or nheengatu directory run
 
 ```bash
-python3 testfiles/test-kbc-complex.py --verbose --report local-complex.tsv
+python3 testfiles/kbc/test-kbc-complex.py --verbose --report local-complex.tsv
 ```
 
 The runner compiles Kadiwéu and Portuguese with GF 3.12. Positive rows require a specific tree and allow additional readings. A nonempty por field requires a Portuguese translation of that tree. Negative rows reject any complete parse. Observations are unscored. Original spellings are diagnostic. The source table incorporates the reported StandardForm change for ped-gramm-17 on top of treebank v7.
@@ -33,4 +33,4 @@ Portuguese uses the genitive form of the inner NP. Nheengatu places the inner de
 
 ## Updating the sources
 
-Run `python3 testfiles/extract-kbc-complex.py TREEBANK.conllu --output new-sources.tsv` and review the differences before editing the curated TSV. For each qualifying nmod:poss link the extractor keeps the contiguous nominal subtree and applies StandardForm token by token, then adjusts initial determiner capitalization for GF.
+Run `python3 testfiles/kbc/extract-kbc-complex.py TREEBANK.conllu --output new-sources.tsv` and review the differences before editing the curated TSV. For each qualifying nmod:poss link the extractor keeps the contiguous nominal subtree and applies StandardForm token by token, then adjusts initial determiner capitalization for GF.

@@ -1,6 +1,6 @@
 # Possessive prefixes and bound roots in Kadiwéu
 
-Copy these files into `~/grammyep/nheengatu/testfiles/`. The standalone runner uses Python 3 and GF 3.12. It compiles a temporary copy of the sibling `grammar/` directory.
+Copy these files into `~/grammyep/nheengatu/testfiles/kbc/`. The standalone runner uses Python 3 and GF 3.12. It compiles a temporary copy of the sibling `grammar/` directory.
 
 ```bash
 cd ~/grammyep/nheengatu/testfiles

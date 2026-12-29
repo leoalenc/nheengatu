@@ -1,0 +1,63 @@
+original	destination	role	sha256	lines	trimmed_types
+testfiles/DEVELOPMENT-kbc-complex.md	testfiles/kbc/DEVELOPMENT-kbc-complex.md	notes	9182c776f8751d9509a006aeb99d84354eb0ddbe67cb42a8244170c5c8877385	88	54
+testfiles/GraEng-GraYrl.stats	testfiles/attic/GraEng-GraYrl.stats	statistics	cd30cf2e02458dd6a99338de7fb955cfdf83c287d25428b864a69ce7326c3c6c	229	224
+testfiles/GraEng-GraYrl.txt	testfiles/attic/GraEng-GraYrl.txt	saved output	d3d428e8f18f9e7f5aabfa3ce7ee09dcffecf43f30bc89f599fef6d3c3b78f0b	1068	399
+testfiles/GraEng-GraYrl.uniq.stats	testfiles/attic/GraEng-GraYrl.uniq.stats	statistics	cd30cf2e02458dd6a99338de7fb955cfdf83c287d25428b864a69ce7326c3c6c	229	224
+testfiles/GraEng-Pos-GraYrl.gfs	testfiles/attic/GraEng-Pos-GraYrl.gfs	commands	bc2cde9c36f496beee1128e4569de42b0fb4e8b5e198d98ac5cd0a9ff03b1771	430	430
+testfiles/GraEng-Pos.txt	testfiles/attic/GraEng-Pos.txt	source	045da16c161c60ead93d3a1370bdeb0ade9c651b7ff56bfe0ba4e6dc8ba7ef94	214	214
+testfiles/GraKbc-possessives.gfs	testfiles/kbc/GraKbc-possessives.gfs	commands	dc55e08a771c651aa73762d4f2867956c42d8d0692041120dafb6b316a687433	13	13
+testfiles/GraPor-GraYrl.stats	testfiles/attic/GraPor-GraYrl.stats	statistics	496b7253fa2bcc1564bacbc1d7c082fbfef2d050294b86547145cd0f0873c4d2	237	232
+testfiles/GraPor-GraYrl.txt	testfiles/attic/GraPor-GraYrl.txt	saved output	71963d417faf50e78565792b2a113ec8906b3a4ae976107dec32b9d8145b3121	1015	338
+testfiles/GraPor-GraYrl.uniq.stats	testfiles/attic/GraPor-GraYrl.uniq.stats	statistics	eacc8bec1d9b781921ef61602724c9ed5bddf070bd8cd57a500c36b54a97cccf	237	232
+testfiles/GraPor-Pos-GraYrl.gfs	testfiles/attic/GraPor-Pos-GraYrl.gfs	commands	a13c7e47d480b7e7080a3208903bf776e721a35709932c7da46ea4c06ac1cd06	442	442
+testfiles/GraPor-Pos.txt	testfiles/GraPor-Pos.txt	source	dc3b0884fbc838a678c142f2fb179ed7ffbd7a8b7a7ea553b7cb9afab1a5123f	220	220
+testfiles/GraYrl-GraEng.stats	testfiles/attic/GraYrl-GraEng.stats	statistics	de03179ba9dff332c835ff46aa25945668c8f70196a1a791600d45d2b34a7407	166	161
+testfiles/GraYrl-GraEng.txt	testfiles/attic/GraYrl-GraEng.txt	saved output	971224acbc1a36036259ba61abf5852c42459d02907bc30643b315842ce0244b	772	354
+testfiles/GraYrl-GraEng.uniq.stats	testfiles/attic/GraYrl-GraEng.uniq.stats	statistics	de03179ba9dff332c835ff46aa25945668c8f70196a1a791600d45d2b34a7407	166	161
+testfiles/GraYrl-GraPor.stats	testfiles/attic/GraYrl-GraPor.stats	statistics	e10acb941bb50b643131a61a425b1eba1329ab30f55e1df14cce42448bffc548	166	161
+testfiles/GraYrl-GraPor.txt	testfiles/attic/GraYrl-GraPor.txt	saved output	d5c08fe4e49e744be5d46a7fa679f939a352a8767e9c090cdeb58b8899b8b439	772	329
+testfiles/GraYrl-GraPor.uniq.stats	testfiles/attic/GraYrl-GraPor.uniq.stats	statistics	a011136498151c53a83247dcc545b914a597187bedd323904a7ad566fa1734ce	162	157
+testfiles/GraYrl-Neg.gfs	testfiles/attic/GraYrl-Neg.gfs	commands	5df6f392951af7faed6ca97586ac0cf4f2098f5ec8c89ef258923fad66fb119f	173	173
+testfiles/GraYrl-Neg.parsed	testfiles/attic/GraYrl-Neg.parsed	saved parses	30a43a8a18556dd3179f36ea144eac37eebd38393ed16ac422329fbc05580c90	195	75
+testfiles/GraYrl-Neg.txt	testfiles/GraYrl-Neg.txt	source	71fa417e10614059b3c72efa43c3361b68b7274471fe347b39d385ec1c0ca94d	171	171
+testfiles/GraYrl-Pos-GraEng.gfs	testfiles/attic/GraYrl-Pos-GraEng.gfs	commands	831e49c6d63f6ed3c10cd83cf1605777f993c3a339fa3c9014faa5d414c46acd	286	274
+testfiles/GraYrl-Pos-GraPor.gfs	testfiles/attic/GraYrl-Pos-GraPor.gfs	commands	2fb9e87e3c546fc0c929580b015b30304d394914fddb08fa9cab3988e7c7f28a	286	274
+testfiles/GraYrl-Pos.errors	testfiles/attic/GraYrl-Pos.errors	diagnostics	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0
+testfiles/GraYrl-Pos.gfs	testfiles/attic/GraYrl-Pos.gfs	commands	ad970aeddda8173099f0f0f13a138274aefcd09b71fbe1ed2f96972b129d032a	143	137
+testfiles/GraYrl-Pos.merged	testfiles/attic/GraYrl-Pos.merged	saved parses	cc6a6125430f1921e442cfe2b53a7eabc4c18990d38e954a900f81d5563817ed	772	428
+testfiles/GraYrl-Pos.merged.stats	testfiles/attic/GraYrl-Pos.merged.stats	statistics	5f9eccc0a098d07f055e2377fa13ee8c370b66b008744dd890eb821b39ec347e	166	161
+testfiles/GraYrl-Pos.parsed	testfiles/attic/GraYrl-Pos.parsed	saved parses	c55979cbe918690ea667e2ed0edc0a8e4e391db39b2c34396f3450610433a58a	667	292
+testfiles/GraYrl-Pos.txt	testfiles/GraYrl-Pos.txt	source	7f7a785b4fd6ac76938598a024a22b23ea10ed658d51fd110ed142370f5c2db9	133	131
+testfiles/README-kbc-complex.md	testfiles/kbc/README-kbc-complex.md	notes	8bd5ccdd1f87d4c2edc6f1a7e7d13719acb54ae255c6595299b74b3ace2600da	36	19
+testfiles/README-kbc-np-agreement.md	testfiles/kbc/README-kbc-np-agreement.md	notes	b9d5ea536457f4079c9664c0d698b21282c96623d1053ab88853449ed6121336	139	86
+testfiles/README-kbc-np-possessives.md	testfiles/kbc/README-kbc-np-possessives.md	notes	85347aa427fd02c2c335d71e9b489eb4ffb2b112a8e17db42f38d2a6e67d75af	57	37
+testfiles/Sandalo-1995-possessives.md	testfiles/kbc/Sandalo-1995-possessives.md	notes	92da40bec3bd32c0383969f90f28de3b2740d366f11c32eb407ed136e5ca5177	57	35
+testfiles/check.py	testfiles/attic/check.py	script	e79181509fc419a4458bd18b619deae61644d96dcb221958d7e68279ea657eed	47	42
+testfiles/extract-kbc-complex.py	testfiles/kbc/extract-kbc-complex.py	script	692109faad8431cda18650ded18349a53e1851da44eeb1ecb0f05875683a1b66	58	52
+testfiles/kbc-complex-results.tsv	testfiles/attic/kbc-complex-results.tsv	saved output	e75f617dd1fa404a7ef470f324486128192c1b21d6cce63409c656b765e407fb	68	68
+testfiles/kbc-complex-sources.tsv	testfiles/kbc/kbc-complex-sources.tsv	fixture	0b930261c1b52c43b0ddf54e62451d26df83a64901afb360ecbddd991425520b	42	42
+testfiles/kbc-complex.tsv	testfiles/kbc/kbc-complex.tsv	fixture	f5feb959458cebc3c85eda9c4a80607b6c360b1d8546e0f18231c529f6a3cb58	68	68
+testfiles/kbc-n-initial.tsv	testfiles/kbc/kbc-n-initial.tsv	fixture	d0d5fefbe5e074d991e552be332e9e282d3f3e57baae2d31f5fbb60e0f330f9c	49	49
+testfiles/kbc-np-agreement-results.tsv	testfiles/attic/kbc-np-agreement-results.tsv	saved output	0954ed264b28def5ac3a24748bbab6e812f46f7a9eb7c6db3224df9f3d7fc259	204	204
+testfiles/kbc-np-agreement.tsv	testfiles/kbc/kbc-np-agreement.tsv	fixture	93ad3319a4850d05a07a60cf9a087baa1168215d6ae670f7d282917ae2d8c6f3	204	204
+testfiles/kbc-np-determiners.gfs	testfiles/kbc/kbc-np-determiners.gfs	commands	a0418923e3bc46ffc22c020860f245c250c74332c2533b93316a043d7329f375	26	26
+testfiles/kbc-np-determiners.tsv	testfiles/kbc/kbc-np-determiners.tsv	fixture	58306db7faa86edfdd3fd4a5d844b96b6158e8f3236176e36b6efd9e46e49d58	97	97
+testfiles/kbc-np-possessives-results.tsv	testfiles/attic/kbc-np-possessives-results.tsv	saved output	1f162324586fd92d6b63fbcc5d679d195094686e1c0f115cd3509ca259c2185b	54	54
+testfiles/kbc-np-possessives.tsv	testfiles/kbc/kbc-np-possessives.tsv	fixture	2d36ad9f59bf6eae8602be82df38ca4dcbc89777fc7ccd663e5c9f1ac5273519	54	54
+testfiles/kbc-possessive-candidates.tsv	testfiles/kbc/kbc-possessive-candidates.tsv	fixture	8c5215852a09ff17606dfa8f76169d5bf1dd23b49bf5c811195e852be3143c78	49	49
+testfiles/local-complex.tsv	testfiles/attic/local-complex.tsv	saved output	e75f617dd1fa404a7ef470f324486128192c1b21d6cce63409c656b765e407fb	68	68
+testfiles/test-kbc-complex.py	testfiles/kbc/test-kbc-complex.py	script	5f1cd62ba92356411f3d0987fbc910b4f92b6b7a738940c4dac4b069c5e8bbe4	90	81
+testfiles/test-kbc-metaparadigms.sh	testfiles/kbc/test-kbc-metaparadigms.sh	runner	259088b627db83bcdb4aad75ddc7dfe9b7ec17d7ea4b88ed3887d640866fd431	197	177
+testfiles/test-kbc-np-agreement.py	testfiles/kbc/test-kbc-np-agreement.py	script	f101614e72dd969fba6b77fc420e7684c91cb5973186cb05e371bdc421ed0173	68	66
+testfiles/test-kbc-np-determiners.sh	testfiles/kbc/test-kbc-np-determiners.sh	runner	4a711362961e10b59d9937d0ce2f87c7a6596676e5e361c9773cdafa71c78468	42	40
+testfiles/test-kbc-np-possessives.py	testfiles/kbc/test-kbc-np-possessives.py	script	2d186e4b5ab702815ecdf60ab7543a3fcad8d81c6a0d0590623c0eaf03c1a7c9	68	66
+testfiles/test-kbc-possessive-paradigms.sh	testfiles/kbc/test-kbc-possessive-paradigms.sh	runner	dd5fd1150865c2bd81c164bcc5e4630e394b5d046e86cab7083566e6eaa40ef8	7	6
+testfiles/test-kbc-reverse.py	testfiles/kbc/test-kbc-reverse.py	script	91c6af216688fadb26c17a40accf33229034e2cf9778904a64972e96e49dc78d	53	48
+treebank/GraYrl-GraEng.txt	treebank/GraYrl-GraEng.txt	historical treebank	70dfab1a431846b9778bc9bbabbf36f474719c115f09a136fb2bfcb1c916b5a6	1300	495
+treebank/GraYrl-GraPor.txt	treebank/GraYrl-GraPor.txt	historical treebank	194b1c18276b0572a2205ea4f2073774f2e51a4cebb13eead2b69436c575db0e	1300	565
+treebank/GraYrl-Pos.errors	treebank/GraYrl-Pos.errors	historical treebank	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0
+treebank/GraYrl-Pos.gfs	treebank/GraYrl-Pos.gfs	historical treebank	6453af9c3f3fd72f6ef587a1db7cc2e1b9f4f8cb93613b3828f28f90c47bf9f6	244	244
+treebank/GraYrl-Pos.merged	treebank/GraYrl-Pos.merged	historical treebank	a32ccbf621db33ce49a022b881113fda9cdb68d3c8151af0a230ce485b3e2702	1300	744
+treebank/GraYrl-Pos.merged.stats	treebank/GraYrl-Pos.merged.stats	historical treebank	d5ebfa76557e95734d64aa2f4fdb136d3bf4df3ef42e7bb2609fde206fa00856	269	264
+treebank/GraYrl-Pos.parsed	treebank/GraYrl-Pos.parsed	historical treebank	57fa0ed7555c553c4818c41b34a34e9616addc045d7446121348c434717798a2	814	501
+treebank/GraYrl-Pos.txt	treebank/GraYrl-Pos.txt	historical treebank	5557e09fd11017d07e8438e96c9c13336c8a9d09a1c0d5ecf41952634f04642a	243	243

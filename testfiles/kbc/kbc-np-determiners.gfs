@@ -3,6 +3,10 @@ i -retain GraPor.gf
 i -retain GraYrl.gf
 i -retain GraKbc.gf
 -- Generate: gendered singular forms; one plural form for both genders.
+l -all -lang=GraKbc (mkItemNonDeitic (ClassifierSG GoingAway (mkKind Lake)))
+l -all -lang=GraKbc (mkItemNonDeitic (ClassifierSG GoingAway (mkKind Canoe)))
+l -all -lang=GraKbc (mkItemNonDeitic (ClassifierPL GoingAway (mkKind Egg)))
+l -all -lang=GraKbc (mkItemNonDeitic (ClassifierPL GoingAway (mkKind Stone)))
 l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Lake)))
 l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind Canoe)))
 l -all -lang=GraKbc (mkItemNonDeitic (ThePL (mkKind Egg)))
@@ -14,6 +18,8 @@ l -all -lang=GraKbc (mkItemNonDeitic (TheSG (mkKind_ (Poss_ His House))))
 p -cat=Item -lang=GraKbc "liGeladi"
 p -cat=Item -lang=GraKbc "niwatece"
 p -cat=Item -lang=GraKbc "nigetedi"
+p -cat=Item -lang=GraKbc "weiigi"
+p -cat=Item -lang=GraKbc "wetiadi"
 -- Overt classifiers remain parseable.
 p -cat=Item -lang=GraKbc "ijo weiigi"
 p -cat=Item -lang=GraKbc "ajo niwatece"

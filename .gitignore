@@ -10,3 +10,4 @@
 output.*
 *.tgz
 .~lock.*
+/testfiles/results/

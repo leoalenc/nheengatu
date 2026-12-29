@@ -50,8 +50,8 @@ git apply /path/to/n-initial.patch
 The archive also includes a standalone snapshot. From its extracted root, run
 
 ```bash
-python3 testfiles/test-kbc-complex.py --data testfiles/kbc-n-initial.tsv
-python3 testfiles/test-kbc-complex.py
+python3 testfiles/kbc/test-kbc-complex.py --data testfiles/kbc/kbc-n-initial.tsv
+python3 testfiles/kbc/test-kbc-complex.py
 ```
 
 GF 3.12 passed 48 targeted parsing checks and all 45 scored complex NP checks, with 22 unscored observations. Positive tests require the specified tree and allow additional readings. The reports record all returned trees. A successful test checks the implementation against the stated predictions, without independently validating their linguistic acceptability.

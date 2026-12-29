@@ -12,7 +12,7 @@ import tempfile
 
 here = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--grammar', type=Path, default=here.parent / 'grammar')
+parser.add_argument('--grammar', type=Path, default=here.parent.parent / 'grammar')
 parser.add_argument('--data', type=Path, default=here / 'kbc-complex.tsv')
 parser.add_argument('--report', type=Path)
 parser.add_argument('--verbose', action='store_true')

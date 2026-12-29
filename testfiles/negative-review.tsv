@@ -1,0 +1,172 @@
+id	status	control	violation
+yrl-n001	test	yrl-p063	incomplete predication
+yrl-n002	test	yrl-p007	pronoun selection
+yrl-n003	test	yrl-p056	dependent vs independent form
+yrl-n004	test	yrl-p012	dependent vs independent form
+yrl-n005	test	yrl-p027	postposition and relational prefix
+yrl-n006	review-accepted	yrl-p019	possessor marking
+yrl-n007	review-accepted	yrl-p116	possessor marking
+yrl-n008	test	yrl-p036	incomplete predication
+yrl-n009	test	yrl-p082	incomplete predication
+yrl-n010	test	yrl-p038	incomplete predication
+yrl-n011	test	yrl-p091	copula agreement
+yrl-n012	test	yrl-p116	incomplete predication
+yrl-n013	test	yrl-p128	postposition and relational prefix
+yrl-n014	test	yrl-p063	person or number agreement
+yrl-n015	test	yrl-p063	copula or constituent order
+yrl-n016	review-lexicon	yrl-p065	dependent vs independent form
+yrl-n017	review-lexicon	yrl-p066	dependent vs independent form
+yrl-n018	test	yrl-p085	demonstrative placement and predication
+yrl-n019	test	yrl-p009	postposition without complement
+yrl-n020	test	yrl-p010	person or number agreement
+yrl-n021	test	yrl-p011	person or number agreement
+yrl-n022	test	yrl-p004	dependent vs independent form
+yrl-n023	test	yrl-p001	dependent vs independent form
+yrl-n024	test	yrl-p004	dependent vs independent form
+yrl-n025	test	yrl-p006	person or number agreement
+yrl-n026	test	yrl-p006	person or number agreement
+yrl-n027	test	yrl-p006	person or number agreement
+yrl-n028	test	yrl-p006	person or number agreement
+yrl-n029	test	yrl-p006	negation and agreement
+yrl-n030	test	yrl-p006	negation and agreement
+yrl-n031	test	yrl-p006	negation and agreement
+yrl-n032	test	yrl-p024	person agreement
+yrl-n033	test	yrl-p092	dependent vs independent form
+yrl-n034	test	yrl-p124	possessive marking and predicate context
+yrl-n035	test	yrl-p098	possessive prefix
+yrl-n036	test	yrl-p092	dependent vs independent form
+yrl-n037	test	yrl-p124	dependent vs independent form
+yrl-n038	test	yrl-p098	possessive prefix
+yrl-n039	test	yrl-p132	postposition and pronoun
+yrl-n040	test	yrl-p017	copula agreement
+yrl-n041	test	yrl-p015	copula or constituent order
+yrl-n042	test	yrl-p008	copula position
+yrl-n043	test	yrl-p020	dependent vs independent form
+yrl-n044	test	yrl-p020	dependent vs independent form
+yrl-n045	test	yrl-p020	dependent vs independent form
+yrl-n046	test	yrl-p021	person or number agreement
+yrl-n047	test	yrl-p027	postposition and pronoun
+yrl-n048	test	yrl-p026	postposition and relational prefix
+yrl-n049	test	yrl-p026	postposition and relational prefix
+yrl-n050	test	yrl-p027	postposition and relational prefix
+yrl-n051	test	yrl-p027	postposition or possession
+yrl-n052	test	yrl-p027	postposition or possession
+yrl-n053	test	yrl-p026	postposition and pronoun
+yrl-n054	test	yrl-p026	postposition and relational prefix
+yrl-n055	test	yrl-p032	negative marker before unmarked dependent form
+yrl-n056	test	yrl-p033	negative marker before unmarked dependent form
+yrl-n057	test	yrl-p034	negative marker before unmarked dependent form
+yrl-n058	test	yrl-p035	negative marker before unmarked dependent form
+yrl-n059	test	yrl-p032	negative marker and predicate form
+yrl-n060	test	yrl-p033	negative marker and predicate form
+yrl-n061	test	yrl-p034	negative marker and predicate form
+yrl-n062	test	yrl-p035	negative marker and predicate form
+yrl-n063	test	yrl-p027	postposition and relational prefix
+yrl-n064	test	yrl-p027	postposition and relational prefix
+yrl-n065	test	yrl-p032	negation placement or form
+yrl-n066	test	yrl-p033	negation placement or form
+yrl-n067	test	yrl-p034	negation placement or form
+yrl-n068	test	yrl-p035	negation placement or form
+yrl-n069	test	yrl-p029	dependent vs independent form
+yrl-n070	test	yrl-p030	dependent vs independent form
+yrl-n071	test	yrl-p027	locative complement or copula
+yrl-n072	test	yrl-p027	locative complement or copula
+yrl-n073	test	yrl-p027	locative complement or copula
+yrl-n074	test	yrl-p031	postposition without complement
+yrl-n075	test	yrl-p033	person or number agreement
+yrl-n076	alias:yrl-n059	yrl-p032	dependent vs independent form
+yrl-n077	alias:yrl-n060	yrl-p033	dependent vs independent form
+yrl-n078	test	yrl-p033	negation and agreement
+yrl-n079	test	yrl-p033	negation and agreement
+yrl-n080	test	yrl-p039	predicate person marking
+yrl-n081	test	yrl-p039	predicate person marking
+yrl-n082	test	yrl-p037	copula or constituent order
+yrl-n083	test	yrl-p037	copula or constituent order
+yrl-n084	test	yrl-p039	dependent vs independent form
+yrl-n085	test	yrl-p039	dependent vs independent form
+yrl-n086	test	yrl-p039	person or number agreement
+yrl-n087	test	yrl-p041	person or number agreement
+yrl-n088	test	yrl-p044	person or number agreement
+yrl-n089	test	yrl-p044	person or number agreement
+yrl-n090	test	yrl-p041	missing person marker
+yrl-n091	test	yrl-p044	missing person marker
+yrl-n092	test	yrl-p042	missing person marker
+yrl-n093	test	yrl-p041	person or number agreement
+yrl-n094	test	yrl-p044	copula or constituent order
+yrl-n095	test	yrl-p043	copula or constituent order
+yrl-n096	test	yrl-p044	copula or constituent order
+yrl-n097	test	yrl-p049	person or number agreement
+yrl-n098	test	yrl-p051	person or number agreement
+yrl-n099	test	yrl-p049	person or number agreement
+yrl-n100	test	yrl-p051	person or number agreement
+yrl-n101	test	yrl-p050	person or number agreement
+yrl-n102	test	yrl-p052	person or number agreement
+yrl-n103	test	yrl-p050	missing person marker
+yrl-n104	test	yrl-p052	missing person marker
+yrl-n105	test	yrl-p054	relational form in possessive construction
+yrl-n106	test	yrl-p055	relational form in possessive construction
+yrl-n107	test	yrl-p054	relational form in possessive construction
+yrl-n108	test	yrl-p055	relational form in possessive construction
+yrl-n109	test	yrl-p078	person or number agreement
+yrl-n110	test	yrl-p077	dependent vs independent form
+yrl-n111	test	yrl-p078	dependent vs independent form
+yrl-n112	test	yrl-p079	postposition and relational prefix
+yrl-n113	test	yrl-p082	person or number agreement
+yrl-n114	test	yrl-p082	copula or constituent order
+yrl-n115	test	yrl-p082	copula or constituent order
+yrl-n116	test	yrl-p126	negative marker and predicate form
+yrl-n117	test	yrl-p086	person or number agreement
+yrl-n118	test	yrl-p087	dependent vs independent form
+yrl-n119	test	yrl-p088	dependent vs independent form
+yrl-n120	test	yrl-p123	dependent vs independent form
+yrl-n121	test	yrl-p124	dependent vs independent form
+yrl-n122	test	yrl-p102	dependent vs independent form
+yrl-n123	test	yrl-p102	dependent vs independent form
+yrl-n124	test	yrl-p111	dependent vs independent form
+yrl-n125	test	yrl-p118	dependent predicate without person marker
+yrl-n126	test	yrl-p120	dependent predicate without person marker
+yrl-n127	test	yrl-p121	dependent predicate without person marker
+yrl-n128	test	yrl-p102	postposition and relational prefix
+yrl-n129	test	yrl-p102	postposition and relational prefix
+yrl-n130	test	yrl-p094	postposition and relational prefix
+yrl-n131	test	yrl-p094	postposition and relational prefix
+yrl-n132	test	yrl-p095	postposition and relational prefix
+yrl-n133	test	yrl-p096	postposition and relational prefix
+yrl-n134	test	yrl-p098	possessor marking
+yrl-n135	test	yrl-p099	postposition and relational prefix
+yrl-n136	test	yrl-p104	postposition and relational prefix
+yrl-n137	test	yrl-p102	postposition and relational prefix
+yrl-n138	test	yrl-p103	postposition and relational prefix
+yrl-n139	review-lexicon	yrl-p093	unidentified s
+yrl-n140	alias:yrl-n136	yrl-p104	postposition and relational prefix
+yrl-n141	test	yrl-p108	postposition and relational prefix
+yrl-n142	test	yrl-p111	postposition and relational prefix
+yrl-n143	test	yrl-p113	person or number agreement
+yrl-n144	review-lexicon	yrl-p092	dependent vs independent form
+yrl-n145	test	yrl-p102	possessor marking
+yrl-n146	test	yrl-p093	possessor marking
+yrl-n147	test	yrl-p094	possessor marking
+yrl-n148	test	yrl-p097	possessor marking
+yrl-n149	test	yrl-p096	possessor marking
+yrl-n150	test	yrl-p097	possessor marking
+yrl-n151	test	yrl-p097	possessor marking
+yrl-n152	test	yrl-p105	possessor marking
+yrl-n153	test	yrl-p101	possessor marking
+yrl-n154	test	yrl-p102	possessor marking
+yrl-n155	test	yrl-p102	possessor marking
+yrl-n156	test	yrl-p107	possessor marking
+yrl-n157	test	yrl-p108	possessor marking
+yrl-n158	test	yrl-p112	dependent vs independent form
+yrl-n159	test	yrl-p113	dependent vs independent form
+yrl-n160	test	yrl-p092	dependent vs independent form
+yrl-n161	test	yrl-p093	dependent vs independent form
+yrl-n162	test	yrl-p100	possessive and relational prefixes
+yrl-n163	test	yrl-p104	possessive and relational prefixes
+yrl-n164	test	yrl-p105	dependent vs independent form
+yrl-n165	test	yrl-p106	dependent vs independent form
+yrl-n166	test	yrl-p092	dependent vs independent form
+yrl-n167	test	yrl-p114	postposition and relational prefix
+yrl-n168	test	yrl-p117	postposition and relational prefix
+yrl-n169	test	yrl-p122	postposition and relational prefix
+yrl-n170	test	yrl-p126	dependent vs independent form
+yrl-n171	alias:yrl-n116	yrl-p126	dependent vs independent form

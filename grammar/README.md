@@ -56,12 +56,12 @@ Unresolved lexical and plural forms remain marked as TODO.
 From the bundle root, run either the descriptive name or the backward-compatible
 name used by the earlier regression suite:
 
-    GF=/path/to/gf ./testfiles/test-kbc-metaparadigms.sh
-    GF=/path/to/gf ./testfiles/test-kbc-possessive-paradigms.sh
+    GF=/path/to/gf ./testfiles/kbc/test-kbc-metaparadigms.sh
+    GF=/path/to/gf ./testfiles/kbc/test-kbc-possessive-paradigms.sh
 
 For example, if GF is on PATH, run:
 
-    ./testfiles/test-kbc-metaparadigms.sh
+    ./testfiles/kbc/test-kbc-metaparadigms.sh
 
 Both script names run the same suite; the older possessive-paradigms name is a
 small wrapper around the metaparadigms test. The updated suite retains every

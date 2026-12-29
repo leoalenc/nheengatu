@@ -2,7 +2,7 @@
 set -euo pipefail
 
 TEST_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-PROJECT_ROOT=$(cd "$TEST_DIR/.." && pwd)
+PROJECT_ROOT=$(cd "$TEST_DIR/../.." && pwd)
 GRAMMAR_DIR="$PROJECT_ROOT/grammar"
 GF=${GF:-gf}
 if ! command -v "$GF" >/dev/null 2>&1; then
@@ -23,7 +23,7 @@ expect() {
   fi
 }
 expect 'ijo weiigi'
-expect 'mkItemNonDeitic (That (mkKind Canoe))'
+expect 'mkItemNonDeitic (ClassifierSG GoingAway (mkKind Canoe))'
 expect 'ijoa nigetedi'
 expect 'ijoa wetiadi'
 expect 'niwatece'
@@ -39,4 +39,4 @@ expect 'ThePL (mkKind Stone)'
 expect 'a casa dela'
 expect 'a casa dele'
 expect 'a canoa'
-echo "PASS: overt and silent determiners parse; TheSG agrees with noun gender, ThePL is neutralized, and silent Kadiwéu NPs translate to Portuguese."
+echo "PASS: overt and silent determiners parse; GoingAway agrees with noun gender, plural is neutralized, and silent Kadiwéu NPs translate to Portuguese."

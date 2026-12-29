@@ -2,7 +2,7 @@
 set -euo pipefail
 
 TEST_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-PROJECT_ROOT=$(cd "$TEST_DIR/.." && pwd)
+PROJECT_ROOT=$(cd "$TEST_DIR/../.." && pwd)
 if [[ -f "$PROJECT_ROOT/grammar/GraKbc.gf" ]]; then
   GRAMMAR_DIR="$PROJECT_ROOT/grammar"
 else

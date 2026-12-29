@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Check Kadiwéu possessive NPs and bound roots."""
+"""Check singular agreement and report independent number observations."""
 import argparse
 import csv
 import os
@@ -11,8 +11,8 @@ import tempfile
 
 here = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--grammar", type=Path, default=here.parent / "grammar")
-parser.add_argument("--data", type=Path, default=here / "kbc-np-possessives.tsv")
+parser.add_argument("--grammar", type=Path, default=here.parent.parent / "grammar")
+parser.add_argument("--data", type=Path, default=here / "kbc-np-agreement.tsv")
 parser.add_argument("--report", type=Path, help="Save every result and GF response as TSV")
 parser.add_argument("--verbose", action="store_true")
 args = parser.parse_args()
@@ -49,7 +49,7 @@ with tempfile.TemporaryDirectory() as build:
             raise SystemExit(f"Unexpected GF response for {phrase!r}: {output!r}")
         if expected == "observe":
             status = "OBS"
-        elif expected == actual and case.get("required_tree", "") in output:
+        elif expected == actual:
             passed += 1
             status = "PASS"
         else:
