@@ -166,8 +166,7 @@ for lang in ("Por", "Yrl"):
                     errors.append(k)
             elif not ts:
                 print(k, "unparsed positive", s)
-                if k not in {"por-p041", "por-p044", "por-p087", "por-p090"}:
-                    errors.append(k)
+                errors.append(k)
             byid[k] = dict(
                 r,
                 text=s,
@@ -188,6 +187,59 @@ for lang in ("Por", "Yrl"):
         if sign == "Pos":
             sets[lang] = {t for d in D[name] for t in d["trees"]}
 require(len(byid) == len(idx), "Orphan index row")
+
+
+def check_their():
+    # Their indexes the possessor. Neither gender nor number of the head
+    # changes the spelling of the postnominal prepositional phrase.
+    for noun, forms in (("Path", ("o caminho", "os caminhos")),
+                        ("House", ("a casa", "as casas"))):
+        for number, head in zip(("SG", "PL"), forms):
+            tree = f"mkItemNonDeitic (The{number} (mkKind_ (Poss_ Their {noun})))"
+            variants = batch(["l -all -lang=GraPor " + tree])[0]
+            # Item includes oblique case forms as well as the citation form.
+            for pronoun in ("deles", "delas"):
+                text = head + " " + pronoun
+                require(text in variants, "Missing realization: " + text)
+                parses = batch([f'p -cat=Item -lang=GraPor "{text}"'])[0]
+                require(tree in parses, "Missing analysis: " + text)
+                det, stem = head.split()
+                bad = f"{det} {pronoun} {stem}"
+                rejected = batch([f'p -cat=Item -lang=GraPor "{bad}"'])[0]
+                failures = ("The parser failed", "The sentence is not complete")
+                require(
+                    rejected and all(line.startswith(failures) for line in rejected),
+                    "Accepted " + bad,
+                )
+            require(all(v.endswith((" deles", " delas")) for v in variants),
+                    f"Unexpected Their forms: {variants}")
+
+    for noun, first in (("Language", 41), ("Word", 87)):
+        for offset in (0, 3):
+            for control in (False, True):
+                key = f"por-p{first + offset + int(control):03}"
+                kind = f"mkKind {noun}" if control else f"mkKind_ (Poss_ Their {noun})"
+                tree = (
+                    "Pred Yes (Poss (mkPsorNP (TheSG (mkKind_ (Poss_ YourSG Brother_Of_Woman)))) "
+                    f"(TheSG ({kind}))) (IndLevelState (mkPropQual Beautiful))"
+                )
+                require(tree in byid[key]["trees"], "Missing possessive analysis: " + key)
+    # Picture currently lexicalizes retrato, not quadro. The tree keeps both
+    # referents but leaves authorship and ownership to the context (#15).
+    phrase = "o retrato dele do teu irmão"
+    target = (
+        "Poss (mkPsorNP (TheSG (mkKind_ (Poss_ YourSG Brother_Of_Woman)))) "
+        "(TheSG (mkKind_ (Poss_ His Picture)))"
+    )
+    analyses, forms = batch([
+        f'p -cat=Item -lang=GraPor "{phrase}"',
+        "l -all -lang=GraPor " + target,
+    ])
+    require(target in analyses and phrase in forms, "Double modifier: " + phrase)
+    print("GraPor: 8 Their round trips, 8 negative NPs, 8 clauses and Picture passed")
+
+
+check_their()
 dump("inputs.json", byid)
 dump(
     "source-summary.json",
@@ -298,7 +350,7 @@ def unpack(t):
 
 if (
     args.direct
-    or fingerprint != "2d490530b056103ae1e596bc013ca34e60a74b3e762ca6ee0dde79cf427bc89c"
+    or fingerprint != "54f4eb1985d9726f3732d1e0362086038cbecd9547aafec689589f0f8dd19d9c"
 ):
     V = lin(T)
 else:

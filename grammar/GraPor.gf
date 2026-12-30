@@ -85,7 +85,7 @@ concrete GraPor of Lex = open Oper, OperPor in {
     His = mkPossPron "dele" Prep;
     Her = mkPossPron "dela" Prep;
     Its = mkPossPron "dele" Prep;
-    Their = mkPossPron ("deles"|"delas");
+    Their = mkPossPron ("deles"|"delas") Prep;
 
 {-
     Mod quality kind = let gend : Gender = kind.g ;
