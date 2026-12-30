@@ -78,7 +78,12 @@ for name, ss in origins.items():
 neg = script("GraYrl-Neg.gfs")
 audit = read(base / "negative-review.tsv")
 require(len(neg) == len(audit) == 171, "negative inventory length")
-for r, s in zip(audit, neg):
+for i, (r, s) in enumerate(zip(audit, neg), 1):
+    require(r["id"] == f"yrl-n{i:03}", "Historical negative ID mismatch")
+    if r["status"] == "retired":
+        require(r["id"] not in cases and norm(s) not in cases.values(), r["id"])
+        require(r["control"] in cases, "Missing control for " + r["id"])
+        continue
     k = r["status"].split(":")[1] if r["status"].startswith("alias:") else r["id"]
     require(norm(s) == cases[k], k)
 print(

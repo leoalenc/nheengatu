@@ -20,9 +20,11 @@ The canoe example has the same attachment alternatives. Each family accounts for
 
 The runner also verifies a plain nominal-possessor analysis in each additional control and excludes that tree in the corresponding indexed input. GF lacks referent indices here. A tree with Her and Woman cannot establish whether the two are coreferential. This is a structural regression, not a semantic coreference test. Optional doubling remains deferred to #33. The double-modifier regression from #15 remains independent.
 
-## Four lexical diagnostics
+## Four retired lexical cases
 
-The runner requires the exact unknown token, no parse, and the paired positive after substitution. None counts as a known-vocabulary syntactic rejection.
+The original #32 evaluation recorded four rejections caused by unknown tokens. These IDs remain in the historical audit and are excluded from the canonical suite. All four positive controls remain active.
+
+Marcel Twardowsky Ávila (2021), *Proposta de dicionário nheengatu-português*, corrected edition, pp. 321–322 (PDF 323–324), lists *imbiú (t, r, x)*. The cross-references on pp. 662, 756 and 836 give *rimbiú*, *timbiú* and *ximbiú*. Historical variation in *embiú* and *emiú* does not establish *simbiú* as a current entry. Retain the existing Food paradigm. This is an orthographic choice for GrammKYP, not a judgment about all varieties.
 
 | ID | Unknown token | Positive control | Additional evidence |
 |---|---|---|---|
@@ -33,4 +35,4 @@ The runner requires the exact unknown token, no parse, and the paired positive a
 
 The two Maria controls also appear as [Alencar2021:0:0:15 and 16 in UD](https://github.com/UniversalDependencies/UD_Nheengatu-CompLin/blob/b448d602ffc1ffd97fc57d0085a37322cda441fe/yrl_complin-ud-test.conllu#L800-L823). Footnote 14 of Alencar (2021), p. 1731, entertains s-imbiú under an assumption of free spelling variation. The current Food paradigm uses timbiú, rimbiú and ximbiú. The x-spelling probes check the third-person analysis explicitly. The Maria variants admit a second possessive expression. The three original spellings therefore cannot all be classified as purely syntactic failures.
 
-For yrl-n139, compare the treatment of upé and supé on p. 1745, especially (89). The current locative takes i in this control. There is insufficient evidence that the isolated s was a transcription error. Retain the original segmentation. The spelling probes are diagnostics only and contribute no extra rows to the canonical inventory.
+For yrl-n139, compare the treatment of upé and supé on p. 1745, especially (89). The current locative takes i in this control. There is insufficient evidence that the isolated s was a transcription error. Preserve the original segmentation in the archive. The two Maria probes are generated from yrl-p065 and yrl-p066 by substituting ximbiú for rimbiú. Each yields 56 analyses apiece for Her, His and Its at the tested revision. The runner checks both predicate types and the three pronominal alternatives. These are diagnostic observations pending linguistic review. They contribute no extra rows to the canonical inventory. The existing yrl-n166 tests rejection of se ximbiú sé without an unknown token.

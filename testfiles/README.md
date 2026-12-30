@@ -7,7 +7,7 @@ Each suite has one canonical UTF-8 text file, one sentence per line. Use Git for
 | GraPor-Pos.txt | 224 | 224 | 0 | 0 |
 | GraPor-Neg.txt | 12 | 0 | 12 | 0 |
 | GraYrl-Pos.txt | 130 | 130 | 0 | 0 |
-| GraYrl-Neg.txt | 167 | 2 | 161 | 4 |
+| GraYrl-Neg.txt | 163 | 2 | 161 | 0 |
 
 ## Running
 
@@ -20,7 +20,7 @@ python3 testfiles/provenance.py
 
 For quick source tests use `python3 testfiles/run.py`. The first command additionally runs six Kadiwéu suites in kbc/ and measures Kadiwéu generation. The older possessive shell entry point delegates to metaparadigms. The determiner fixture now explicitly tests ClassifierSG/PL GoingAway and silent TheSG/PL. No grammar changes were needed.
 
-The runner checks the ID index, duplicates, GF vocabulary, source analyses and grammatical controls. A mismatch with the expected outcome returns nonzero. See [the six special cases](negatives-32.md) for the attachment and lexical checks. The review labels describe proposed contrasts, not confirmed causes of rejection. A control may differ by multiple edits. A grammatical control must parse. Issue #15 restored por-p041, 044, 087 and 090. All Portuguese positives must now parse. The runner checks the intended tree in those cases and four controls. It also tests postnominal deles/delas and two distinct modifiers in *o retrato dele do teu irmão*. The current Picture entry lacks *quadro*. GF distinguishes the referents but leaves their semantic roles open. See #31 for the interpretation of the Nheengatu stimuli. The new Portuguese negatives test standard written agreement. No Portuguese negative file was located in the available branches or release tag. This is a starter suite.
+The runner checks the ID index, duplicates, GF vocabulary, source analyses and grammatical controls. A mismatch with the expected outcome returns nonzero. See [the negative test guide](negatives-32.md) for the attachment tests, retired forms and spelling probes. The review labels describe proposed contrasts, not confirmed causes of rejection. A control may differ by multiple edits. A grammatical control must parse. Issue #15 restored por-p041, 044, 087 and 090. All Portuguese positives must now parse. The runner checks the intended tree in those cases and four controls. It also tests postnominal deles/delas and two distinct modifiers in *o retrato dele do teu irmão*. The current Picture entry lacks *quadro*. GF distinguishes the referents but leaves their semantic roles open. See #31 for the interpretation of the Nheengatu stimuli. The new Portuguese negatives test standard written agreement. No Portuguese negative file was located in the available branches or release tag. This is a starter suite.
 
 Results are local in ignored results/. Check run-status.txt first. A source-only run does not refresh coverage files. inputs.json records every parse per stable ID. Use a tree as key in trees.json to retrieve its variants and recovery status. back.json lists reanalyses by surface. matrix.tsv reports overlapping function counts. revision.json records input digests, GF and Git metadata. Generated GFS files expect the grammar directory as working directory. Keep private reports out of Git.
 
@@ -32,7 +32,7 @@ Use cases.tsv to attach identifiers, source provenance, controls and proposed vi
 
 Inventory hashes and counts in inventory.tsv describe the original checkout. The final 133-row Nheengatu source at dce744b and its 142-row predecessor at 8c99279 have identical sets of 131 trimmed sentences. Rows 5 and 119 of the former duplicate 4 and 118. The earlier 142 GF commands map through revisions.tsv to all 131 current IDs. Rules are specific to this inventory. The historical replacement of niti by ti requires linguistic interpretation and is not a general spelling rule. The file at treebank/GraYrl-Pos.txt is v1.0.0 evidence. Its 243 rows yield 138 mappings covering all 131 IDs and 105 historical-only rows. Mapping uses text after explicit token substitutions. No correspondence between the Portuguese and Nheengatu rows is inferred from position.
 
-The 171 historical Nheengatu negatives include four aliases (76, 77, 140 and 171). Of the 167 distinct examples, 161 must fail with known vocabulary, two must preserve both attachment families and four must fail with the designated unknown token. Only the first group measures whole-string rejection with known vocabulary. See results/negative-diagnostics.json for normalized trees, missing or unexpected analyses and spelling probes. The original forms and IDs remain unchanged.
+The 171 historical Nheengatu negatives include four aliases (76, 77, 140 and 171) and four retired lexical cases (16, 17, 139 and 144). Of 163 active cases, 161 must fail with known vocabulary and two must preserve both attachment families. No unknown tokens are expected. The two additional Maria ximbiú probes are reported separately in results/negative-diagnostics.json. Retired IDs remain reserved in negative-review.tsv. Recover original texts from attic/GraYrl-Neg.gfs by command ordinal.
 
 ## Plural possessors and issue #31
 

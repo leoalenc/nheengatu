@@ -320,33 +320,32 @@ def check_yrl_negatives():
             errors.append(key)
         print(key, result["families"], len(result["normalized"]), "normalized trees")
 
-    # Probe the grammar's x- spelling without silently rewriting s- in the suite.
-    for key in ("yrl-n016", "yrl-n017", "yrl-n144"):
-        phrase = byid[key]["text"].replace("simbiú", "ximbiú")
+    # Diagnostic probes outside the canonical negative denominator.
+    # The grammar distinguishes possessive expressions, not coreference.
+    for key, control, state in (
+        ("maria-food-ind", "yrl-p065", "IndLevelState"),
+        ("maria-food-stage", "yrl-p066", "StageLevelState"),
+    ):
+        phrase = byid[control]["text"].replace("rimbiú", "ximbiú")
         trees = [t for t in parse("Yrl", [phrase])[0] if t.startswith("Pred ")]
-        if key == "yrl-n144":
-            ok = phrase == byid["yrl-n166"]["text"] and not trees
-        else:
-            state = "IndLevelState" if key == "yrl-n016" else "StageLevelState"
-            target = (
-                "Pred No (Poss (mkPsor SG Maria) (TheSG (mkKind_ (Poss_ Her Food)))) "
-                f"({state} (mkPropQual Delicious))"
-            )
-            ok = target in trees and all(
-                re.search(r"\(Poss_ (Her|His|Its) Food\)", t) for t in trees
-            )
-        report[key] = dict(probe=phrase, parses=len(trees), passed=ok)
+        readings = Counter()
+        for tree in trees:
+            match = re.search(r"\(Poss_ (Her|His|Its) Food\)", tree)
+            if match:
+                readings[match[1]] += 1
+        expected = {
+            f"Pred No (Poss (mkPsor SG Maria) (TheSG (mkKind_ (Poss_ {pro} Food)))) "
+            f"({state} (mkPropQual Delicious))"
+            for pro in ("Her", "His", "Its")
+        }
+        ok = expected.issubset(trees) and sum(readings.values()) == len(trees)
+        report[key] = dict(probe=phrase, control=control, parses=len(trees),
+                           readings=readings, passed=ok)
+        print(key, len(trees), "parses", dict(readings))
         if not ok:
             errors.append(key)
 
-    for key in ("yrl-n016", "yrl-n017", "yrl-n139", "yrl-n144"):
-        r = byid[key]
-        old, new = ("s", "i") if key == "yrl-n139" else ("simbiú", "rimbiú")
-        control = byid[r["control"]]
-        replaced = [new if w == old else w for w in r["text"].split()]
-        if replaced != control["text"].split() or r["unknown"] != [old]:
-            errors.append(key)
-        report.setdefault(key, {}).update(unknown=r["unknown"], control=r["control"])
+    require(byid["yrl-n166"]["text"] == "se ximbiú sé", "Check yrl-n166")
     dump("negative-diagnostics.json", report)
 
 
