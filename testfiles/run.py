@@ -466,13 +466,13 @@ def unpack(t):
 
 if (
     args.direct
-    or fingerprint != "f7f40437fc163c1092bf1c6f5682bf74512b66f60d9af464e1a0775f924f98dc"
+    or fingerprint != "4b4d90952a939774146e1c8da88a4ffb830850b2b104fd213d7e828dfd673a94"
 ):
     V = lin(T)
 else:
     # Standalone states lose subject agreement. Ask GF directly for
-    # personal subjects and Heavy, including its orthographic variants.
-    direct = {t for t in T if "Heavy" in t or splitargs(t)[2].startswith("mkItemDeitic")}
+    # personal subjects and predicates with person or number contrasts.
+    direct = {t for t in T if re.search(r"\b(Heavy|Happy|Red)\b", t) or splitargs(t)[2].startswith("mkItemDeitic")}
     pieces = {t: unpack(t) for t in T if t not in direct}
     whole = T
     T = sorted({a for item, pol, state, _ in pieces.values() for a in (item, state)})

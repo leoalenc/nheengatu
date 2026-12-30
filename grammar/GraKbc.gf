@@ -109,20 +109,23 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Dirty = kbcQuality "napioi" ;
     Expensive = kbcQuality "TODO_EXPENSIVE" ;
     Good = kbcQuality "TODO_GOOD" ;
-    Happy = kbcQuality "ninitibeci" ;
+    -- hil-data-2, hil-data-32 and van-data-29.
+    Happy = kbcPredicate "ninitibeci"
+      "TODO_HAPPY_1SG" "TODO_HAPPY_2SG" "ninitibeci"
+      "TODO_HAPPY_1PL" "TODO_HAPPY_2PL" "ninitibigiwaji" ;
     Hard = kbcQuality "dakake" ;
     -- UD Kadiweu-Unicamp van-data-58, hil-data-52, ped-gramm-4, van-data-39.
-    Heavy = {
-      attr = "TODO_HEAVY_ATTR" ;
-      s = \\n,p => case <n,p> of {
-        <Sg,P1> => variants {"idiwaaGadi" ; "idiwaGadi"} ;
-        <_,P3> => variants {"iwaaGadi" ; "iwaGadi"} ;
-        _ => "TODO_HEAVY_AGREEMENT"
-      }
-    } ;
+    Heavy = kbcPredicate "TODO_HEAVY_ATTR"
+      (variants {"idiwaaGadi" ; "idiwaGadi"}) "TODO_HEAVY_AGREEMENT"
+      (variants {"iwaaGadi" ; "iwaGadi"})
+      "TODO_HEAVY_AGREEMENT" "TODO_HEAVY_AGREEMENT"
+      (variants {"iwaaGadi" ; "iwaGadi"}) ;
     Hot = kbcQuality "dapicoGo" ;
     New = kbcQuality "TODO_NEW" ;
-    Red = kbcQuality "ixagodi" ;
+    -- TBP idixagodi, estar vermelho. Keep the lexical 2SG alternation.
+    Red = kbcPredicate "ixagodi"
+      "idixagodi" "Gadixagoti" "ixagodi"
+      "idixagoditiwaji" "Gadixagoditiwaji" "ixagoditiwaji" ;
     Round = kbcQuality "TODO_ROUND" ;
     Strong = kbcQuality "TODO_STRONG" ;
 

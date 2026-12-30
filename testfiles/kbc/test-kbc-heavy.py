@@ -55,3 +55,26 @@ with tempfile.TemporaryDirectory() as work:
         lines = query("l -all -lang=GraKbc " + expr)
         assert lines and all("TODO_" in line for line in lines), expr
     print("Heavy predication and agreement controls passed")
+
+    # Test the predicate separately from unresolved subject pronouns.
+    red = query("l -table -lang=GraKbc Red")
+    assert red == {
+        "s Sg P1 : idixagodi", "s Sg P2 : Gadixagoti", "s Sg P3 : ixagodi",
+        "s Pl P1 : idixagoditiwaji", "s Pl P2 : Gadixagoditiwaji",
+        "s Pl P3 : ixagoditiwaji", "attr : ixagodi",
+    }, red
+    for item, quality, sentence in [
+        ("mkItemNonDeitic (TheSG (mkKind Woman))", "Happy", "iwaalo ninitibeci"),
+        ("mkItemNonDeitic (ThePL (mkKind Woman))", "Happy", "iwaalepodi ninitibigiwaji"),
+        ("mkItemNonDeitic (ThePL (mkKind Stone))", "Red", "wetiadi ixagoditiwaji"),
+        ("mkItemDeitic I", "Red", "ee idixagodi"),
+    ]:
+        tree = predicate(item, quality=quality)
+        assert query("l -all -lang=GraKbc " + tree) == {sentence}, tree
+        assert tree in parse("Kbc", sentence), sentence
+        if item.startswith("mkItemNonDeitic (ThePL"):
+            sg = predicate(item.replace("ThePL", "TheSG"), quality=quality)
+            wrong = sentence.split()[0] + " " + next(iter(
+                query("l -lang=GraKbc " + sg))).split()[-1]
+            assert tree not in parse("Kbc", wrong), wrong
+    print("Happy and Red agreement controls passed")

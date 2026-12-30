@@ -96,3 +96,37 @@ trees complete (previously 25). The default reverse check recovers 454
 trees and leaves 1,476 pending. Completeness measures absence of gaps
 in the output. It does not establish that every classifier choice or
 translation is appropriate in context.
+
+### Property agreement audit (#25)
+
+Sources are the UD snapshot above and the TBP lexicon snapshot
+`2a2ce1f03e0ae58e70307135949cba343af0a57654e4f216cdebac6612d8f1ca`.
+The table separates attested clause forms from lexical candidates.
+It covers all 15 quality constants in GraKbc.
+
+| Quality | Evidence and decision |
+| --- | --- |
+| Heavy | Third person is invariant across number in the sample. See above. |
+| Happy | Use ninitibeci (hil-data-2) and ninitibigiwaji (hil-data-32, van-data-29). Compare the negative forms in ped-gramm-51 and hil-data-48 before choosing a positive 1SG. The lexicon's idinitibece row differs from the corpus in several cells. |
+| Red | Use the six forms listed under idixagodi ‘estar vermelho’, reading the slots as 1,2,3 SG then 1,2,3 PL. Only 3SG ixagodi is corroborated here (hil-data-62, van-data-69). Verify the slot interpretation with the lexicon editors. |
+| Hot | dapicoGo occurs with singular and plural biju subjects (hil-data-61,63). The dapicogo row has divergent spellings and transitivity. |
+| Beautiful | Compare iwaalo libiniena (hil-data-1), iwaalepodi libinienigipi (hil-data-15), libinienigi (ped-gramm-20) and libinienaGa (ped-gramm-43). Investigate nominal agreement and the controller of gender and number. Existing invariant output is provisional. |
+| Dirty | napioi is nominal in ped-gramm-45,46. Check how the verbal idapioi row relates to that analysis before importing it. |
+| Delicious | Compare lidi and lideGegi (ped-gramm-12,15) and the negative alidi (ped-gramm-11). Investigate nominal predication. |
+| Hard | The dakake row includes both hardness and cost. Verify its person forms for physical hardness. |
+| Expensive, Cheap | Compare dakake lojetedi and adakake loojedi. Inspect the price noun as agreement controller (ped-gramm-49 and the etogoli examples). |
+| Good, New, Alive | Lexical candidates ele, gela, ewikegi need independent clause tests. GraPor currently maps both Alive and Hard to duro. Check vivo separately. |
+| Strong | Check whether idoniciwadi ‘estar firme, estar forte’ covers the intended contexts. |
+| Round | No secure paradigm identified in this pass. |
+
+The shared operation kbcPredicate wraps mkIrrVerb and keeps the
+attributive form independent. It selects explicit forms. Deriving
+plurals automatically from a singular would give incompatible predictions
+for Heavy, Happy and Red. The 1SG idi- versus 3SG i- correspondence in
+Heavy and Red is worth testing on held-out verbs before generalization.
+Existing attributive entries have not been validated by this audit.
+
+The regression uses constructed clauses for the Red 1SG and 3PL
+and the Happy plural with an overt noun. It tests GF generation and
+parsing, including rejection of the intended plural tree with a singular
+predicate. These checks do not constitute independent corpus attestations.

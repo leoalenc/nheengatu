@@ -305,6 +305,13 @@ resource OperKbc = open Oper, Prelude in {
     kbcPossessorPossessum : Str -> Str -> Str =
       \possessor,possessum -> possessor ++ possessum | possessum ++ possessor ;
 
+    -- Keep attributive realization independent of predicate agreement.
+    -- The six principal forms follow Oper.mkIrrVerb (SG then PL, P1..P3).
+    kbcPredicate : (_,_,_,_,_,_,_ : Str) -> KBC_QUAL =
+      \attrForm,s1,s2,s3,p1,p2,p3 -> {
+        attr = attrForm ; s = mkIrrVerb s1 s2 s3 p1 p2 p3
+      } ;
+
     kbcQuality : Str -> KBC_QUAL =
       \form -> {attr = form ; s = table {_ => table {
         P3 => form ; _ => "TODO_AGREEMENT" ++ form
