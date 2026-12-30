@@ -4,8 +4,8 @@ yrl-n002	test	yrl-p007	pronoun selection
 yrl-n003	test	yrl-p056	dependent vs independent form
 yrl-n004	test	yrl-p012	dependent vs independent form
 yrl-n005	test	yrl-p027	postposition and relational prefix
-yrl-n006	review-accepted	yrl-p019	possessor marking
-yrl-n007	review-accepted	yrl-p116	possessor marking
+yrl-n006	attachment	yrl-p019	exclude single-possessor analysis; preserve two attachments
+yrl-n007	attachment	yrl-p116	exclude single-possessor analysis; preserve two attachments
 yrl-n008	test	yrl-p036	incomplete predication
 yrl-n009	test	yrl-p082	incomplete predication
 yrl-n010	test	yrl-p038	incomplete predication
@@ -14,8 +14,8 @@ yrl-n012	test	yrl-p116	incomplete predication
 yrl-n013	test	yrl-p128	postposition and relational prefix
 yrl-n014	test	yrl-p063	person or number agreement
 yrl-n015	test	yrl-p063	copula or constituent order
-yrl-n016	review-lexicon	yrl-p065	dependent vs independent form
-yrl-n017	review-lexicon	yrl-p066	dependent vs independent form
+yrl-n016	lexical	yrl-p065	simbiú outside inventory; contrast rimbiú and probe ximbiú
+yrl-n017	lexical	yrl-p066	simbiú outside inventory; contrast rimbiú and probe ximbiú
 yrl-n018	test	yrl-p085	demonstrative placement and predication
 yrl-n019	test	yrl-p009	postposition without complement
 yrl-n020	test	yrl-p010	person or number agreement
@@ -137,12 +137,12 @@ yrl-n135	test	yrl-p099	postposition and relational prefix
 yrl-n136	test	yrl-p104	postposition and relational prefix
 yrl-n137	test	yrl-p102	postposition and relational prefix
 yrl-n138	test	yrl-p103	postposition and relational prefix
-yrl-n139	review-lexicon	yrl-p093	unidentified s
+yrl-n139	lexical	yrl-p093	isolated s before upé; contrast i
 yrl-n140	alias:yrl-n136	yrl-p104	postposition and relational prefix
 yrl-n141	test	yrl-p108	postposition and relational prefix
 yrl-n142	test	yrl-p111	postposition and relational prefix
 yrl-n143	test	yrl-p113	person or number agreement
-yrl-n144	review-lexicon	yrl-p092	dependent vs independent form
+yrl-n144	lexical	yrl-p092	simbiú outside inventory; contrast rimbiú and probe ximbiú
 yrl-n145	test	yrl-p102	possessor marking
 yrl-n146	test	yrl-p093	possessor marking
 yrl-n147	test	yrl-p094	possessor marking

@@ -370,8 +370,8 @@ yrl-n002	GraYrl-Neg.txt	2	510a8ce2321e8af284f85f2922cba0a20d009b90b3f111309bac5f
 yrl-n003	GraYrl-Neg.txt	3	5f6c60c1395051488d760eb654cbe7c053b2f6d8d2a50ef6f54d70d48741650f	GraYrl-Neg.txt:3	yrl-p056	dependent vs independent form
 yrl-n004	GraYrl-Neg.txt	4	b71edd038f1a6a3c3bc7feb8e3da81fadf68e16a12c4bd658862da8daa317446	GraYrl-Neg.txt:4	yrl-p012	dependent vs independent form
 yrl-n005	GraYrl-Neg.txt	5	1c2b682381d9da319addd32de7b511631e52188cf8f1eddad6a2c6e3a08086cb	GraYrl-Neg.txt:5	yrl-p027	postposition and relational prefix
-yrl-n006	GraYrl-Neg.txt	6	d3dbd5eb06ee55b6ea153cdba1d1bee8b4dca0666a050c37dd31d726419ba4f1	GraYrl-Neg.txt:6	yrl-p019	possessor marking
-yrl-n007	GraYrl-Neg.txt	7	2c8f5dc04578c8e1eff22462ec79eaab2ed26f208a801c757193808933f50c6d	GraYrl-Neg.txt:7	yrl-p116	possessor marking
+yrl-n006	GraYrl-Neg.txt	6	d3dbd5eb06ee55b6ea153cdba1d1bee8b4dca0666a050c37dd31d726419ba4f1	GraYrl-Neg.txt:6	yrl-p019	exclude single-possessor analysis; preserve two attachments
+yrl-n007	GraYrl-Neg.txt	7	2c8f5dc04578c8e1eff22462ec79eaab2ed26f208a801c757193808933f50c6d	GraYrl-Neg.txt:7	yrl-p116	exclude single-possessor analysis; preserve two attachments
 yrl-n008	GraYrl-Neg.txt	8	a58abda1c99cb69139d4e0a77e68ac8e6f7161b052e2b9df99612c005549b5d7	GraYrl-Neg.txt:8	yrl-p036	incomplete predication
 yrl-n009	GraYrl-Neg.txt	9	e7c382afc65e256bc0c1ae939c423466e9b5858776477a852e3e74eadeae7824	GraYrl-Neg.txt:9	yrl-p082	incomplete predication
 yrl-n010	GraYrl-Neg.txt	10	70d28f32aaa44298ad663d3b0d591f61c17c74985d2f978dd97b845c1f3035fc	GraYrl-Neg.txt:10	yrl-p038	incomplete predication
@@ -380,8 +380,8 @@ yrl-n012	GraYrl-Neg.txt	12	a99ceeffa747cf2f72c55883ba5426972b868ec8f5ec35a4eba3a
 yrl-n013	GraYrl-Neg.txt	13	514db6e56cb6e286b3f969752a861a4b8c80191bad5d142797103f354e032768	GraYrl-Neg.txt:13	yrl-p128	postposition and relational prefix
 yrl-n014	GraYrl-Neg.txt	14	6b26598bc44126e8d4a49773bb176e66a3fbf78d1b55f11a75b1497e806b2652	GraYrl-Neg.txt:14	yrl-p063	person or number agreement
 yrl-n015	GraYrl-Neg.txt	15	2acc3351f54f0b07b0918db7dd51c2bef0b5034dcca8ef48178c906a79ac2c4e	GraYrl-Neg.txt:15	yrl-p063	copula or constituent order
-yrl-n016	GraYrl-Neg.txt	16	747d2fd693888a48e0e6369557f4f14739ea8b4bda024a03bf22491408577e76	GraYrl-Neg.txt:16	yrl-p065	dependent vs independent form
-yrl-n017	GraYrl-Neg.txt	17	6c43161ee0df8f0eef45cc82e1d7a7490c9add56a2012a8729789ac483020cad	GraYrl-Neg.txt:17	yrl-p066	dependent vs independent form
+yrl-n016	GraYrl-Neg.txt	16	747d2fd693888a48e0e6369557f4f14739ea8b4bda024a03bf22491408577e76	GraYrl-Neg.txt:16	yrl-p065	simbiú outside inventory; contrast rimbiú and probe ximbiú
+yrl-n017	GraYrl-Neg.txt	17	6c43161ee0df8f0eef45cc82e1d7a7490c9add56a2012a8729789ac483020cad	GraYrl-Neg.txt:17	yrl-p066	simbiú outside inventory; contrast rimbiú and probe ximbiú
 yrl-n018	GraYrl-Neg.txt	18	88972ac5241136a87ef8a5b86e2292af704690a76375223fe1973fa061935fd1	GraYrl-Neg.txt:18	yrl-p085	demonstrative placement and predication
 yrl-n019	GraYrl-Neg.txt	19	273ccaa1773a83dcd6ad5279e27fe26ec5aac499fdc624cd73000719b0431e64	GraYrl-Neg.txt:19	yrl-p009	postposition without complement
 yrl-n020	GraYrl-Neg.txt	20	03346fc482cb3e406642190ac6b975bc9798bed38c8bb0c8b197a13fd4e59225	GraYrl-Neg.txt:20	yrl-p010	person or number agreement
@@ -501,11 +501,11 @@ yrl-n135	GraYrl-Neg.txt	133	5940a9e2077d5bd93f7fa822486f8fce73ea4396a4a6056d83e1
 yrl-n136	GraYrl-Neg.txt	134	62c7e97efc5dcf3f0ab17746cf8fe50add3a9046dc5c58607edb5d0a3cfff8f4	GraYrl-Neg.txt:136	yrl-p104	postposition and relational prefix
 yrl-n137	GraYrl-Neg.txt	135	f8b83572516d570daa172017be971db11f925370e70e5c4bf745e69a573a51af	GraYrl-Neg.txt:137	yrl-p102	postposition and relational prefix
 yrl-n138	GraYrl-Neg.txt	136	d7f0f474af726caea74e9c2b7e86ccec41126088de1b910575c63c31c8e83696	GraYrl-Neg.txt:138	yrl-p103	postposition and relational prefix
-yrl-n139	GraYrl-Neg.txt	137	565330821d6137ff601f806e9b6f8407c0e08975f28f3ed2d616927164455c68	GraYrl-Neg.txt:139	yrl-p093	unidentified s
+yrl-n139	GraYrl-Neg.txt	137	565330821d6137ff601f806e9b6f8407c0e08975f28f3ed2d616927164455c68	GraYrl-Neg.txt:139	yrl-p093	isolated s before upé; contrast i
 yrl-n141	GraYrl-Neg.txt	138	0852cd44e0fa4c4e6740fcdc3de6b5f9ded40628f9c1209d648a597fc7e1dee5	GraYrl-Neg.txt:141	yrl-p108	postposition and relational prefix
 yrl-n142	GraYrl-Neg.txt	139	030d9025424ce4d61cb5ac3c9e33b64317ad7f5bb1747f7a71b69841d477bca9	GraYrl-Neg.txt:142	yrl-p111	postposition and relational prefix
 yrl-n143	GraYrl-Neg.txt	140	e0e48541a59738ef48e19d6f806c1ea47e3626e350c609a32c115fdf1e346d35	GraYrl-Neg.txt:143	yrl-p113	person or number agreement
-yrl-n144	GraYrl-Neg.txt	141	22de9ba7312ad5c654bac75553ababc3b327a4b21fc54574a953bb952d7c35b7	GraYrl-Neg.txt:144	yrl-p092	dependent vs independent form
+yrl-n144	GraYrl-Neg.txt	141	22de9ba7312ad5c654bac75553ababc3b327a4b21fc54574a953bb952d7c35b7	GraYrl-Neg.txt:144	yrl-p092	simbiú outside inventory; contrast rimbiú and probe ximbiú
 yrl-n145	GraYrl-Neg.txt	142	ce4e60b9495edc29e1dcdff7c7e84af8e7152c1540fbf00682ed118ac5622ee7	GraYrl-Neg.txt:145	yrl-p102	possessor marking
 yrl-n146	GraYrl-Neg.txt	143	b64eaf3576fbbc4803912b169df7fd76660f29f951e668dffee5c41bdc83ab57	GraYrl-Neg.txt:146	yrl-p093	possessor marking
 yrl-n147	GraYrl-Neg.txt	144	04abb757acef2dc0eb3358a637dbebe909155ba79f0e5c1b76f3eb5a2d3d9c75	GraYrl-Neg.txt:147	yrl-p094	possessor marking

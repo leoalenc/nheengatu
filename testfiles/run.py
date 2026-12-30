@@ -156,14 +156,12 @@ for lang in ("Por", "Yrl"):
                     and r["violation"],
                     "Invalid control " + k,
                 )
-                current = (
-                    "review-lexicon" if missing else "review-accepted" if ts else "test"
-                )
-                expected = review.get(k, "test")
-                if current != "test" or expected != "test":
-                    print(k, current, missing, len(ts))
-                if current != "test" and current != expected:
+                expected = review[k] if lang == "Yrl" else "test"
+                actual = "lexical" if missing else "attachment" if ts else "test"
+                if actual != expected or (missing and ts):
+                    print(k, "expected", expected, "observed", actual, missing)
                     errors.append(k)
+                r["expectation"] = expected
             elif not ts:
                 print(k, "unparsed positive", s)
                 errors.append(k)
@@ -261,14 +259,110 @@ def check_brothers():
     print("Cruz: singular and plural possessor trees passed in both languages")
 
 
+def group_readings(trees, head, location):
+    """Collapse silent determiners and equivalent possessor wrappers only."""
+    groups = Counter()
+    for t in trees:
+        t = re.sub(r"ClassifierSG (Absent|Coming|GoingAway|Lying|Sitting|Standing)\b", "TheSG", t)
+        t = t.replace("(mkPsorNP (TheSG (mkKind Woman)))", "(mkPsor SG Woman)")
+        t = re.sub(
+            r"\(mkPsorNP \(TheSG \(mkKind_ (\(Poss_ \w+ \w+\))\)\)\)",
+            r"(mkPsor_ SG \1)", t,
+        )
+        groups[t] += 1
+
+    # Compare complete normalized trees. No bare single-possessor analysis
+    # should surface on a string containing the additional possessive index.
+    expected = {}
+    place = f"(TheSG (mkKind {location}))"
+    for pro in ("Her", "His", "Its"):
+        inner = f"(Poss_ {pro} {head})"
+        for prep in ("In", "On"):
+            pairs = {
+                "possessed-subject": (
+                    f"(Poss (mkPsor SG Woman) (TheSG (mkKind_ {inner})))",
+                    f"(mkItemNonDeitic {place})",
+                ),
+                "woman-subject": (
+                    "(mkItemNonDeitic (TheSG (mkKind Woman)))",
+                    f"(Poss (mkPsor_ SG {inner}) {place})",
+                ),
+            }
+            for label, (subject, obj) in pairs.items():
+                tree = f"Pred Yes {subject} (IndLevelState (mkPropLoc ({prep} {obj})))"
+                expected[tree] = label
+    return {
+        "families": {label: sum(groups[t] for t, kind in expected.items() if kind == label)
+                     for label in sorted(set(expected.values()))},
+        "normalized": dict(groups),
+        "unexpected": sorted(groups.keys() - expected.keys()),
+        "missing": sorted(expected.keys() - groups.keys()),
+    }
+
+
+def check_yrl_negatives():
+    report = {}
+    for key, head, location, bare in (
+        ("yrl-n006", "Canoe", "River", "kunhã igara paranã upé"),
+        ("yrl-n007", "House", "City", "kunhã ruka tawa upé"),
+    ):
+        record = byid[key]
+        result = group_readings(record["trees"], head, location)
+        report[key] = result
+        single = (
+            f"Pred Yes (Poss (mkPsor SG Woman) (TheSG (mkKind {head}))) "
+            f"(IndLevelState (mkPropLoc (In (mkItemNonDeitic (TheSG (mkKind {location}))))))"
+        )
+        result["control"] = bare
+        result["control_ok"] = single in parse("Yrl", [bare])[0]
+        if (result["missing"] or result["unexpected"] or not result["control_ok"]
+                or single in record["trees"]):
+            errors.append(key)
+        print(key, result["families"], len(result["normalized"]), "normalized trees")
+
+    # Probe the grammar's x- spelling without silently rewriting s- in the suite.
+    for key in ("yrl-n016", "yrl-n017", "yrl-n144"):
+        phrase = byid[key]["text"].replace("simbiú", "ximbiú")
+        trees = [t for t in parse("Yrl", [phrase])[0] if t.startswith("Pred ")]
+        if key == "yrl-n144":
+            ok = phrase == byid["yrl-n166"]["text"] and not trees
+        else:
+            state = "IndLevelState" if key == "yrl-n016" else "StageLevelState"
+            target = (
+                "Pred No (Poss (mkPsor SG Maria) (TheSG (mkKind_ (Poss_ Her Food)))) "
+                f"({state} (mkPropQual Delicious))"
+            )
+            ok = target in trees and all(
+                re.search(r"\(Poss_ (Her|His|Its) Food\)", t) for t in trees
+            )
+        report[key] = dict(probe=phrase, parses=len(trees), passed=ok)
+        if not ok:
+            errors.append(key)
+
+    for key in ("yrl-n016", "yrl-n017", "yrl-n139", "yrl-n144"):
+        r = byid[key]
+        old, new = ("s", "i") if key == "yrl-n139" else ("simbiú", "rimbiú")
+        control = byid[r["control"]]
+        replaced = [new if w == old else w for w in r["text"].split()]
+        if replaced != control["text"].split() or r["unknown"] != [old]:
+            errors.append(key)
+        report.setdefault(key, {}).update(unknown=r["unknown"], control=r["control"])
+    dump("negative-diagnostics.json", report)
+
+
 check_their()
 check_brothers()
+check_yrl_negatives()
+print("GraYrl-Neg expectations:", dict(Counter(
+    d["expectation"] for d in D["GraYrl-Neg"]
+)))
 dump("inputs.json", byid)
 dump(
     "source-summary.json",
     {
         k: dict(
             rows=len(ds),
+            expectations=Counter(d.get("expectation", "positive") for d in ds),
             parsed=sum(bool(d["trees"]) for d in ds),
             unknown=sum(bool(d["unknown"]) for d in ds),
             known_vocabulary_rejections=sum(
