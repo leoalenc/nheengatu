@@ -290,9 +290,9 @@ yrl-txt	68	yrl-p068	keep
 yrl-txt	69	yrl-p069	keep
 yrl-txt	70	yrl-p070	keep
 yrl-txt	71	yrl-p071	keep
-yrl-txt	72	yrl-p072	keep
+yrl-txt	72	yrl-p072	retired-31
 yrl-txt	73	yrl-p073	keep
-yrl-txt	74	yrl-p074	keep
+yrl-txt	74	yrl-p074	retired-31
 yrl-txt	75	yrl-p075	keep
 yrl-txt	76	yrl-p076	keep
 yrl-txt	77	yrl-p077	keep
@@ -378,7 +378,7 @@ yrl-gfs	23	yrl-p085	mapped
 yrl-gfs	24	yrl-p053	mapped
 yrl-gfs	25	yrl-p069	mapped
 yrl-gfs	26	yrl-p071	mapped
-yrl-gfs	27	yrl-p074	mapped
+yrl-gfs	27	yrl-p074	retired-31
 yrl-gfs	28	yrl-p075	mapped
 yrl-gfs	29	yrl-p076	mapped
 yrl-gfs	30	yrl-p081	mapped
@@ -448,7 +448,7 @@ yrl-gfs	93	yrl-p054	mapped
 yrl-gfs	94	yrl-p055	mapped
 yrl-gfs	95	yrl-p070	mapped
 yrl-gfs	96	yrl-p068	mapped
-yrl-gfs	97	yrl-p072	mapped
+yrl-gfs	97	yrl-p072	retired-31
 yrl-gfs	98	yrl-p073	mapped
 yrl-gfs	99	yrl-p077	mapped
 yrl-gfs	100	yrl-p078	mapped
@@ -520,7 +520,7 @@ yrl-gfs	142	yrl-p131	mapped
 8c99279	24	yrl-p053	mapped
 8c99279	25	yrl-p069	mapped
 8c99279	26	yrl-p071	mapped
-8c99279	27	yrl-p074	mapped
+8c99279	27	yrl-p074	retired-31
 8c99279	28	yrl-p075	mapped
 8c99279	29	yrl-p076	mapped
 8c99279	30	yrl-p081	mapped
@@ -590,7 +590,7 @@ yrl-gfs	142	yrl-p131	mapped
 8c99279	94	yrl-p055	mapped
 8c99279	95	yrl-p070	mapped
 8c99279	96	yrl-p068	mapped
-8c99279	97	yrl-p072	mapped
+8c99279	97	yrl-p072	retired-31
 8c99279	98	yrl-p073	mapped
 8c99279	99	yrl-p077	mapped
 8c99279	100	yrl-p078	mapped
@@ -763,11 +763,11 @@ v1.0.0	124	yrl-p068	mapped
 v1.0.0	125	yrl-p069	mapped
 v1.0.0	126	yrl-p071	mapped
 v1.0.0	127	-	historical-only
-v1.0.0	128	yrl-p072	mapped
+v1.0.0	128	yrl-p072	retired-31
 v1.0.0	129	-	historical-only
 v1.0.0	130	yrl-p073	mapped
 v1.0.0	131	-	historical-only
-v1.0.0	132	yrl-p074	mapped
+v1.0.0	132	yrl-p074	retired-31
 v1.0.0	133	yrl-p075	mapped
 v1.0.0	134	-	historical-only
 v1.0.0	135	yrl-p076	mapped

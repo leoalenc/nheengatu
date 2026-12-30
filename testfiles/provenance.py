@@ -54,10 +54,18 @@ origins = {
 for name in ["GraYrl-Pos-GraPor.gfs", "GraYrl-Pos-GraEng.gfs"]:
     require(script(name) == old, name + " differs")
 maps = read(base / "mapping.tsv")
+# Preserve the historical IDs but never link retired rows to new stimuli.
+retired = {"yrl-p072": norm(old[96]), "yrl-p074": norm(old[26])}
+require(not retired.keys() & cases.keys(), "Reused historical ID")
+require(not set(retired.values()) & set(cases.values()), "Retired text still active")
 for name, ss in origins.items():
     rr = [r for r in maps if r["inventory"] == name]
     require(len(rr) == len(ss), name + " length")
     for i, (r, s) in enumerate(zip(rr, ss), 1):
+        if r["disposition"] == "retired-31":
+            require(int(r["ordinal"]) == i and retired[r["canonical"]] == norm(s),
+                    f"Historical mismatch {name} {i}")
+            continue
         require(
             int(r["ordinal"]) == i
             and (
@@ -83,7 +91,10 @@ if not args.reports:
 report = args.reports
 stim = read(report / "stimulus_coverage.tsv")
 require(len(stim) == len(bank), "Wrong release")
-yrl = {r["ordinal"]: r["canonical"] for r in maps if r["inventory"] == "v1.0.0"}
+yrl = {
+    r["ordinal"]: r["canonical"] if r["disposition"] == "mapped" else "-"
+    for r in maps if r["inventory"] == "v1.0.0"
+}
 por = {s: k for k, s in cases.items() if k.startswith("por-p")}
 pairs = {}
 for i, r in enumerate(stim, 1):

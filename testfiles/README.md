@@ -4,9 +4,9 @@ Each suite has one canonical UTF-8 text file, one sentence per line. Use Git for
 
 | File | Rows | Parsed | Rejected with known vocabulary | Unknown vocabulary |
 |---|---:|---:|---:|---:|
-| GraPor-Pos.txt | 220 | 220 | 0 | 0 |
+| GraPor-Pos.txt | 224 | 224 | 0 | 0 |
 | GraPor-Neg.txt | 12 | 0 | 12 | 0 |
-| GraYrl-Pos.txt | 131 | 131 | 0 | 0 |
+| GraYrl-Pos.txt | 130 | 130 | 0 | 0 |
 | GraYrl-Neg.txt | 167 | 2 | 161 | 4 |
 
 ## Running
@@ -34,17 +34,21 @@ Inventory hashes and counts in inventory.tsv describe the original checkout. The
 
 Of 171 historical negative inputs, four become duplicates (76, 77, 140 and 171). All 167 distinct forms are retained. In negative-review.tsv, yrl-n006 and yrl-n007 each receive 4,704 trees. The parser can treat kunhã as the subject and the following possessed phrase as a possessor inside the locative complement. Review these readings before tightening the grammar. The old spelling taua hid the second case. Entries 16, 17 and 144 contain simbiú and 139 contains s. These four lexical gaps are excluded from the known-vocabulary rejection count. Rejection alone does not prove ungrammaticality.
 
-## Coverage after #15
+## Plural possessors and issue #31
+
+See [Cruz and the brother examples](cruz-31.md) for the working interpretation and the new contrasts. The 138 original mappings include two now marked retired-31. Their historical IDs remain in mapping.tsv. The TBP join leaves the active yrl_id empty (a dash) for these two rows. It does not substitute the new example for an earlier stimulus.
+
+## Coverage after #31
 
 | Source | Rows with a complete tree | All analyses complete | Complete distinct trees |
 |---|---:|---:|---:|
-| Portuguese | 37/220 | 15 | 1,099/13,165 |
-| Nheengatu | 18/131 | 10 | 1,736/12,441 |
-| Combined | 55/351 | 25 | 1,778/15,721 |
+| Portuguese | 41/224 | 15 | 1,197/13,277 |
+| Nheengatu | 19/130 | 10 | 1,834/12,441 |
+| Combined | 60/354 | 25 | 1,876/15,833 |
 
-The source sets share 9,885 trees. Compared with d004624, the four restored Portuguese positives add 112 distinct trees already reached by Nheengatu. Generation gives 4,206 blank trees and 9,737 with incomplete output only. Complete means a nonempty variant without unresolved markers. All other source rows retained their tree sets. This measures formal coverage only.
+The source sets share 9,885 trees. Compared with #15, the new plural tests add 112 distinct trees to the union, including 98 with a complete realization. The change reflects the test inventory. The GF sources are unchanged. Generation gives 4,220 blank trees and 9,737 with incomplete output only. Complete means a nonempty variant without unresolved markers. All retained source rows kept their tree sets. This measures formal coverage only.
 
-At the recorded grammar fingerprint the runner caches GF constituent realizations and recomposes Pred, locatives and Poss according to the current concrete. Direct GF agreed on 150 sampled trees during the initial audit. A change to any GF source or the --direct flag selects direct whole-tree generation, which can be very slow. The default back-parse checks forms generated without mkPsorNP. It confirmed 386 trees and left 1,392 pending. Use --full-back for exhaustive reparsing. A timeout aborts the score and records the affected commands. Increase --timeout as needed.
+At the recorded grammar fingerprint the runner caches GF constituent realizations and recomposes Pred, locatives and Poss according to the current concrete. Direct GF agreed on 150 sampled trees during the initial audit. A change to any GF source or the --direct flag selects direct whole-tree generation, which can be very slow. The default back-parse checks forms generated without mkPsorNP. It confirmed 400 trees and left 1,476 pending. Use --full-back for exhaustive reparsing. A timeout aborts the score and records the affected commands. Increase --timeout as needed.
 
 ## Private TBP comparison
 

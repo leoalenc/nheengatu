@@ -239,7 +239,30 @@ def check_their():
     print("GraPor: 8 Their round trips, 8 negative NPs, 8 clauses and Picture passed")
 
 
+def check_brothers():
+    # Cruz (2011), Appendix III, p. 594. The brother is the possessor
+    # of Language/Word. YourSG identifies the addressee in both readings.
+    for number, yrl, por in (
+        ("SG", "yrl-p073", ((42, 45), (88, 91))),
+        ("PL", "yrl-p134", ((221, 222), (223, 224))),
+    ):
+        other = "yrl-p073" if number == "PL" else "yrl-p134"
+        for noun, pair in zip(("Language", "Word"), por):
+            tree = (
+                f"Pred Yes (Poss (mkPsor_ {number} (Poss_ YourSG Brother_Of_Woman)) "
+                f"(TheSG (mkKind {noun}))) (IndLevelState (mkPropQual Beautiful))"
+            )
+            require(tree not in byid[other]["trees"], "Number mismatch: " + tree)
+            for lang, keys in (("Yrl", [yrl]), ("Por", [f"por-p{i:03}" for i in pair])):
+                forms = batch([f"l -all -lang=Gra{lang} " + tree])[0]
+                for key in keys:
+                    require(tree in byid[key]["trees"], "Missing analysis: " + key)
+                    require(byid[key]["text"] in forms, "Missing realization: " + key)
+    print("Cruz: singular and plural possessor trees passed in both languages")
+
+
 check_their()
+check_brothers()
 dump("inputs.json", byid)
 dump(
     "source-summary.json",
