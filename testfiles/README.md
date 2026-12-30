@@ -59,3 +59,40 @@ python3 testfiles/provenance.py --reports ~/kadiweu/data/reports/grammyep-kadiwe
 ```
 
 The local tbp-links.tsv retains the match type and role of the Portuguese field. Multiple links and missing links are expected. A matching backtranslation does not establish elicitation provenance. Review candidates in the original adjudication tables before scoring translation adequacy.
+
+### First Kadiwéu property predicate with person agreement (#25)
+
+The regression in `kbc/test-kbc-heavy.py` uses UD_Kadiweu-Unicamp
+at [4ef4ff0](https://github.com/UniversalDependencies/UD_Kadiweu-Unicamp/blob/4ef4ff093da979cc9274cf37dbd041c486489815/kbc_unicamp-ud-test.conllu).
+The GF spelling uses G for ǥ. Compare the following examples without
+sentence punctuation.
+
+| Evidence | Kadiwéu | Interpretation |
+| --- | --- | --- |
+| ped-gramm-4 | niwatece iwaGadi | A canoa está pesada. |
+| van-data-39 | idiwa wetiadi iwaGadi | Third-person plural subject |
+| van-data-58, hil-data-52 | ee idiwaaGadi, ee idiwaGadi | First-person singular subject |
+| ped-gramm-1 | ajo liwatece ja iwaGadi | Possessed subject with perfective ja |
+
+GF prefers the long vowel (see StandardForm for iwaaGadi) and also
+accepts the short spelling. Stage and individual readings share a
+predicate in this fragment (compare hil-data-36 and hil-data-38).
+The two source strings *a canoa está pesada* and *igara i pusé uikú*
+share a tree that generates *niwatece iwaaGadi* and *niwatece iwaGadi*.
+For ped-gramm-1 we test only the aspect-neutral projection
+*ajo liwatece iwaGadi*. The abstract Pred cannot express perfective ja.
+
+The first-person pronoun now has the form *ee*. To prevent spurious
+translations, qualities supplied as a single third-person form retain
+an agreement placeholder for first and second person. Heavy still lacks
+second person, first-person plural, attributive use and intensification.
+The runner sends Heavy and pronominal subjects directly to GF because
+a standalone state cannot select the appropriate person.
+
+Compared with 34721da, complete trees increase from 1,876 to 1,930
+of 15,833. All 54 additions contain Heavy. Of 354 positive inputs,
+86 have at least one complete tree (previously 60) and 37 have all
+trees complete (previously 25). The default reverse check recovers 454
+trees and leaves 1,476 pending. Completeness measures absence of gaps
+in the output. It does not establish that every classifier choice or
+translation is appropriate in context.

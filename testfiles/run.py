@@ -466,12 +466,14 @@ def unpack(t):
 
 if (
     args.direct
-    or fingerprint != "54f4eb1985d9726f3732d1e0362086038cbecd9547aafec689589f0f8dd19d9c"
+    or fingerprint != "f7f40437fc163c1092bf1c6f5682bf74512b66f60d9af464e1a0775f924f98dc"
 ):
     V = lin(T)
 else:
-    # All current states are invariant across subject number/person.
-    pieces = {t: unpack(t) for t in T}
+    # Standalone states lose subject agreement. Ask GF directly for
+    # personal subjects and Heavy, including its orthographic variants.
+    direct = {t for t in T if "Heavy" in t or splitargs(t)[2].startswith("mkItemDeitic")}
+    pieces = {t: unpack(t) for t in T if t not in direct}
     whole = T
     T = sorted({a for item, pol, state, _ in pieces.values() for a in (item, state)})
     print("pieces", len(T))
@@ -499,6 +501,7 @@ else:
         )
         for t, (item, pol, state, m) in pieces.items()
     }
+    V.update(lin(sorted(direct)))
     T = whole
 dump("variants.json", V)
 print(

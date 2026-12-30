@@ -33,8 +33,8 @@ resource OperKbc = open Oper, Prelude in {
     KBC_ITEM : Type = {s : Str ; n : Number ; p : Person} ;
     KBC_PSOR : Type = {s : Str ; n : Number} ;
     KBC_POSSPRO : Type = {s : Str ; n : Number ; p : Person ; pf : KBC_PFORM} ;
-    KBC_QUAL : Type = {s : Number => Person => Str} ;
-    KBC_STATE : Type = KBC_QUAL ** {l : Level} ;
+    KBC_QUAL : Type = {s : Number => Person => Str ; attr : Str} ;
+    KBC_STATE : Type = {s : Number => Person => Str ; l : Level} ;
     KBC_LOCATION : Type = {s : Str} ;
     KBC_NUM : Type = {s : Str ; n : Number} ;
     -- A form that is absent from a defective paradigm, including singular
@@ -306,7 +306,9 @@ resource OperKbc = open Oper, Prelude in {
       \possessor,possessum -> possessor ++ possessum | possessum ++ possessor ;
 
     kbcQuality : Str -> KBC_QUAL =
-      \form -> {s = table {_ => table {_ => form}}} ;
+      \form -> {attr = form ; s = table {_ => table {
+        P3 => form ; _ => "TODO_AGREEMENT" ++ form
+      }}} ;
 
     kbcLocation : Str -> KBC_LOCATION = \form -> {s = form} ;
 }

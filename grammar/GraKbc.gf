@@ -26,10 +26,13 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     StageLevelState qual = {s = qual.s ; l = Stage} ;
     IndLevelState qual = {s = qual.s ; l = Ind} ;
     Mod qual kind = {
-      s = table {Sg => qual.s ! Sg ! P3 ++ kind.s ! Sg ; Pl => qual.s ! Pl ! P3 ++ kind.s ! Pl} ;
+      s = table {Sg => qual.attr ++ kind.s ! Sg ; Pl => qual.attr ++ kind.s ! Pl} ;
       allowDetPsor = kind.allowDetPsor ; poss = kind.poss ; g = kind.g
     } ;
-    Very adj = {s = table {Sg => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Sg ! P3} ; Pl => table {_ => "TODO_INTENSIFIER" ++ adj.s ! Pl ! P3}}} ;
+    Very adj = {
+      s = \\n,p => "TODO_INTENSIFIER" ++ adj.s ! n ! p ;
+      attr = "TODO_INTENSIFIER" ++ adj.attr
+    } ;
 
     Poss psor psum = {
       s = psum.det ++ kbcPossessorPossessum psor.s (kbcPossessumWithPossessorNumber psum psum.n psor.n P3) ;
@@ -86,7 +89,7 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     It = {s = "TODO_IT" ; n = Sg ; p = P3} ;
     They = {s = "TODO_THEY" ; n = Pl ; p = P3} ;
     We = {s = "TODO_WE" ; n = Pl ; p = P1} ;
-    I = {s = "TODO_I" ; n = Sg ; p = P1} ;
+    I = {s = "ee" ; n = Sg ; p = P1} ;
     YouSG = {s = "TODO_YOU_SG" ; n = Sg ; p = P2} ;
     YouPL = {s = "TODO_YOU_PL" ; n = Pl ; p = P2} ;
 
@@ -108,7 +111,15 @@ concrete GraKbc of Lex = open Prelude, Oper, OperKbc in {
     Good = kbcQuality "TODO_GOOD" ;
     Happy = kbcQuality "ninitibeci" ;
     Hard = kbcQuality "dakake" ;
-    Heavy = kbcQuality "TODO_HEAVY" ;
+    -- UD Kadiweu-Unicamp van-data-58, hil-data-52, ped-gramm-4, van-data-39.
+    Heavy = {
+      attr = "TODO_HEAVY_ATTR" ;
+      s = \\n,p => case <n,p> of {
+        <Sg,P1> => variants {"idiwaaGadi" ; "idiwaGadi"} ;
+        <_,P3> => variants {"iwaaGadi" ; "iwaGadi"} ;
+        _ => "TODO_HEAVY_AGREEMENT"
+      }
+    } ;
     Hot = kbcQuality "dapicoGo" ;
     New = kbcQuality "TODO_NEW" ;
     Red = kbcQuality "ixagodi" ;
